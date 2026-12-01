@@ -1,0 +1,61 @@
+{
+  "run_id": "20261201T124635Z-86e6d0d",
+  "git_commit": "86e6d0d",
+  "schema_version": "schema_v1",
+  "steps_sec": {
+    "read_raw": 3.389,
+    "normalize_validate": 6.974,
+    "enrich_write_sf1": 10.854,
+    "scale_write_sf100": 8.567,
+    "verify_sf1": 4.483,
+    "verify_sf100": 1.624
+  },
+  "counts": {
+    "raw": 11033,
+    "clean": 11033,
+    "quarantined": 0,
+    "quarantine_rate": 0.0,
+    "sf1_rows": 11033,
+    "scale_date_cap": "2017-09-28",
+    "sf100_rows": 1103300
+  },
+  "config": {
+    "images": {
+      "SPARK_VERSION": "4.0.2",
+      "SPARK_BASE_IMAGE": "apache/spark:4.0.2-scala2.13-java17-ubuntu",
+      "ICEBERG_VERSION": "1.11.0",
+      "HADOOP_VERSION": "3.4.1",
+      "HADOOP_JRE_IMAGE": "eclipse-temurin:11-jre-jammy",
+      "CLICKHOUSE_IMAGE": "clickhouse/clickhouse-server:26.8",
+      "UV_VERSION": "0.11.32"
+    },
+    "limits": {
+      "NAMENODE_CPUS": "1",
+      "NAMENODE_MEM": "1g",
+      "DATANODE_CPUS": "1",
+      "DATANODE_MEM": "1536m",
+      "SPARK_MASTER_CPUS": "1",
+      "SPARK_MASTER_MEM": "2g",
+      "SPARK_WORKER_CPUS": "3",
+      "SPARK_WORKER_MEM": "4g",
+      "SPARK_WORKER_CORES": "3",
+      "SPARK_WORKER_MEMORY": "3g",
+      "CLICKHOUSE_CPUS": "4",
+      "CLICKHOUSE_MEM": "6g"
+    },
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04"
+  },
+  "verification": {
+    "sf1": {
+      "failures": [],
+      "rerun_identical": null,
+      "total_rows": 11033
+    },
+    "sf100": {
+      "failures": [],
+      "rerun_identical": null,
+      "total_rows": 1103300
+    }
+  }
+}
