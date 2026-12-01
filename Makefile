@@ -6,6 +6,11 @@ RAW_CSV  ?= Global_Landslide_Catalog_Export_rows.csv
 LANDING  ?= /landslide/landing/glc/export=2016-03-07
 GIT_COMMIT := $(shell git rev-parse --short HEAD 2>/dev/null || echo nogit)
 
+ifndef RUN_ID
+RUN_ID := $(shell date -u +%Y%m%dT%H%M%SZ)-$(GIT_COMMIT)
+endif
+export RUN_ID
+
 .PHONY: init build up down nuke ps logs hdfs-init smoke fetch notebook test lint \
         submit land ingest scale verify
 
@@ -57,7 +62,7 @@ lint:
 	uv run ruff check .
 
 submit:
-	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) spark-master \
+	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e RUN_ID=$(RUN_ID) spark-master \
 	  /opt/spark/bin/spark-submit /workspace/jobs/$(JOB).py
 
 land:

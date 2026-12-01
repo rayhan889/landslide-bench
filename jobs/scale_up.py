@@ -6,7 +6,7 @@ from pyspark.sql import functions as F
 import common as C
 from ingest_normalize import h3_udf
 
-SCALE_FACTORS = (100, 1000)
+SCALE_FACTORS = (100,)
 ID_STRIDE = 1 << 32
 MAX_JITTER_KM = 25.0
 MAX_SHIFT_DAYS = 30

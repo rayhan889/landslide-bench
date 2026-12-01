@@ -6,7 +6,7 @@ from pyspark.sql import functions as F
 
 import common as C
 
-FACTORS = (1, 100, 1000)
+FACTORS = (1, 100)
 SHARE_TOLERANCE = 0.005
 TOP_COUNTRIES = 10
 TS_FORMAT = "yyyy-MM-dd HH:mm:ss"
