@@ -99,6 +99,9 @@ def failures(factor: int, measured: dict, baseline: dict) -> list[str]:
         "no_null_h3": got["null_h3"] == 0,
         "coordinates_in_range": got["bad_coordinates"] == 0,
         "synthetic_rows": got["synthetic_rows"] == expected_rows - base["rows"],
+        "max_event_date_bound": (
+            measured["golden"]["max_event_ts"][:10] <= baseline["golden"]["max_event_ts"][:10]
+        ),
         "year_shares": max_share_gap(
             measured["distributions"]["year"], baseline["distributions"]["year"]
         ) <= SHARE_TOLERANCE,

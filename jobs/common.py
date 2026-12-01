@@ -129,6 +129,30 @@ def new_run_id() -> str:
     return f"{ts}-{os.environ.get('GIT_COMMIT', 'nogit')}"
 
 
+IMAGE_VARS = (
+    "SPARK_VERSION", "SPARK_BASE_IMAGE", "ICEBERG_VERSION", "HADOOP_VERSION",
+    "HADOOP_JRE_IMAGE", "CLICKHOUSE_IMAGE", "UV_VERSION",
+)
+LIMIT_VARS = (
+    "NAMENODE_CPUS", "NAMENODE_MEM", "DATANODE_CPUS", "DATANODE_MEM",
+    "SPARK_MASTER_CPUS", "SPARK_MASTER_MEM", "SPARK_WORKER_CPUS", "SPARK_WORKER_MEM",
+    "SPARK_WORKER_CORES", "SPARK_WORKER_MEMORY", "CLICKHOUSE_CPUS", "CLICKHOUSE_MEM",
+)
+
+
+def env_subset(names: tuple[str, ...]) -> dict[str, str]:
+    return {name: os.environ[name] for name in names if name in os.environ}
+
+
+def run_config() -> dict:
+    return {
+        "images": env_subset(IMAGE_VARS),
+        "limits": env_subset(LIMIT_VARS),
+        "input_file": LANDING_CSV,
+        "input_sha256": os.environ.get("INPUT_SHA256") or None,
+    }
+
+
 class RunLog:
     def __init__(self, run_id: str):
         self.path = RUNS_DIR / run_id / "run.json"
@@ -136,6 +160,7 @@ class RunLog:
             "run_id": run_id, "git_commit": os.environ.get("GIT_COMMIT", "nogit"),
             "schema_version": SCHEMA_VERSION, "steps_sec": {}, "counts": {},
         }
+        self.data.setdefault("config", run_config())
 
     @contextmanager
     def step(self, name: str):

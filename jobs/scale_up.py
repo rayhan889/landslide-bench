@@ -43,12 +43,12 @@ def jittered_longitude() -> Column:
     return F.pmod(F.col("longitude") + offset + 180.0, F.lit(360.0)) - 180.0
 
 
-def shifted_timestamp() -> Column:
+def shifted_timestamp(cap: str) -> Column:
     days = F.floor(unit("day") * (2 * MAX_SHIFT_DAYS + 1)) - MAX_SHIFT_DAYS
     moved = (F.col("event_ts").cast("long") + days * SECONDS_PER_DAY).cast("timestamp")
     stays_in_year = F.year(moved) == F.year(F.col("event_ts"))
-    before_export = F.to_date(moved) <= F.lit(C.EXPORT_DATE).cast("date")
-    return F.when(stays_in_year & before_export, moved).otherwise(F.col("event_ts"))
+    before_cap = F.to_date(moved) <= F.lit(cap).cast("date")
+    return F.when(stays_in_year & before_cap, moved).otherwise(F.col("event_ts"))
 
 
 def when_copy(synthetic: Column, original: str) -> Column:
@@ -60,12 +60,12 @@ def with_copies(sf1: DataFrame, factor: int) -> DataFrame:
     return sf1.crossJoin(F.broadcast(copies))
 
 
-def perturb(df: DataFrame) -> DataFrame:
+def perturb(df: DataFrame, cap: str) -> DataFrame:
     return (
         df.withColumn("event_id", F.col("event_id") + F.col("copy") * F.lit(ID_STRIDE))
         .withColumn("latitude", when_copy(jittered_latitude(), "latitude"))
         .withColumn("longitude", when_copy(jittered_longitude(), "longitude"))
-        .withColumn("event_ts", when_copy(shifted_timestamp(), "event_ts"))
+        .withColumn("event_ts", when_copy(shifted_timestamp(cap), "event_ts"))
     )
 
 
@@ -82,8 +82,8 @@ def rederive(df: DataFrame, run_id: str) -> DataFrame:
     )
 
 
-def scale(sf1: DataFrame, factor: int, run_id: str) -> DataFrame:
-    return rederive(perturb(with_copies(sf1, factor)), run_id)
+def scale(sf1: DataFrame, factor: int, run_id: str, cap: str) -> DataFrame:
+    return rederive(perturb(with_copies(sf1, factor), cap), run_id)
 
 
 def file_count(rows: int) -> int:
@@ -100,10 +100,12 @@ def write_sorted(df: DataFrame, path: str, files: int) -> None:
     )
 
 
-def build_factor(spark, log: C.RunLog, run_id: str, sf1: DataFrame, sf1_rows: int, factor: int) -> int:
+def build_factor(
+    spark, log: C.RunLog, run_id: str, sf1: DataFrame, sf1_rows: int, cap: str, factor: int
+) -> int:
     expected = sf1_rows * factor
     with log.step(f"scale_write_sf{factor}"):
-        out = scale(sf1, factor, run_id)
+        out = scale(sf1, factor, run_id, cap)
         C.assert_schema(out)
         write_sorted(out, C.canonical_path(factor), file_count(expected))
     back = spark.read.parquet(C.canonical_path(factor))
@@ -124,8 +126,11 @@ def main() -> None:
     sf1_rows = sf1.count()
     assert sf1_rows > 0, f"{C.canonical_path(1)} is empty: run make ingest first"
 
+    cap = sf1.agg(F.max("event_date")).first()[0].isoformat()
+    log.data["counts"]["scale_date_cap"] = cap
+
     written = tuple(
-        build_factor(spark, log, run_id, sf1, sf1_rows, factor) for factor in SCALE_FACTORS
+        build_factor(spark, log, run_id, sf1, sf1_rows, cap, factor) for factor in SCALE_FACTORS
     )
     log.save()
     print(f"OK: {dict(zip(SCALE_FACTORS, written))}, run record {log.path}")

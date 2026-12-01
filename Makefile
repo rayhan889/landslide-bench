@@ -11,6 +11,15 @@ RUN_ID := $(shell date -u +%Y%m%dT%H%M%SZ)-$(GIT_COMMIT)
 endif
 export RUN_ID
 
+-include .env
+CONFIG_VARS := SPARK_BASE_IMAGE ICEBERG_VERSION HADOOP_VERSION HADOOP_JRE_IMAGE \
+               CLICKHOUSE_IMAGE UV_VERSION NAMENODE_CPUS NAMENODE_MEM DATANODE_CPUS \
+               DATANODE_MEM SPARK_MASTER_CPUS SPARK_MASTER_MEM SPARK_WORKER_CPUS \
+               SPARK_WORKER_MEM SPARK_WORKER_CORES SPARK_WORKER_MEMORY CLICKHOUSE_CPUS \
+               CLICKHOUSE_MEM
+INPUT_SHA256 := $(shell awk '$$2=="$(RAW_CSV)"{print $$1}' data/raw/SHA256SUMS 2>/dev/null)
+CONFIG_ENV := $(foreach v,$(CONFIG_VARS),-e $(v)=$($(v))) -e INPUT_SHA256=$(INPUT_SHA256)
+
 .PHONY: init build up down nuke ps logs hdfs-init smoke fetch notebook test lint \
         submit land ingest scale verify
 
@@ -62,7 +71,7 @@ lint:
 	uv run ruff check .
 
 submit:
-	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e RUN_ID=$(RUN_ID) spark-master \
+	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e RUN_ID=$(RUN_ID) $(CONFIG_ENV) spark-master \
 	  /opt/spark/bin/spark-submit /workspace/jobs/$(JOB).py
 
 land:
