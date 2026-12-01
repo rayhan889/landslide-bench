@@ -38,7 +38,24 @@ RAW_COLUMNS = [
 DATE_PATTERNS = ["M/d/yyyy h:mm:ss a", "M/d/yyyy H:mm", "yyyy-MM-dd'T'HH:mm:ss"]
 
 ENUMS: dict[str, list[str]] = {
-    # "landslide_category": ["landslide", "mudslide", ...],
+    "landslide_category": [
+        "complex", "creep", "debris_flow", "earth_flow", "lahar", "landslide", "mudslide",
+        "other", "riverbank_collapse", "rock_fall", "snow_avalanche", "topple",
+        "translational_slide", "unknown",
+    ],
+    "landslide_trigger": [
+        "construction", "continuous_rain", "dam_embankment_collapse", "downpour", "earthquake",
+        "flooding", "freeze_thaw", "leaking_pipe", "mining", "monsoon", "no_apparent_trigger",
+        "other", "rain", "snowfall_snowmelt", "tropical_cyclone", "unknown", "vibration", "volcano",
+    ],
+    "landslide_size": [
+        "catastrophic", "large", "medium", "small", "unknown", "very_large",
+    ],
+    "landslide_setting": [
+        "above_coast", "above_river", "above_road", "below_road", "bluff", "burned_area",
+        "deforested_slope", "engineered_slope", "mine", "natural_slope", "other",
+        "retaining_wall", "unknown", "urban",
+    ],
 }
 
 CANONICAL_SCHEMA = StructType([
