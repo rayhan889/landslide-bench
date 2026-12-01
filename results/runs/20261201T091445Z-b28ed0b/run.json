@@ -1,0 +1,15 @@
+{
+  "run_id": "20261201T091445Z-b28ed0b",
+  "git_commit": "b28ed0b",
+  "schema_version": "schema_v1",
+  "steps_sec": {
+    "read_raw": 3.21,
+    "normalize_validate": 22.069
+  },
+  "counts": {
+    "raw": 11033,
+    "clean": 8752,
+    "quarantined": 2281,
+    "quarantine_rate": 0.20674340614520076
+  }
+}

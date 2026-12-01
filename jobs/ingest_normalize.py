@@ -65,8 +65,8 @@ def flag_rejects(df: DataFrame) -> DataFrame:
         "null_island": F.coalesce((F.col("latitude") == 0) & (F.col("longitude") == 0), false),
         "negative_fatalities": F.coalesce(F.col("fatality_count") < 0, false),
         "negative_injuries": F.coalesce(F.col("injury_count") < 0, false),
-        "after_export_date": F.coalesce(
-            F.to_date("event_ts") > F.lit(C.EXPORT_DATE).cast("date"), false
+        "event_after_last_edit": F.coalesce(
+            F.to_date("event_ts") > F.to_date("last_edited_ts"), false
         ),
         "duplicate_event_id": F.col("event_id").isNotNull()
         & (F.row_number().over(latest_first) > 1),
