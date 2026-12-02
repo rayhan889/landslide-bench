@@ -1,0 +1,45 @@
+import json
+import os
+import urllib.error
+import urllib.request
+from pathlib import Path
+from string import Template
+from urllib.parse import urlencode
+
+URL = "http://clickhouse:8123/"
+TIMEOUT_SEC = 3600
+
+
+def query(sql: str, **settings) -> str:
+    request = urllib.request.Request(
+        f"{URL}?{urlencode(settings)}",
+        data=sql.encode(),
+        headers={
+            "X-ClickHouse-User": os.environ["CLICKHOUSE_USER"],
+            "X-ClickHouse-Key": os.environ["CLICKHOUSE_PASSWORD"],
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=TIMEOUT_SEC) as response:
+            return response.read().decode().strip()
+    except urllib.error.HTTPError as error:
+        raise RuntimeError(error.read().decode()) from error
+
+
+def rows(sql: str) -> list[dict]:
+    body = query(sql, default_format="JSONEachRow", output_format_json_quote_64bit_integers=0)
+    return [json.loads(line) for line in body.splitlines()]
+
+
+def scalar(sql: str) -> str:
+    return query(sql)
+
+
+def statements(sql_file: Path, **values) -> list[str]:
+    text = Template(sql_file.read_text()).substitute(**values)
+    return [s.strip() for s in text.split(";") if s.strip()]
+
+
+def canonical_rows(sf: int) -> int:
+    path = f"hdfs://namenode:8020/landslide/canonical/sf={sf}/*.parquet"
+    return int(scalar(f"SELECT count() FROM hdfs('{path}', 'Parquet')"))

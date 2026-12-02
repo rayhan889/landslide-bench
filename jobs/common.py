@@ -1,8 +1,11 @@
 import json
 import os
+import statistics
 import time
 from contextlib import contextmanager
+from collections.abc import Callable
 from datetime import datetime, timezone
+from functools import partial
 from pathlib import Path
 
 from pyspark.sql import Column, DataFrame, SparkSession
@@ -23,6 +26,18 @@ RUNS_DIR = Path("/workspace/results/runs")
 
 def canonical_path(sf: int) -> str:
     return f"{HDFS_ROOT}/canonical/sf={sf}"
+
+
+def arm_a_path(sf: int) -> str:
+    return f"{HDFS_ROOT}/arm_a/sf={sf}"
+
+
+def arm_b_table(sf: int) -> str:
+    return f"bench.landslide.events_sf{sf}"
+
+
+def arm_b_path(sf: int) -> str:
+    return f"{HDFS_ROOT}/warehouse/landslide/events_sf{sf}"
 
 RAW_ROW_COUNT = None
 RAW_COLUMNS = [
@@ -87,6 +102,9 @@ CANONICAL_SCHEMA = StructType([
 ])
 CANONICAL_COLUMNS = [f.name for f in CANONICAL_SCHEMA.fields]
 SORT_KEYS = ["country_code", "h3_r5", "event_ts", "event_id"]
+ARM_SORT_KEYS = ["country_code", "h3_r5", "event_ts"]
+FACTORS = (1, 100)
+REPETITIONS = 3
 
 
 def assert_schema(df: DataFrame) -> None:
@@ -173,3 +191,62 @@ class RunLog:
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.data, indent=2, default=str))
+
+
+def hdfs_files(spark: SparkSession, path: str) -> list[tuple[str, int]]:
+    p = spark._jvm.org.apache.hadoop.fs.Path(path)
+    fs = p.getFileSystem(spark._jsc.hadoopConfiguration())
+    if not fs.exists(p):
+        return []
+    found = fs.listFiles(p, True)
+    files = []
+    while found.hasNext():
+        status = found.next()
+        files.append((status.getPath().getName(), status.getLen()))
+    return files
+
+
+def hdfs_delete(spark: SparkSession, path: str) -> None:
+    p = spark._jvm.org.apache.hadoop.fs.Path(path)
+    p.getFileSystem(spark._jsc.hadoopConfiguration()).delete(p, True)
+
+
+def timed(fn: Callable[[], object]) -> float:
+    start = time.perf_counter()
+    fn()
+    return round(time.perf_counter() - start, 3)
+
+
+def load_entry(seconds: list[float], rows: int) -> dict:
+    median = statistics.median(seconds)
+    return {"seconds": seconds, "median_sec": median, "rows_per_sec": round(rows / median)}
+
+
+def record(run_id: str, name: str, arm: str, sf: int, entry: dict) -> None:
+    path = RUNS_DIR / run_id / name
+    data = json.loads(path.read_text()) if path.exists() else {
+        "run_id": run_id, "config": run_config(),
+    }
+    data.setdefault(arm, {})[f"sf{sf}"] = entry
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, default=str))
+
+
+def run_arm(
+    arm: str,
+    reset: Callable[[SparkSession, int], None],
+    load: Callable[[SparkSession, int], None],
+    check: Callable[[SparkSession, int, int], None],
+) -> None:
+    run_id = new_run_id()
+    spark = get_spark(arm)
+    for sf in FACTORS:
+        rows = spark.read.parquet(canonical_path(sf)).count()
+        seconds = []
+        for _ in range(REPETITIONS):
+            reset(spark, sf)
+            seconds.append(timed(partial(load, spark, sf)))
+        check(spark, sf, rows)
+        record(run_id, "loads.json", arm, sf, load_entry(seconds, rows))
+        print(f"{arm} sf{sf}: {seconds}")
+    spark.stop()

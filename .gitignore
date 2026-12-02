@@ -8,3 +8,4 @@ data/raw/*
 results/spark-events/*
 !results/spark-events/.gitkeep
 .env
+.DS_Store

@@ -1,0 +1,4 @@
+<clickhouse>
+    <timezone>UTC</timezone>
+    <max_server_memory_usage>5368709120</max_server_memory_usage>
+</clickhouse>

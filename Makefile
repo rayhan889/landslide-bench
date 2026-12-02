@@ -2,6 +2,7 @@ SHELL := /bin/bash
 DC    := docker compose
 
 JOB      ?= ingest_normalize
+JOB_DIR  ?= jobs
 RAW_CSV  ?= Global_Landslide_Catalog_Export_rows.csv
 LANDING  ?= /landslide/landing/glc/export=2016-03-07
 GIT_COMMIT := $(shell git rev-parse --short HEAD 2>/dev/null || echo nogit)
@@ -21,7 +22,8 @@ INPUT_SHA256 := $(shell awk '$$2=="$(RAW_CSV)"{print $$1}' data/raw/SHA256SUMS 2
 CONFIG_ENV := $(foreach v,$(CONFIG_VARS),-e $(v)=$($(v))) -e INPUT_SHA256=$(INPUT_SHA256)
 
 .PHONY: init build up down nuke ps logs hdfs-init smoke fetch notebook test lint \
-        submit land ingest scale verify
+        submit land ingest scale verify smoke-iceberg load-a load-b load-c load-cp parity \
+        footprint phase2
 
 init:
 	@git rev-parse --git-dir >/dev/null 2>&1 || git init -q
@@ -71,8 +73,9 @@ lint:
 	uv run ruff check .
 
 submit:
-	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e RUN_ID=$(RUN_ID) $(CONFIG_ENV) spark-master \
-	  /opt/spark/bin/spark-submit /workspace/jobs/$(JOB).py
+	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e RUN_ID=$(RUN_ID) $(CONFIG_ENV) \
+	  -e CLICKHOUSE_USER=$(CLICKHOUSE_USER) -e CLICKHOUSE_PASSWORD=$(CLICKHOUSE_PASSWORD) \
+	  spark-master /opt/spark/bin/spark-submit /workspace/$(JOB_DIR)/$(JOB).py
 
 land:
 	$(DC) exec -T namenode bash -c '\
@@ -90,3 +93,33 @@ scale:
 
 verify:
 	$(MAKE) submit JOB=verify
+
+smoke-iceberg:
+	./scripts/smoke_iceberg.sh
+
+load-a:
+	$(MAKE) submit JOB_DIR=loaders JOB=arm_a
+
+load-b:
+	$(MAKE) submit JOB_DIR=loaders JOB=arm_b
+
+load-c:
+	$(MAKE) submit JOB_DIR=loaders JOB=arm_c
+
+load-cp:
+	$(MAKE) submit JOB_DIR=loaders JOB=arm_c_prime
+
+parity:
+	$(MAKE) submit JOB_DIR=parity JOB=check_parity
+
+footprint:
+	$(MAKE) submit JOB_DIR=loaders JOB=footprint
+
+phase2:
+	$(MAKE) smoke-iceberg
+	$(MAKE) load-a
+	$(MAKE) load-b
+	$(MAKE) load-c
+	$(MAKE) load-cp
+	$(MAKE) footprint
+	$(MAKE) parity
