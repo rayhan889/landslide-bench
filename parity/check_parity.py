@@ -1,9 +1,10 @@
 import json
 from pathlib import Path
 
+from pyspark.errors import PySparkException
+
 import ch
 import common as C
-from pyspark.errors import PySparkException
 
 GOLDEN_RUN = "20261201T124740Z-86e6d0d"
 SPARK_SQL = Path(__file__).with_name("golden_spark.sql")

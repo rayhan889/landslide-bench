@@ -115,7 +115,7 @@ parity:
 footprint:
 	$(MAKE) submit JOB_DIR=loaders JOB=footprint
 
-phase2:
+p2:
 	$(MAKE) smoke-iceberg
 	$(MAKE) load-a
 	$(MAKE) load-b

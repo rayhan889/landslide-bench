@@ -2,17 +2,27 @@ import json
 import os
 import statistics
 import time
-from contextlib import contextmanager
 from collections.abc import Callable
-from datetime import datetime, timezone
+from contextlib import contextmanager
+from datetime import UTC, datetime
 from functools import partial
 from pathlib import Path
 
 from pyspark.sql import Column, DataFrame, SparkSession
 from pyspark.sql import functions as F
 from pyspark.sql.types import (
-    BooleanType, ByteType, DateType, DoubleType, FloatType, IntegerType, LongType,
-    ShortType, StringType, StructField, StructType, TimestampType,
+    BooleanType,
+    ByteType,
+    DateType,
+    DoubleType,
+    FloatType,
+    IntegerType,
+    LongType,
+    ShortType,
+    StringType,
+    StructField,
+    StructType,
+    TimestampType,
 )
 
 SCHEMA_VERSION = "schema_v1"
@@ -143,7 +153,7 @@ def get_spark(app_name: str) -> SparkSession:
 def new_run_id() -> str:
     if os.environ.get("RUN_ID"):
         return os.environ["RUN_ID"]
-    ts = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    ts = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
     return f"{ts}-{os.environ.get('GIT_COMMIT', 'nogit')}"
 
 

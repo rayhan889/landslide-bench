@@ -1,0 +1,98 @@
+{
+  "run_id": "20261206T090246Z-6d88905",
+  "config": {
+    "images": {
+      "SPARK_VERSION": "4.0.2",
+      "SPARK_BASE_IMAGE": "apache/spark:4.0.2-scala2.13-java17-ubuntu",
+      "ICEBERG_VERSION": "1.11.0",
+      "HADOOP_VERSION": "3.4.1",
+      "HADOOP_JRE_IMAGE": "eclipse-temurin:11-jre-jammy",
+      "CLICKHOUSE_IMAGE": "clickhouse/clickhouse-server:26.8",
+      "UV_VERSION": "0.11.32"
+    },
+    "limits": {
+      "NAMENODE_CPUS": "1",
+      "NAMENODE_MEM": "1g",
+      "DATANODE_CPUS": "1",
+      "DATANODE_MEM": "1536m",
+      "SPARK_MASTER_CPUS": "1",
+      "SPARK_MASTER_MEM": "2g",
+      "SPARK_WORKER_CPUS": "3",
+      "SPARK_WORKER_MEM": "4g",
+      "SPARK_WORKER_CORES": "3",
+      "SPARK_WORKER_MEMORY": "3g",
+      "CLICKHOUSE_CPUS": "4",
+      "CLICKHOUSE_MEM": "6g"
+    },
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04"
+  },
+  "canonical": {
+    "sf1": {
+      "bytes": 1960659,
+      "files": 1
+    },
+    "sf100": {
+      "bytes": 27742067,
+      "files": 2
+    }
+  },
+  "arm_a": {
+    "sf1": {
+      "bytes": 2310756,
+      "files": 21
+    },
+    "sf100": {
+      "bytes": 26524408,
+      "files": 21
+    }
+  },
+  "arm_b": {
+    "sf1": {
+      "bytes": 2369390,
+      "files": 29,
+      "data": {
+        "bytes": 2339251,
+        "files": 23
+      },
+      "metadata": {
+        "bytes": 30139,
+        "files": 6
+      }
+    },
+    "sf100": {
+      "bytes": 26587832,
+      "files": 29,
+      "data": {
+        "bytes": 26557227,
+        "files": 23
+      },
+      "metadata": {
+        "bytes": 30605,
+        "files": 6
+      }
+    }
+  },
+  "arm_c": {
+    "sf1": {
+      "bytes": 3660451,
+      "parts": 21,
+      "uncompressed_bytes": 7673390
+    },
+    "sf100": {
+      "bytes": 47292060,
+      "parts": 21,
+      "uncompressed_bytes": 768423400
+    }
+  },
+  "arm_c_prime": {
+    "sf1": {
+      "bytes": 0,
+      "files": 0
+    },
+    "sf100": {
+      "bytes": 0,
+      "files": 0
+    }
+  }
+}

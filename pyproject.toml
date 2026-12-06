@@ -22,4 +22,5 @@ dev = [
 pythonpath = ["jobs", "parity"]
 
 [tool.ruff]
+src = [".", "jobs", "loaders", "parity"]
 line-length = 100
