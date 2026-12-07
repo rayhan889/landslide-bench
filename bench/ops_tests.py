@@ -3,11 +3,16 @@
 T1 add a column, T2 delete one country, T3 read the table as it was before T2.
 C' is a ClickHouse table over B's ops copy, so it shows how ClickHouse sees B's changes.
 Run through `make ops`. Results go to results/runs/<RUN_ID>/ops.json.
+
+The whole sequence runs OPS_REPEATS times (default 3), each time on freshly built copies.
+The last repetition writes the detailed entries. Every repetition adds its write times to
+`repeats`, so the report can show median, min and max.
 """
 
+import os
 import statistics
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from pyspark.errors import PySparkException
 from pyspark.sql import Column, DataFrame, SparkSession
@@ -26,6 +31,8 @@ NEW_COLUMN = "reviewed"
 OBSERVED_QUERIES = ("Q1", "Q4", "Q5")
 LATENCY_RUNS = 3
 RESULTS = "ops.json"
+REPEATS = int(os.environ.get("OPS_REPEATS", "3"))
+TIME_KEYS = ("sec", "optimize_sec")
 ARMS = ("arm_a", "arm_b", "arm_c", "arm_c_prime")
 SOURCE_C = "arm_c"
 DELETE_MODE = "write.delete.mode"
@@ -41,9 +48,18 @@ class Ops:
     b_path: str = C.ops_arm_b_path(SF)
     c_table: str = ch.table("ops_arm_c", SF)
     cp_table: str = ch.table("ops_arm_c_prime", SF)
+    final: bool = True
+    times: dict[str, list[float]] = field(default_factory=dict)
 
     def record(self, test: str, arm: str, entry: dict) -> None:
-        C.update_record(self.run_id, RESULTS, [test, arm], entry)
+        for key in TIME_KEYS:
+            if key in entry:
+                self.times.setdefault(f"{test}/{arm}/{key}", []).append(entry[key])
+        if self.final:
+            C.update_record(self.run_id, RESULTS, [test, arm], entry)
+
+    def save_repeats(self, done: int) -> None:
+        C.update_record(self.run_id, RESULTS, ["repeats"], {"count": done, "times": self.times})
 
 
 def safe(fn: Callable[[], dict]) -> dict:
@@ -355,19 +371,30 @@ def t3_time_travel(ops: Ops, before: dict, facts: dict) -> None:
     ops.record("T3", "facts", {"snapshot_id": snapshot, "rows_before_t2": rows_before})
 
 
+def run_once(ops: Ops) -> None:
+    timings = setup(ops)
+    if ops.final:
+        C.update_record(ops.run_id, RESULTS, ["setup"], {"sec": timings, **settings_in_force(ops)})
+    before = {arm: observe(ops, arm) for arm in ARMS}
+    if ops.final:
+        C.update_record(
+            ops.run_id, RESULTS, ["baseline"], {"observed": before, "footprint": footprints(ops)}
+        )
+    t1_add_column(ops, before)
+    facts = t2_delete_country(ops, before)
+    t3_time_travel(ops, before, facts)
+
+
 def main() -> None:
     run_id = C.new_run_id()
     spark = C.get_spark("ops_tests")
     ops = Ops(spark, run_id, C.ops_arm_a_path(SF))
-    timings = setup(ops)
-    C.update_record(run_id, RESULTS, ["setup"], {"sec": timings, **settings_in_force(ops)})
-    before = {arm: observe(ops, arm) for arm in ARMS}
-    C.update_record(
-        run_id, RESULTS, ["baseline"], {"observed": before, "footprint": footprints(ops)}
-    )
-    t1_add_column(ops, before)
-    facts = t2_delete_country(ops, before)
-    t3_time_travel(ops, before, facts)
+    for rep in range(REPEATS):
+        print(f"--- repetition {rep + 1} of {REPEATS}")
+        ops.a_path = C.ops_arm_a_path(SF)
+        ops.final = rep == REPEATS - 1
+        run_once(ops)
+        ops.save_repeats(rep + 1)
     spark.stop()
     print(f"ops tests done: {C.RUNS_DIR / run_id / RESULTS}")
 

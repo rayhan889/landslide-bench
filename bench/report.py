@@ -7,6 +7,7 @@ Writes results/report/phase3_results.md and two SVG charts.
 import argparse
 import json
 import math
+import statistics
 from pathlib import Path
 
 RUNS = Path("results/runs")
@@ -37,6 +38,10 @@ OBSERVED = ("Q1", "Q4", "Q5")
 LIGHT = ("#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac")
 DARK = ("#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b")
 TICKS_MS = (0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000)
+TICKS_S = (0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30)
+OPS_ARMS = ("arm_a", "arm_b", "arm_c", "arm_c_prime")
+READ_STATES = ("Baseline", "After T1", "After T2", "After optimize")
+READ_QUERIES = ("Q1", "Q4")
 
 
 def load(run: str | None, name: str) -> dict | None:
@@ -49,6 +54,10 @@ def fmt_ms(sec: float | None) -> str:
         return "–"
     ms = sec * 1000
     return f"{ms:.1f}" if ms < 10 else f"{ms:.0f}"
+
+
+def fmt_sec(sec: float) -> str:
+    return f"{sec * 1000:.0f} ms" if sec < 0.1 else f"{sec:.2f} s"
 
 
 def fmt_mb(size: float | None) -> str:
@@ -132,7 +141,7 @@ def clickhouse_memory_table(q: dict, sf: str) -> str:
 
 
 def resource_cell(res: dict, entry: dict, arm: str) -> str:
-    label = entry["warm"]["runs"][0]["label"]
+    label = entry["cold"]["label"]
     found = res["runs"][label][PRIMARY_SERVICE[arm]]
     if found["peak_cpu_pct"] is None:
         return "–"
@@ -140,10 +149,11 @@ def resource_cell(res: dict, entry: dict, arm: str) -> str:
 
 
 def resource_table(q: dict, res: dict, sf: str) -> str:
+    arms = ("arm_a", "arm_b")
     rows = [
-        [qid, *[resource_cell(res, q[arm][sf][qid], arm) for arm in ARMS]] for qid in query_ids(q)
+        [qid, *[resource_cell(res, q[arm][sf][qid], arm) for arm in arms]] for qid in query_ids(q)
     ]
-    return md_table(["Query", *[LABEL[a] for a in ARMS]], rows)
+    return md_table(["Query", *[LABEL[a] for a in arms]], rows)
 
 
 def parity_table(parity: dict, row_parity: dict) -> str:
@@ -200,6 +210,11 @@ def startup_text(startup: dict | None) -> str:
 
 def fp_delta(entry: dict) -> str:
     before, after = entry.get("footprint_before"), entry.get("footprint_after")
+    if entry.get("files_before") is not None:
+        keys = ("files_before", "files_after")
+        files = [sum(c["files"] for c in entry[k].values()) for k in keys]
+        size = [sum(c.get("bytes", 0) for c in entry[k].values()) for k in keys]
+        return f"{(size[1] - size[0]) / 1e6:+.2f} MB, {files[1] - files[0]:+d} files"
     if entry.get("footprint_added"):
         added = entry["footprint_added"]
         return f"+{fmt_mb(added['bytes'])} MB, {added['files']} files written"
@@ -212,16 +227,35 @@ def fp_delta(entry: dict) -> str:
     )
 
 
-def ops_cell(entry: dict | None) -> str:
+def spread_text(values: list[float]) -> str:
+    if len(values) < 2:
+        return fmt_sec(values[0])
+    middle = fmt_sec(statistics.median(values))
+    return f"{middle} [{fmt_sec(min(values))}–{fmt_sec(max(values))}]"
+
+
+def repeat_times(ops: dict, test: str, arm: str) -> dict[str, list[float]]:
+    found = (ops.get("repeats") or {}).get("times", {})
+    return {
+        key: found[f"{test}/{arm}/{key}"]
+        for key in ("sec", "optimize_sec")
+        if f"{test}/{arm}/{key}" in found
+    }
+
+
+def ops_cell(entry: dict | None, times: dict[str, list[float]] | None = None) -> str:
     if entry is None:
         return "–"
     if entry.get("supported") is False:
         return "not supported"
+    times = times or {}
     parts = []
     if "sec" in entry:
-        parts.append(f"{entry['sec']:.2f} s")
+        parts.append(spread_text(times.get("sec") or [entry["sec"]]))
     if "optimize_sec" in entry:
-        parts.append(f"+ {entry['optimize_sec']:.2f} s optimize")
+        parts.append(
+            f"+ {spread_text(times.get('optimize_sec') or [entry['optimize_sec']])} optimize"
+        )
     if "sees_without_recreate" in entry:
         if entry["sees_without_recreate"]:
             parts.append("sees change as is")
@@ -237,7 +271,10 @@ def ops_cell(entry: dict | None) -> str:
 def ops_matrix(ops: dict) -> str:
     arms = ("arm_a", "arm_b", "arm_c", "arm_c_prime")
     names = {"T1": "T1 add column", "T2": "T2 delete one country", "T3": "T3 read before T2"}
-    rows = [[names[t], *[ops_cell(ops[t].get(arm)) for arm in arms]] for t in names]
+    rows = [
+        [names[t], *[ops_cell(ops[t].get(arm), repeat_times(ops, t, arm)) for arm in arms]]
+        for t in names
+    ]
     return md_table(
         [
             "Test",
@@ -274,8 +311,8 @@ def ops_latency(ops: dict) -> str:
     return md_table(headers, rows)
 
 
-def tick_positions(low: float, high: float) -> list[float]:
-    return [t for t in TICKS_MS if low <= t <= high]
+def tick_positions(low: float, high: float, ticks: tuple = TICKS_MS) -> list[float]:
+    return [t for t in ticks if low <= t <= high]
 
 
 def log_scale(value: float, low: float, high: float, left: float, width: float) -> float:
@@ -288,6 +325,9 @@ def svg_style() -> str:
     light = ";".join(f"--s{i}:{c}" for i, c in enumerate(LIGHT))
     dark = ";".join(f"--s{i}:{c}" for i, c in enumerate(DARK))
     classes = " ".join(f".s{i}{{fill:var(--s{i})}}" for i in range(len(LIGHT)))
+    classes += " " + " ".join(
+        f".l{i}{{stroke:var(--s{i});stroke-width:2}}" for i in range(len(LIGHT))
+    )
     return (
         "<style>"
         f"svg{{--surface:#ffffff;--text:#191919;--muted:#666666;--grid:#e5e5e5;{light}}}"
@@ -393,8 +433,123 @@ LIMITS = (
         "- **Bytes read are not comparable across engines.** Spark counts the size of files "
         "selected. ClickHouse counts uncompressed bytes. Use rows read within one engine."
     ),
+    (
+        "- **Few repetitions of the operations tests.** Times are the median of a few runs. "
+        "Adding a column to B took 0.54 s in run `20261207T122603Z-68cc8b5` and 0.04 s in "
+        "run `20261207T123050Z-fb3726b`, so read them as orders of magnitude."
+    ),
     "- **Gaps inside the noise.** A gap counts only when the warm min-max ranges do not overlap.",
 )
+
+
+def axis_sec(value: float) -> str:
+    return f"{value * 1000:g} ms" if value < 1 else f"{value:g} s"
+
+
+def range_dot_svg(
+    title: str,
+    rows: list[tuple[str, list[tuple[int, str, float, float, float]]]],
+    ticks: tuple,
+    tick_label,
+    unit: str,
+) -> str:
+    """Dot per point at its median, 2px line from min to max. Point = (slot, name, med, lo, hi)."""
+    values = [v for _, points in rows for _, _, med, lo, hi in points for v in (lo, hi, med)]
+    low, high = min(values) * 0.7, max(values) * 1.4
+    left, width, top, row = 190, 540, 70, 34
+    height = top + row * len(rows) + 44
+    legend = {}
+    for _, points in rows:
+        for slot, name, *_ in points:
+            legend.setdefault(slot, name)
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 {height}" role="img">',
+        svg_style(),
+        f'<rect class="bg" width="760" height="{height}"/>',
+        f'<text class="h" x="16" y="24">{title}</text>',
+    ]
+    for n, (slot, name) in enumerate(sorted(legend.items())):
+        x = 16 + n * 120
+        out.append(f'<circle class="s{slot} ring" cx="{x + 5}" cy="46" r="5"/>')
+        out.append(f'<text class="t" x="{x + 16}" y="50">{name}</text>')
+    axis_y = top + row * len(rows)
+    for tick in tick_positions(low, high, ticks):
+        x = log_scale(tick, low, high, left, width)
+        out.append(f'<line class="g" x1="{x:.1f}" y1="{top - 8}" x2="{x:.1f}" y2="{axis_y}"/>')
+        label = tick_label(tick)
+        out.append(
+            f'<text class="m" x="{x:.1f}" y="{axis_y + 18}" text-anchor="middle">{label}</text>'
+        )
+    out.append(
+        f'<text class="m" x="{left + width}" y="{axis_y + 36}" text-anchor="end">{unit}</text>'
+    )
+    for r, (label, points) in enumerate(rows):
+        y = top + r * row + row / 2
+        out.append(f'<text class="t" x="16" y="{y + 4:.1f}">{label}</text>')
+        for slot, name, med, lo, hi in points:
+            x0, x1 = (log_scale(v, low, high, left, width) for v in (lo, hi))
+            if hi > lo:
+                out.append(
+                    f'<line class="l{slot}" x1="{x0:.1f}" y1="{y:.1f}" x2="{x1:.1f}" y2="{y:.1f}"/>'
+                )
+            x = log_scale(med, low, high, left, width)
+            tip = f"{label} · {name} · {tick_label(med)} ({tick_label(lo)} to {tick_label(hi)})"
+            out.append(
+                f'<circle class="s{slot} ring" cx="{x:.1f}" cy="{y:.1f}" r="5">'
+                f"<title>{tip}</title></circle>"
+            )
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+def time_points(ops: dict, test: str, key: str, arms: tuple[str, ...]) -> list:
+    found = []
+    for arm in arms:
+        values = repeat_times(ops, test, arm).get(key)
+        if values is None and ops[test].get(arm, {}).get(key) is not None:
+            values = [ops[test][arm][key]]
+        if values:
+            slot = ARMS.index(arm)
+            found.append((slot, LABEL[arm], statistics.median(values), min(values), max(values)))
+    return found
+
+
+def ops_time_svg(ops: dict) -> str:
+    plan = (
+        ("T1 add column", "T1", "sec", ("arm_a", "arm_b", "arm_c")),
+        ("T2 delete one country", "T2", "sec", ("arm_a", "arm_b", "arm_c")),
+        ("T2 optimize (C)", "T2", "optimize_sec", ("arm_c",)),
+        ("T3 read before T2", "T3", "sec", ("arm_b", "arm_c_prime")),
+    )
+    rows = [(label, time_points(ops, t, key, arms)) for label, t, key, arms in plan]
+    count = (ops.get("repeats") or {}).get("count", 1)
+    title = f"Write operation time, SF100 (median, line = min to max of {count})"
+    return range_dot_svg(title, rows, TICKS_S, axis_sec, "seconds (log scale)")
+
+
+def observed_latency(ops: dict, arm: str, qid: str) -> list[float | None]:
+    t2 = ops["T2"].get(arm, {})
+    states = [
+        ops["baseline"]["observed"].get(arm),
+        ops["T1"].get(arm),
+        t2.get("after_delete", t2),
+        t2.get("after_optimize"),
+    ]
+    return [(state or {}).get("latency_sec", {}).get(qid) for state in states]
+
+
+def ops_read_svg(ops: dict, qid: str) -> str:
+    rows = []
+    for arm in OPS_ARMS:
+        found = observed_latency(ops, arm, qid)
+        points = [
+            (slot, READ_STATES[slot], sec * 1000, sec * 1000, sec * 1000)
+            for slot, sec in enumerate(found)
+            if sec is not None
+        ]
+        rows.append((LABEL[arm], points))
+    title = f"{qid} warm median latency after each operation, SF100"
+    return range_dot_svg(title, rows, TICKS_MS, lambda v: f"{v:.3g} ms", "ms (log scale)")
 
 
 def config_block(q: dict) -> str:
@@ -460,7 +615,12 @@ def build(runs: dict[str, str | None]) -> tuple[str, dict[str, str]]:
         "",
         f"## 5. Work and resources (run `{runs['queries']}`)",
         "",
-        "Rows read by the scan (SF100, first warm run). Spark also shows files read.",
+        (
+            "Rows read by the scan (SF100, first warm run). Spark also shows files read. "
+            "Spark Q2 shows more rows than the table holds (1,103,300). A final ORDER BY over the "
+            "scan probably makes Spark read the input a second time to sample range bounds. "
+            "This is not verified, so treat Spark rows read for Q2 as unreliable."
+        ),
         "",
         work_table(q, "sf100"),
         "",
@@ -468,14 +628,39 @@ def build(runs: dict[str, str | None]) -> tuple[str, dict[str, str]]:
         "",
         clickhouse_memory_table(q, "sf100"),
         "",
-        "Peak CPU and container memory of the engine container (SF100, first warm run).",
+        (
+            "Peak CPU and container memory of the Spark worker during the cold run (SF100). "
+            "A cold run lasts 3 to 5 s, so it spans several 0.5 s samples. ClickHouse queries are "
+            "shorter than one sample, so container CPU is not reported per query. "
+            "The memory table above is the per-query figure for ClickHouse."
+        ),
         "",
         resource_table(q, res, "sf100"),
         "",
     ]
     out += ["## 6. Operations (run `" + str(runs["ops"]) + "`)", ""]
     if ops:
-        out += [ops_matrix(ops), "", "Change in footprint:", "", ops_footprint(ops), ""]
+        count = (ops.get("repeats") or {}).get("count", 1)
+        out += [
+            (
+                f"Time of the change itself: median [min–max] of {count} repetitions, each on "
+                "freshly built copies. Counts and footprint come from the last repetition."
+            ),
+            "",
+            ops_matrix(ops),
+            "",
+            "![Write operation time](ops_time_sf100.svg)",
+            "",
+            "Change in footprint:",
+            "",
+            ops_footprint(ops),
+            "",
+        ]
+        out += [
+            f"![{q_} latency after each operation](ops_read_{q_.lower()}_sf100.svg)"
+            for q_ in READ_QUERIES
+        ]
+        out += [""]
         out += ["Warm median latency of Q1, Q4, Q5 after each test:", "", ops_latency(ops), ""]
     else:
         out += ["Not run yet.", ""]
@@ -487,6 +672,10 @@ def build(runs: dict[str, str | None]) -> tuple[str, dict[str, str]]:
         "latency_sf100.svg": latency_svg(q, "sf100"),
         "footprint_sf100.svg": footprint_svg(footprint, "sf100"),
     }
+    if ops:
+        charts["ops_time_sf100.svg"] = ops_time_svg(ops)
+        for qid in READ_QUERIES:
+            charts[f"ops_read_{qid.lower()}_sf100.svg"] = ops_read_svg(ops, qid)
     return "\n".join(out), charts
 
 

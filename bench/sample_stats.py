@@ -27,8 +27,11 @@ PROJECT = "landslide"
 SPARK = ("spark-master", "spark-worker")
 CLICKHOUSE = ("clickhouse",)
 ARM_SERVICES = {
-    "arm_a": SPARK, "arm_b": SPARK,
-    "arm_c": CLICKHOUSE, "arm_c_zstd": CLICKHOUSE, "arm_c_prime": CLICKHOUSE,
+    "arm_a": SPARK,
+    "arm_b": SPARK,
+    "arm_c": CLICKHOUSE,
+    "arm_c_zstd": CLICKHOUSE,
+    "arm_c_prime": CLICKHOUSE,
 }
 READ_TIME = re.compile(r"^(.{19})(?:\.(\d+))?Z$")
 
@@ -46,7 +49,9 @@ class UnixConnection(http.client.HTTPConnection):
 def docker_socket() -> str:
     host = subprocess.run(
         ["docker", "context", "inspect", "--format", "{{.Endpoints.docker.Host}}"],
-        capture_output=True, text=True, check=True,
+        capture_output=True,
+        text=True,
+        check=True,
     ).stdout.strip()
     return host.removeprefix("unix://")
 
@@ -116,7 +121,8 @@ def windows(samples: list[dict]) -> dict[str, list[dict]]:
     for service, points in by_service.items():
         found[service] = [
             {
-                "start": a["read"], "end": b["read"],
+                "start": a["read"],
+                "end": b["read"],
                 "cpu_pct": 100 * (b["cpu_ns"] - a["cpu_ns"]) / ((b["read"] - a["read"]) * 1e9),
                 "mem_bytes": b["mem_bytes"],
             }
@@ -160,8 +166,11 @@ def summarize(run_id: str) -> None:
         }
         for arm, run in query_runs(queries)
     }
-    missing = [label for label, found in resources.items()
-               if any(p["windows"] == 0 for p in found.values())]
+    missing = [
+        label
+        for label, found in resources.items()
+        if any(p["windows"] == 0 for p in found.values())
+    ]
     out = {"run_id": run_id, "interval_sec": INTERVAL_SEC, "runs": resources, "missing": missing}
     (folder / "resources.json").write_text(json.dumps(out, indent=2))
     print(f"resources: {len(resources)} query runs, {len(missing)} without samples")

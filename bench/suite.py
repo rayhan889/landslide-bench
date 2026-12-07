@@ -116,8 +116,12 @@ def summary(runs: list[dict]) -> dict:
 
 
 def timed_rounds(
-    prefix: str, mode: str, arms: list[str], qids: list[str],
-    execute: Callable[[str, str, str], dict], expected: dict[str, dict],
+    prefix: str,
+    mode: str,
+    arms: list[str],
+    qids: list[str],
+    execute: Callable[[str, str, str], dict],
+    expected: dict[str, dict],
 ) -> dict[tuple[str, str], list[dict]]:
     rounds = 1 if mode == "cold" else WARM_RUNS
     runs: dict[tuple[str, str], list[dict]] = {(a, q): [] for a in arms for q in qids}

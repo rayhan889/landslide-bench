@@ -63,3 +63,24 @@ def test_log_scale_puts_the_low_bound_at_the_left_edge():
     assert R.log_scale(1, 1, 100, 64, 640) == 64
     assert R.log_scale(100, 1, 100, 64, 640) == 704
     assert R.tick_positions(0.8, 120) == [1, 2, 5, 10, 20, 50, 100]
+
+
+def test_fmt_sec_switches_to_ms_under_a_tenth_of_a_second():
+    assert R.fmt_sec(0.003) == "3 ms"
+    assert R.fmt_sec(1.5) == "1.50 s"
+
+
+def test_fp_delta_for_metadata_only_change_shows_no_files():
+    entry = {"files_before": {"data": {"files": 23}}, "files_after": {"data": {"files": 23}}}
+    assert R.fp_delta(entry) == "+0.00 MB, +0 files"
+
+
+def test_spread_text_shows_median_and_range_for_repeats():
+    assert R.spread_text([0.5, 0.04, 0.1]) == "100 ms [40 ms–0.50 s]"
+    assert R.spread_text([0.04]) == "40 ms"
+
+
+def test_repeat_times_reads_keys_of_one_test_and_arm():
+    ops = {"repeats": {"times": {"T2/arm_c/sec": [1, 2], "T2/arm_c/optimize_sec": [3]}}}
+    assert R.repeat_times(ops, "T2", "arm_c") == {"sec": [1, 2], "optimize_sec": [3]}
+    assert R.repeat_times({}, "T1", "arm_a") == {}

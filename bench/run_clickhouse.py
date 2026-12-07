@@ -5,8 +5,10 @@ import common as C
 import suite as S
 
 RECORDED_SETTINGS = (
-    "use_query_cache", "use_query_condition_cache",
-    "use_iceberg_partition_pruning", "use_iceberg_metadata_files_cache",
+    "use_query_cache",
+    "use_query_condition_cache",
+    "use_iceberg_partition_pruning",
+    "use_iceberg_metadata_files_cache",
 )
 LOG_COLUMNS = "query_duration_ms, read_rows, read_bytes, memory_usage, result_rows"
 
