@@ -1,0 +1,215 @@
+{
+  "run_id": "20261207T121304Z-68cc8b5",
+  "config": {
+    "images": {
+      "SPARK_VERSION": "4.0.2",
+      "SPARK_BASE_IMAGE": "apache/spark:4.0.2-scala2.13-java17-ubuntu",
+      "ICEBERG_VERSION": "1.11.0",
+      "HADOOP_VERSION": "3.4.1",
+      "HADOOP_JRE_IMAGE": "eclipse-temurin:11-jre-jammy",
+      "CLICKHOUSE_IMAGE": "clickhouse/clickhouse-server:26.8",
+      "UV_VERSION": "0.11.32"
+    },
+    "limits": {
+      "NAMENODE_CPUS": "1",
+      "NAMENODE_MEM": "1g",
+      "DATANODE_CPUS": "1",
+      "DATANODE_MEM": "1536m",
+      "SPARK_MASTER_CPUS": "1",
+      "SPARK_MASTER_MEM": "2g",
+      "SPARK_WORKER_CPUS": "3",
+      "SPARK_WORKER_MEM": "4g",
+      "SPARK_WORKER_CORES": "3",
+      "SPARK_WORKER_MEMORY": "3g",
+      "CLICKHOUSE_CPUS": "4",
+      "CLICKHOUSE_MEM": "6g"
+    },
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04",
+    "git_dirty": false
+  },
+  "arm_a": {
+    "sf1": {
+      "seconds": [
+        2.049,
+        0.885,
+        3.103
+      ],
+      "median_sec": 2.049,
+      "rows_per_sec": 5385
+    },
+    "sf100": {
+      "seconds": [
+        4.607,
+        2.976,
+        3.202
+      ],
+      "median_sec": 3.202,
+      "rows_per_sec": 344566
+    }
+  },
+  "arm_b": {
+    "sf1": {
+      "seconds": [
+        3.252,
+        3.481,
+        2.015
+      ],
+      "median_sec": 3.252,
+      "rows_per_sec": 3393
+    },
+    "sf100": {
+      "seconds": [
+        4.641,
+        3.415,
+        5.399
+      ],
+      "median_sec": 4.641,
+      "rows_per_sec": 237729
+    }
+  },
+  "arm_c": {
+    "sf1": {
+      "insert": {
+        "seconds": [
+          0.064,
+          0.048,
+          0.047
+        ],
+        "median_sec": 0.048,
+        "rows_per_sec": 229854
+      },
+      "optimize": {
+        "seconds": [
+          0.041,
+          0.04,
+          0.042
+        ],
+        "median_sec": 0.041,
+        "rows_per_sec": 269098
+      },
+      "parts_before": [
+        21,
+        21,
+        21
+      ],
+      "parts_after": [
+        21,
+        21,
+        21
+      ]
+    },
+    "sf100": {
+      "insert": {
+        "seconds": [
+          1.175,
+          0.798,
+          0.797
+        ],
+        "median_sec": 0.798,
+        "rows_per_sec": 1382581
+      },
+      "optimize": {
+        "seconds": [
+          0.547,
+          0.486,
+          0.514
+        ],
+        "median_sec": 0.514,
+        "rows_per_sec": 2146498
+      },
+      "parts_before": [
+        43,
+        46,
+        43
+      ],
+      "parts_after": [
+        21,
+        21,
+        21
+      ]
+    }
+  },
+  "arm_c_zstd": {
+    "sf1": {
+      "insert": {
+        "seconds": [
+          0.05,
+          0.045,
+          0.046
+        ],
+        "median_sec": 0.046,
+        "rows_per_sec": 239848
+      },
+      "optimize": {
+        "seconds": [
+          0.049,
+          0.045,
+          0.047
+        ],
+        "median_sec": 0.047,
+        "rows_per_sec": 234745
+      },
+      "parts_before": [
+        21,
+        21,
+        21
+      ],
+      "parts_after": [
+        21,
+        21,
+        21
+      ]
+    },
+    "sf100": {
+      "insert": {
+        "seconds": [
+          0.955,
+          0.897,
+          0.871
+        ],
+        "median_sec": 0.897,
+        "rows_per_sec": 1229989
+      },
+      "optimize": {
+        "seconds": [
+          0.739,
+          0.602,
+          0.596
+        ],
+        "median_sec": 0.602,
+        "rows_per_sec": 1832724
+      },
+      "parts_before": [
+        46,
+        43,
+        46
+      ],
+      "parts_after": [
+        21,
+        21,
+        21
+      ]
+    }
+  },
+  "arm_c_prime": {
+    "sf1": {
+      "seconds": [
+        0.02,
+        0.004,
+        0.002
+      ],
+      "median_sec": 0.004,
+      "rows_per_sec": 2758250
+    },
+    "sf100": {
+      "seconds": [
+        0.004,
+        0.003,
+        0.003
+      ],
+      "median_sec": 0.003,
+      "rows_per_sec": 367766667
+    }
+  }
+}

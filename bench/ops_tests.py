@@ -238,7 +238,10 @@ def not_deleted(column: str = "country_code") -> Column:
 
 
 def rewrite_years(ops: Ops, years: list[int]) -> None:
-    """Rewrite only the year folders that hold the country: write to staging, then swap."""
+    """Rewrite only the year folders that hold the country: write to staging, then swap.
+
+    A year whose rows are all deleted has no staged folder, so its folder is only removed.
+    """
     spark = ops.spark
     stage = f"{ops.a_path}_t2_stage"
     C.hdfs_delete(spark, stage)
@@ -246,7 +249,8 @@ def rewrite_years(ops: Ops, years: list[int]) -> None:
     arm_a.write(frame.where(not_deleted()), stage)
     for year in years:
         C.hdfs_delete(spark, f"{ops.a_path}/event_year={year}")
-        C.hdfs_rename(spark, f"{stage}/event_year={year}", f"{ops.a_path}/event_year={year}")
+        if C.hdfs_files(spark, f"{stage}/event_year={year}"):
+            C.hdfs_rename(spark, f"{stage}/event_year={year}", f"{ops.a_path}/event_year={year}")
     C.hdfs_delete(spark, stage)
 
 
