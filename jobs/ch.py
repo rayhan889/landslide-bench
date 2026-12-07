@@ -40,8 +40,10 @@ def query(sql: str, **settings) -> str:
         raise RuntimeError(error.read().decode()) from error
 
 
-def rows(sql: str) -> list[dict]:
-    body = query(sql, default_format="JSONEachRow", output_format_json_quote_64bit_integers=0)
+def rows(sql: str, **settings) -> list[dict]:
+    body = query(
+        sql, default_format="JSONEachRow", output_format_json_quote_64bit_integers=0, **settings
+    )
     return [json.loads(line) for line in body.splitlines()]
 
 

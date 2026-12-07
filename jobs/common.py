@@ -233,14 +233,21 @@ def load_entry(seconds: list[float], rows: int) -> dict:
     return {"seconds": seconds, "median_sec": median, "rows_per_sec": round(rows / median)}
 
 
-def record(run_id: str, name: str, arm: str, sf: int, entry: dict) -> None:
+def update_record(run_id: str, name: str, keys: list[str], entry: object) -> None:
     path = RUNS_DIR / run_id / name
     data = json.loads(path.read_text()) if path.exists() else {
         "run_id": run_id, "config": run_config(),
     }
-    data.setdefault(arm, {})[f"sf{sf}"] = entry
+    node = data
+    for key in keys[:-1]:
+        node = node.setdefault(key, {})
+    node[keys[-1]] = entry
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, default=str))
+
+
+def record(run_id: str, name: str, arm: str, sf: int, entry: dict) -> None:
+    update_record(run_id, name, [arm, f"sf{sf}"], entry)
 
 
 def run_arm(

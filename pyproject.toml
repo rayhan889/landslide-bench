@@ -19,8 +19,8 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-pythonpath = ["jobs", "parity"]
+pythonpath = ["jobs", "parity", "bench"]
 
 [tool.ruff]
-src = [".", "jobs", "loaders", "parity"]
+src = [".", "jobs", "loaders", "parity", "bench"]
 line-length = 100

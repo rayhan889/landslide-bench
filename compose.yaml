@@ -26,7 +26,7 @@ x-spark: &spark
   restart: unless-stopped
   environment:
     HADOOP_CONF_DIR: /opt/hadoop-conf
-    PYTHONPATH: /workspace/jobs:/workspace/loaders:/workspace/parity
+    PYTHONPATH: /workspace/jobs:/workspace/loaders:/workspace/parity:/workspace/bench
     SPARK_DAEMON_MEMORY: 512m
     SPARK_VERSION: ${SPARK_VERSION}
   volumes:
@@ -35,6 +35,7 @@ x-spark: &spark
     - ./jobs:/workspace/jobs:ro
     - ./loaders:/workspace/loaders:ro
     - ./parity:/workspace/parity:ro
+    - ./bench:/workspace/bench:ro
     - ./scripts:/workspace/scripts:ro
     - ./results:/workspace/results
 

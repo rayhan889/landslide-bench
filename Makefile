@@ -26,9 +26,15 @@ CONFIG_VARS := SPARK_BASE_IMAGE ICEBERG_VERSION HADOOP_VERSION HADOOP_JRE_IMAGE 
 INPUT_SHA256 := $(shell awk '$$2=="$(RAW_CSV)"{print $$1}' data/raw/SHA256SUMS 2>/dev/null)
 CONFIG_ENV := $(foreach v,$(CONFIG_VARS),-e $(v)=$($(v))) -e INPUT_SHA256=$(INPUT_SHA256)
 
+BENCH_SFS   ?= 1 100
+QUERIES     := $(shell sed -n 's/^-- \(Q[0-9a-z]*\):.*/\1/p' bench/queries.sql)
+SPARK_ARMS  := arm_a arm_b
+CH_ARMS     := arm_c arm_c_zstd arm_c_prime
+SAMPLE      := .venv/bin/python bench/sample_stats.py
+
 .PHONY: init build up down nuke ps logs hdfs-init smoke fetch notebook test lint \
         submit land ingest scale verify smoke-iceberg load-a load-b load-c load-cz load-cp \
-        parity row-parity footprint p2
+        parity row-parity footprint p2 verify-queries bench-spark bench-ch
 
 init:
 	@git rev-parse --git-dir >/dev/null 2>&1 || git init -q
@@ -80,7 +86,7 @@ lint:
 submit:
 	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e GIT_DIRTY=$(GIT_DIRTY) -e RUN_ID=$(RUN_ID) $(CONFIG_ENV) \
 		-e CLICKHOUSE_USER=$(CLICKHOUSE_USER) -e CLICKHOUSE_PASSWORD=$(CLICKHOUSE_PASSWORD) \
-		spark-master /opt/spark/bin/spark-submit /workspace/$(JOB_DIR)/$(JOB).py
+		$(BENCH_ENV) spark-master /opt/spark/bin/spark-submit /workspace/$(JOB_DIR)/$(JOB).py
 
 land:
 	$(DC) exec -T namenode bash -c '\
@@ -122,6 +128,37 @@ parity:
 
 row-parity:
 	$(MAKE) submit JOB_DIR=parity JOB=row_parity
+
+verify-queries:
+	$(MAKE) submit JOB_DIR=bench JOB=verify_queries
+
+bench-spark:
+	@$(SAMPLE) sample $(RUN_ID) & trap "kill $$!" EXIT; \
+	for sf in $(BENCH_SFS); do \
+	  for arm in $(SPARK_ARMS); do for q in $(QUERIES); do \
+	    $(DC) restart spark-worker && $(DC) up -d --wait spark-worker && \
+	    $(MAKE) submit JOB_DIR=bench JOB=run_spark \
+	      BENCH_ENV="-e BENCH_SF=$$sf -e BENCH_MODE=cold -e BENCH_ARMS=$$arm -e BENCH_QUERIES=$$q" \
+	      || exit 1; \
+	  done; done; \
+	  $(MAKE) submit JOB_DIR=bench JOB=run_spark \
+	    BENCH_ENV="-e BENCH_SF=$$sf -e BENCH_MODE=warm" || exit 1; \
+	done
+	$(SAMPLE) summarize $(RUN_ID)
+
+bench-ch:
+	@$(SAMPLE) sample $(RUN_ID) & trap "kill $$!" EXIT; \
+	for sf in $(BENCH_SFS); do \
+	  for arm in $(CH_ARMS); do for q in $(QUERIES); do \
+	    $(DC) restart clickhouse && $(DC) up -d --wait clickhouse && \
+	    $(MAKE) submit JOB_DIR=bench JOB=run_clickhouse \
+	      BENCH_ENV="-e BENCH_SF=$$sf -e BENCH_MODE=cold -e BENCH_ARMS=$$arm -e BENCH_QUERIES=$$q" \
+	      || exit 1; \
+	  done; done; \
+	  $(MAKE) submit JOB_DIR=bench JOB=run_clickhouse \
+	    BENCH_ENV="-e BENCH_SF=$$sf -e BENCH_MODE=warm" || exit 1; \
+	done
+	$(SAMPLE) summarize $(RUN_ID)
 
 footprint:
 	$(MAKE) submit JOB_DIR=loaders JOB=footprint

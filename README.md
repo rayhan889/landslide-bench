@@ -17,7 +17,8 @@ docker/         Dockerfiles for the Hadoop and Spark images
 docs/           Data dictionary and the decisions log
 jobs/           Spark jobs for ingest, scale up and verify, plus shared helpers
 loaders/        One loader per storage arm, and the storage footprint job
-parity/         Golden aggregates in Spark and ClickHouse SQL, and the parity check
+parity/         Golden aggregates in Spark and ClickHouse SQL, the parity check and row-level parity
+bench/          Phase 3 query suite, query runners and the host-side resource sampler
 scripts/        Smoke tests that check the stack and Iceberg work
 tests/          Unit tests, run with make test
 results/        Run records and Spark event logs
@@ -36,6 +37,12 @@ Copy `.env.example` to `.env` before the first `make up`.
 | C′  | ClickHouse reading arm B's Iceberg files    | `make load-cp` |
 
 `make footprint` measures storage size, `make parity` compares every arm with the Phase 1 golden files, and `make p2` runs everything in order. `make row-parity` compares every arm with the canonical files row by row.
+
+## Phase 3 query suite
+
+`bench/queries.sql` holds Q1–Q8 once, and both engines run the same text. `make verify-queries` runs every query on every arm and stores the agreed results as the `expected` block of `queries.json`. `make bench-spark` and `make bench-ch` then time each query once cold and 5 times warm. Every result is checked against `expected`, and a wrong result has its time dropped. Set `BENCH_SFS=1` for a quick dry run.
+
+While a benchmark runs, `bench/sample_stats.py` runs on the host. It polls the Docker Engine API every 0.5 s and writes `resources.json`, with peak CPU and memory per query run.
 
 ## Tech stack
 
