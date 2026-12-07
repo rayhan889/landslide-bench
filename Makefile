@@ -143,7 +143,7 @@ bench-spark:
 	  done; done; \
 	  $(MAKE) submit JOB_DIR=bench JOB=run_spark \
 	    BENCH_ENV="-e BENCH_SF=$$sf -e BENCH_MODE=warm" || exit 1; \
-	done
+	done; sleep 2
 	$(SAMPLE) summarize $(RUN_ID)
 
 bench-ch:
@@ -157,7 +157,7 @@ bench-ch:
 	  done; done; \
 	  $(MAKE) submit JOB_DIR=bench JOB=run_clickhouse \
 	    BENCH_ENV="-e BENCH_SF=$$sf -e BENCH_MODE=warm" || exit 1; \
-	done
+	done; sleep 2
 	$(SAMPLE) summarize $(RUN_ID)
 
 footprint:

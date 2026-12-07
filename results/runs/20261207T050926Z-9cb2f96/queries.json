@@ -1,0 +1,4075 @@
+{
+  "run_id": "20261207T050926Z-9cb2f96",
+  "config": {
+    "images": {
+      "SPARK_VERSION": "4.0.2",
+      "SPARK_BASE_IMAGE": "apache/spark:4.0.2-scala2.13-java17-ubuntu",
+      "ICEBERG_VERSION": "1.11.0",
+      "HADOOP_VERSION": "3.4.1",
+      "HADOOP_JRE_IMAGE": "eclipse-temurin:11-jre-jammy",
+      "CLICKHOUSE_IMAGE": "clickhouse/clickhouse-server:26.8",
+      "UV_VERSION": "0.11.32"
+    },
+    "limits": {
+      "NAMENODE_CPUS": "1",
+      "NAMENODE_MEM": "1g",
+      "DATANODE_CPUS": "1",
+      "DATANODE_MEM": "1536m",
+      "SPARK_MASTER_CPUS": "1",
+      "SPARK_MASTER_MEM": "2g",
+      "SPARK_WORKER_CPUS": "3",
+      "SPARK_WORKER_MEM": "4g",
+      "SPARK_WORKER_CORES": "3",
+      "SPARK_WORKER_MEMORY": "3g",
+      "CLICKHOUSE_CPUS": "4",
+      "CLICKHOUSE_MEM": "6g"
+    },
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04",
+    "git_dirty": false
+  },
+  "verify_arm_a": {
+    "sf1": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "3a7173d6d72a901c135e08105bf2e2e0a4c3c853438ec2a73f0709569c92ec82",
+        "sample": [
+          {
+            "n": 11033
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 15,
+        "sha256": "414dc67ac18aa46e9fa4ecad1a5f8ade747f1953a3fe5edb52ceac4302e90b9c",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "a81340d9a13146e8f9f21d60a6b0d89dc3ea13865558aff7b6c74a528d29e39d",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 83,
+            "fatalities": 118
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 75,
+            "fatalities": 183
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 73,
+            "fatalities": 439
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 191,
+            "fatalities": 441
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 131,
+            "fatalities": 239
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "cd6951f050e992f2632ef0be1a1e0d648034fc5791b85c647fa989c529691975",
+        "sample": [
+          {
+            "n": 27
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "18f412efc666d85669f2a16b1d881200d37fa0823d460bf71f560a515322b8be",
+        "sample": [
+          {
+            "h3_r5": 599696780925337599,
+            "n": 59,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 52,
+            "fatalities": 3
+          },
+          {
+            "h3_r5": 600833266852823039,
+            "n": 42,
+            "fatalities": 210
+          },
+          {
+            "h3_r5": 599698931630211071,
+            "n": 41,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600049767107526655,
+            "n": 38,
+            "fatalities": 32
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "7686f92b3dfe9e6ed3129fd4c28e07498156360d3893f8b193f27c964992a425",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 207,
+            "fatalities": 903
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 101,
+            "fatalities": 550
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 15,
+            "fatalities": 43
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 13,
+            "fatalities": 39
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 7,
+            "fatalities": 109
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "40838aeb78b6561a295d4d9478fc7b187f78e6278e56ae375f0fcd1dd61cb80e",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 6
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 33
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 242
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "51d2d30add5a93bc0b55c15646445261aa2be47d602632f718fc0e4a191af4fb",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1381,
+            "event_ts": "2010-01-01 06:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "very_large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 35,
+            "injury_count": "null",
+            "latitude": -23.1077,
+            "longitude": -44.248,
+            "h3_r5": 601945354144841727,
+            "h3_r7": 610952552963375103,
+            "event_title": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "event_description": "At least 14 people were killed after being buried by a landslide in the island of Ilha Grande, following flooding from recent torrential rains. Shortly after dawn a mountain landslide buried a nearby luxury local hotel, killing its occupants. 'Eleven bodies were pulled from the wreckage and three more were found in the water,' said a government statement, as rescue workers continued to comb the rubble at the popular tourist spot.",
+            "location_description": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "source_name": "rte",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1379,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5947,
+            "longitude": 145.2842,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292011413503,
+            "event_title": "St Andrews to King Lake road",
+            "event_description": "Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path. A series of landslides also occurred along the St Andrews to King Lake road.",
+            "location_description": "St Andrews to King Lake road",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1380,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5803,
+            "longitude": 145.2737,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292263071743,
+            "event_title": "Victoria, Strathewen",
+            "event_description": "It hasn't been a good start to the New Year for Black Saturday victims in Strathewen after torrential rain and a landslide cut off the fire ravaged town in Victoria. A huge mudslide crashed into the main bridge at the entrance to the town, shutting the road for at least a week. Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path.",
+            "location_description": "Victoria, Strathewen",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "ba35d685b9d8b3c95f58cbdbb166a1400b3a1e3cc4fb94ef3939539f088bd56d",
+        "sample": [
+          {
+            "n": 127,
+            "fatalities": 436
+          }
+        ]
+      }
+    },
+    "sf100": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "41f2de506651ab252c2f38840f1ba93e686c0453a837832694e15c70bfa5ad21",
+        "sample": [
+          {
+            "n": 1103300
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 282,
+        "sha256": "ccf334d35b1e3c92399d06693ef012c2c469aa29c35c50b0044bd77e47b32ca7",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "28fe24a06e27760b30abb29cdee15b0b9b978912a4e327e0c53a8835f67432d1",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 8136,
+            "fatalities": 16042
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 7470,
+            "fatalities": 28044
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 11962,
+            "fatalities": 44578
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 14849,
+            "fatalities": 28895
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 12597,
+            "fatalities": 26350
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "39345f9040846feaebe9722cfa3a0bd8720342c265f6815be6d3a401a92c8a5c",
+        "sample": [
+          {
+            "n": 2700
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "1cead6ef2bcfe4a7b8830bf37b2d86591638f0cfcba56c2b10eb0ca78c9b1e13",
+        "sample": [
+          {
+            "h3_r5": 599698931630211071,
+            "n": 4073,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 4010,
+            "fatalities": 308
+          },
+          {
+            "h3_r5": 599696780925337599,
+            "n": 3784,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 599726724363583487,
+            "n": 3622,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 601945261803044863,
+            "n": 3180,
+            "fatalities": 18259
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "a7e1a2e4d1ab8f9d16acfc0d33323b780cd9bedb8d9ff817953b2eecd631593e",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 20700,
+            "fatalities": 90300
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 10100,
+            "fatalities": 55000
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 1500,
+            "fatalities": 4300
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 1300,
+            "fatalities": 3900
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 700,
+            "fatalities": 10900
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "671099a594613d0129ea799162b34739c75a0fb716977316a20ca10531314793",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 600
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 3300
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 24200
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "489b6ed9de8cde5cff0e5a89a5f7ec896c9834abf5f1368a3097e6c3ecb5fd18",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 4294968678,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -22.90145,
+            "longitude": -44.41408,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952553567354879,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 4294968715,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "PH",
+            "country_name": "Philippines",
+            "admin_division": "Davao",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": 6.37778,
+            "longitude": 125.49702,
+            "h3_r5": 600814408725168127,
+            "h3_r7": 609821607560478719,
+            "event_title": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "event_description": "In Davao del Sur, a landslide also hit Sitio Lapuan in Barangay Lanao in Don Marcelio town. Roderick Milana, provincial disaster coordinator, said no one was injured in the landslide that destroyed several houses on Wednesday. He said that due to the nonstop rains, the disaster council was tightly monitoring the situations in Don Marcelino, Malita, Sta. Maria and Jose Abad Santos towns, where major landslides had been recorded in the past. Eight families were affected and their crops were damaged.",
+            "location_description": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "source_name": "newsinfo.inquirer",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 8589935982,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "ID",
+            "country_name": "Indonesia",
+            "admin_division": "South Sumatra",
+            "landslide_category": "complex",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -3.85025,
+            "longitude": 103.38558,
+            "h3_r5": 601458608722411519,
+            "h3_r7": 610465807138291711,
+            "event_title": "Pagaralam, South Sumatra",
+            "event_description": "Torrential rain over the weekend left several parts of the country under water. In East Java, storms submerged thousands of homes and left at as many as four people dead. In Pagaralam, South Sumatra, the heavy rain caused landslides in several parts of the district. Abdul said that as a result of the landslides, mud, huge rocks and trees were now proving a danger to motorists in several areas of the district.",
+            "location_description": "Pagaralam, South Sumatra",
+            "source_name": "thejakartaglobe.com",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "7e1cb0e7d59d566cc7e0c723f0048ed03151a04bce18d2b84356deb645d6910e",
+        "sample": [
+          {
+            "n": 12669,
+            "fatalities": 47555
+          }
+        ]
+      }
+    }
+  },
+  "verify_arm_b": {
+    "sf1": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "3a7173d6d72a901c135e08105bf2e2e0a4c3c853438ec2a73f0709569c92ec82",
+        "sample": [
+          {
+            "n": 11033
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 15,
+        "sha256": "414dc67ac18aa46e9fa4ecad1a5f8ade747f1953a3fe5edb52ceac4302e90b9c",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "a81340d9a13146e8f9f21d60a6b0d89dc3ea13865558aff7b6c74a528d29e39d",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 83,
+            "fatalities": 118
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 75,
+            "fatalities": 183
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 73,
+            "fatalities": 439
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 191,
+            "fatalities": 441
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 131,
+            "fatalities": 239
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "cd6951f050e992f2632ef0be1a1e0d648034fc5791b85c647fa989c529691975",
+        "sample": [
+          {
+            "n": 27
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "18f412efc666d85669f2a16b1d881200d37fa0823d460bf71f560a515322b8be",
+        "sample": [
+          {
+            "h3_r5": 599696780925337599,
+            "n": 59,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 52,
+            "fatalities": 3
+          },
+          {
+            "h3_r5": 600833266852823039,
+            "n": 42,
+            "fatalities": 210
+          },
+          {
+            "h3_r5": 599698931630211071,
+            "n": 41,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600049767107526655,
+            "n": 38,
+            "fatalities": 32
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "7686f92b3dfe9e6ed3129fd4c28e07498156360d3893f8b193f27c964992a425",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 207,
+            "fatalities": 903
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 101,
+            "fatalities": 550
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 15,
+            "fatalities": 43
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 13,
+            "fatalities": 39
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 7,
+            "fatalities": 109
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "40838aeb78b6561a295d4d9478fc7b187f78e6278e56ae375f0fcd1dd61cb80e",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 6
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 33
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 242
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "51d2d30add5a93bc0b55c15646445261aa2be47d602632f718fc0e4a191af4fb",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1381,
+            "event_ts": "2010-01-01 06:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "very_large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 35,
+            "injury_count": "null",
+            "latitude": -23.1077,
+            "longitude": -44.248,
+            "h3_r5": 601945354144841727,
+            "h3_r7": 610952552963375103,
+            "event_title": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "event_description": "At least 14 people were killed after being buried by a landslide in the island of Ilha Grande, following flooding from recent torrential rains. Shortly after dawn a mountain landslide buried a nearby luxury local hotel, killing its occupants. 'Eleven bodies were pulled from the wreckage and three more were found in the water,' said a government statement, as rescue workers continued to comb the rubble at the popular tourist spot.",
+            "location_description": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "source_name": "rte",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1379,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5947,
+            "longitude": 145.2842,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292011413503,
+            "event_title": "St Andrews to King Lake road",
+            "event_description": "Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path. A series of landslides also occurred along the St Andrews to King Lake road.",
+            "location_description": "St Andrews to King Lake road",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1380,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5803,
+            "longitude": 145.2737,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292263071743,
+            "event_title": "Victoria, Strathewen",
+            "event_description": "It hasn't been a good start to the New Year for Black Saturday victims in Strathewen after torrential rain and a landslide cut off the fire ravaged town in Victoria. A huge mudslide crashed into the main bridge at the entrance to the town, shutting the road for at least a week. Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path.",
+            "location_description": "Victoria, Strathewen",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "ba35d685b9d8b3c95f58cbdbb166a1400b3a1e3cc4fb94ef3939539f088bd56d",
+        "sample": [
+          {
+            "n": 127,
+            "fatalities": 436
+          }
+        ]
+      }
+    },
+    "sf100": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "41f2de506651ab252c2f38840f1ba93e686c0453a837832694e15c70bfa5ad21",
+        "sample": [
+          {
+            "n": 1103300
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 282,
+        "sha256": "ccf334d35b1e3c92399d06693ef012c2c469aa29c35c50b0044bd77e47b32ca7",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "28fe24a06e27760b30abb29cdee15b0b9b978912a4e327e0c53a8835f67432d1",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 8136,
+            "fatalities": 16042
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 7470,
+            "fatalities": 28044
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 11962,
+            "fatalities": 44578
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 14849,
+            "fatalities": 28895
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 12597,
+            "fatalities": 26350
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "39345f9040846feaebe9722cfa3a0bd8720342c265f6815be6d3a401a92c8a5c",
+        "sample": [
+          {
+            "n": 2700
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "1cead6ef2bcfe4a7b8830bf37b2d86591638f0cfcba56c2b10eb0ca78c9b1e13",
+        "sample": [
+          {
+            "h3_r5": 599698931630211071,
+            "n": 4073,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 4010,
+            "fatalities": 308
+          },
+          {
+            "h3_r5": 599696780925337599,
+            "n": 3784,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 599726724363583487,
+            "n": 3622,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 601945261803044863,
+            "n": 3180,
+            "fatalities": 18259
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "a7e1a2e4d1ab8f9d16acfc0d33323b780cd9bedb8d9ff817953b2eecd631593e",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 20700,
+            "fatalities": 90300
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 10100,
+            "fatalities": 55000
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 1500,
+            "fatalities": 4300
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 1300,
+            "fatalities": 3900
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 700,
+            "fatalities": 10900
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "671099a594613d0129ea799162b34739c75a0fb716977316a20ca10531314793",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 600
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 3300
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 24200
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "489b6ed9de8cde5cff0e5a89a5f7ec896c9834abf5f1368a3097e6c3ecb5fd18",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968678,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -22.90145,
+            "longitude": -44.41408,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952553567354879,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968715,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "PH",
+            "country_name": "Philippines",
+            "admin_division": "Davao",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": 6.37778,
+            "longitude": 125.49702,
+            "h3_r5": 600814408725168127,
+            "h3_r7": 609821607560478719,
+            "event_title": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "event_description": "In Davao del Sur, a landslide also hit Sitio Lapuan in Barangay Lanao in Don Marcelio town. Roderick Milana, provincial disaster coordinator, said no one was injured in the landslide that destroyed several houses on Wednesday. He said that due to the nonstop rains, the disaster council was tightly monitoring the situations in Don Marcelino, Malita, Sta. Maria and Jose Abad Santos towns, where major landslides had been recorded in the past. Eight families were affected and their crops were damaged.",
+            "location_description": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "source_name": "newsinfo.inquirer",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 8589935982,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "ID",
+            "country_name": "Indonesia",
+            "admin_division": "South Sumatra",
+            "landslide_category": "complex",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -3.85025,
+            "longitude": 103.38558,
+            "h3_r5": 601458608722411519,
+            "h3_r7": 610465807138291711,
+            "event_title": "Pagaralam, South Sumatra",
+            "event_description": "Torrential rain over the weekend left several parts of the country under water. In East Java, storms submerged thousands of homes and left at as many as four people dead. In Pagaralam, South Sumatra, the heavy rain caused landslides in several parts of the district. Abdul said that as a result of the landslides, mud, huge rocks and trees were now proving a danger to motorists in several areas of the district.",
+            "location_description": "Pagaralam, South Sumatra",
+            "source_name": "thejakartaglobe.com",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "7e1cb0e7d59d566cc7e0c723f0048ed03151a04bce18d2b84356deb645d6910e",
+        "sample": [
+          {
+            "n": 12669,
+            "fatalities": 47555
+          }
+        ]
+      }
+    }
+  },
+  "verify_arm_c": {
+    "sf1": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "3a7173d6d72a901c135e08105bf2e2e0a4c3c853438ec2a73f0709569c92ec82",
+        "sample": [
+          {
+            "n": 11033
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 15,
+        "sha256": "414dc67ac18aa46e9fa4ecad1a5f8ade747f1953a3fe5edb52ceac4302e90b9c",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "a81340d9a13146e8f9f21d60a6b0d89dc3ea13865558aff7b6c74a528d29e39d",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 83,
+            "fatalities": 118
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 75,
+            "fatalities": 183
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 73,
+            "fatalities": 439
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 191,
+            "fatalities": 441
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 131,
+            "fatalities": 239
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "cd6951f050e992f2632ef0be1a1e0d648034fc5791b85c647fa989c529691975",
+        "sample": [
+          {
+            "n": 27
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "18f412efc666d85669f2a16b1d881200d37fa0823d460bf71f560a515322b8be",
+        "sample": [
+          {
+            "h3_r5": 599696780925337599,
+            "n": 59,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 52,
+            "fatalities": 3
+          },
+          {
+            "h3_r5": 600833266852823039,
+            "n": 42,
+            "fatalities": 210
+          },
+          {
+            "h3_r5": 599698931630211071,
+            "n": 41,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600049767107526655,
+            "n": 38,
+            "fatalities": 32
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "7686f92b3dfe9e6ed3129fd4c28e07498156360d3893f8b193f27c964992a425",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 207,
+            "fatalities": 903
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 101,
+            "fatalities": 550
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 15,
+            "fatalities": 43
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 13,
+            "fatalities": 39
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 7,
+            "fatalities": 109
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "40838aeb78b6561a295d4d9478fc7b187f78e6278e56ae375f0fcd1dd61cb80e",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 6
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 33
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 242
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "51d2d30add5a93bc0b55c15646445261aa2be47d602632f718fc0e4a191af4fb",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1381,
+            "event_ts": "2010-01-01 06:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "very_large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 35,
+            "injury_count": "null",
+            "latitude": -23.1077,
+            "longitude": -44.248,
+            "h3_r5": 601945354144841727,
+            "h3_r7": 610952552963375103,
+            "event_title": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "event_description": "At least 14 people were killed after being buried by a landslide in the island of Ilha Grande, following flooding from recent torrential rains. Shortly after dawn a mountain landslide buried a nearby luxury local hotel, killing its occupants. 'Eleven bodies were pulled from the wreckage and three more were found in the water,' said a government statement, as rescue workers continued to comb the rubble at the popular tourist spot.",
+            "location_description": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "source_name": "rte",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1379,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5947,
+            "longitude": 145.2842,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292011413503,
+            "event_title": "St Andrews to King Lake road",
+            "event_description": "Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path. A series of landslides also occurred along the St Andrews to King Lake road.",
+            "location_description": "St Andrews to King Lake road",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1380,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5803,
+            "longitude": 145.2737,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292263071743,
+            "event_title": "Victoria, Strathewen",
+            "event_description": "It hasn't been a good start to the New Year for Black Saturday victims in Strathewen after torrential rain and a landslide cut off the fire ravaged town in Victoria. A huge mudslide crashed into the main bridge at the entrance to the town, shutting the road for at least a week. Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path.",
+            "location_description": "Victoria, Strathewen",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "ba35d685b9d8b3c95f58cbdbb166a1400b3a1e3cc4fb94ef3939539f088bd56d",
+        "sample": [
+          {
+            "n": 127,
+            "fatalities": 436
+          }
+        ]
+      }
+    },
+    "sf100": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "41f2de506651ab252c2f38840f1ba93e686c0453a837832694e15c70bfa5ad21",
+        "sample": [
+          {
+            "n": 1103300
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 282,
+        "sha256": "ccf334d35b1e3c92399d06693ef012c2c469aa29c35c50b0044bd77e47b32ca7",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "28fe24a06e27760b30abb29cdee15b0b9b978912a4e327e0c53a8835f67432d1",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 8136,
+            "fatalities": 16042
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 7470,
+            "fatalities": 28044
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 11962,
+            "fatalities": 44578
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 14849,
+            "fatalities": 28895
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 12597,
+            "fatalities": 26350
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "39345f9040846feaebe9722cfa3a0bd8720342c265f6815be6d3a401a92c8a5c",
+        "sample": [
+          {
+            "n": 2700
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "1cead6ef2bcfe4a7b8830bf37b2d86591638f0cfcba56c2b10eb0ca78c9b1e13",
+        "sample": [
+          {
+            "h3_r5": 599698931630211071,
+            "n": 4073,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 4010,
+            "fatalities": 308
+          },
+          {
+            "h3_r5": 599696780925337599,
+            "n": 3784,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 599726724363583487,
+            "n": 3622,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 601945261803044863,
+            "n": 3180,
+            "fatalities": 18259
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "a7e1a2e4d1ab8f9d16acfc0d33323b780cd9bedb8d9ff817953b2eecd631593e",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 20700,
+            "fatalities": 90300
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 10100,
+            "fatalities": 55000
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 1500,
+            "fatalities": 4300
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 1300,
+            "fatalities": 3900
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 700,
+            "fatalities": 10900
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "671099a594613d0129ea799162b34739c75a0fb716977316a20ca10531314793",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 600
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 3300
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 24200
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "489b6ed9de8cde5cff0e5a89a5f7ec896c9834abf5f1368a3097e6c3ecb5fd18",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968678,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -22.90145,
+            "longitude": -44.41408,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952553567354879,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968715,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "PH",
+            "country_name": "Philippines",
+            "admin_division": "Davao",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": 6.37778,
+            "longitude": 125.49702,
+            "h3_r5": 600814408725168127,
+            "h3_r7": 609821607560478719,
+            "event_title": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "event_description": "In Davao del Sur, a landslide also hit Sitio Lapuan in Barangay Lanao in Don Marcelio town. Roderick Milana, provincial disaster coordinator, said no one was injured in the landslide that destroyed several houses on Wednesday. He said that due to the nonstop rains, the disaster council was tightly monitoring the situations in Don Marcelino, Malita, Sta. Maria and Jose Abad Santos towns, where major landslides had been recorded in the past. Eight families were affected and their crops were damaged.",
+            "location_description": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "source_name": "newsinfo.inquirer",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 8589935982,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "ID",
+            "country_name": "Indonesia",
+            "admin_division": "South Sumatra",
+            "landslide_category": "complex",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -3.85025,
+            "longitude": 103.38558,
+            "h3_r5": 601458608722411519,
+            "h3_r7": 610465807138291711,
+            "event_title": "Pagaralam, South Sumatra",
+            "event_description": "Torrential rain over the weekend left several parts of the country under water. In East Java, storms submerged thousands of homes and left at as many as four people dead. In Pagaralam, South Sumatra, the heavy rain caused landslides in several parts of the district. Abdul said that as a result of the landslides, mud, huge rocks and trees were now proving a danger to motorists in several areas of the district.",
+            "location_description": "Pagaralam, South Sumatra",
+            "source_name": "thejakartaglobe.com",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "7e1cb0e7d59d566cc7e0c723f0048ed03151a04bce18d2b84356deb645d6910e",
+        "sample": [
+          {
+            "n": 12669,
+            "fatalities": 47555
+          }
+        ]
+      }
+    }
+  },
+  "verify_arm_c_zstd": {
+    "sf1": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "3a7173d6d72a901c135e08105bf2e2e0a4c3c853438ec2a73f0709569c92ec82",
+        "sample": [
+          {
+            "n": 11033
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 15,
+        "sha256": "414dc67ac18aa46e9fa4ecad1a5f8ade747f1953a3fe5edb52ceac4302e90b9c",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "a81340d9a13146e8f9f21d60a6b0d89dc3ea13865558aff7b6c74a528d29e39d",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 83,
+            "fatalities": 118
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 75,
+            "fatalities": 183
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 73,
+            "fatalities": 439
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 191,
+            "fatalities": 441
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 131,
+            "fatalities": 239
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "cd6951f050e992f2632ef0be1a1e0d648034fc5791b85c647fa989c529691975",
+        "sample": [
+          {
+            "n": 27
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "18f412efc666d85669f2a16b1d881200d37fa0823d460bf71f560a515322b8be",
+        "sample": [
+          {
+            "h3_r5": 599696780925337599,
+            "n": 59,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 52,
+            "fatalities": 3
+          },
+          {
+            "h3_r5": 600833266852823039,
+            "n": 42,
+            "fatalities": 210
+          },
+          {
+            "h3_r5": 599698931630211071,
+            "n": 41,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600049767107526655,
+            "n": 38,
+            "fatalities": 32
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "7686f92b3dfe9e6ed3129fd4c28e07498156360d3893f8b193f27c964992a425",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 207,
+            "fatalities": 903
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 101,
+            "fatalities": 550
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 15,
+            "fatalities": 43
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 13,
+            "fatalities": 39
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 7,
+            "fatalities": 109
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "40838aeb78b6561a295d4d9478fc7b187f78e6278e56ae375f0fcd1dd61cb80e",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 6
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 33
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 242
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "51d2d30add5a93bc0b55c15646445261aa2be47d602632f718fc0e4a191af4fb",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1381,
+            "event_ts": "2010-01-01 06:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "very_large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 35,
+            "injury_count": "null",
+            "latitude": -23.1077,
+            "longitude": -44.248,
+            "h3_r5": 601945354144841727,
+            "h3_r7": 610952552963375103,
+            "event_title": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "event_description": "At least 14 people were killed after being buried by a landslide in the island of Ilha Grande, following flooding from recent torrential rains. Shortly after dawn a mountain landslide buried a nearby luxury local hotel, killing its occupants. 'Eleven bodies were pulled from the wreckage and three more were found in the water,' said a government statement, as rescue workers continued to comb the rubble at the popular tourist spot.",
+            "location_description": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "source_name": "rte",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1379,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5947,
+            "longitude": 145.2842,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292011413503,
+            "event_title": "St Andrews to King Lake road",
+            "event_description": "Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path. A series of landslides also occurred along the St Andrews to King Lake road.",
+            "location_description": "St Andrews to King Lake road",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1380,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5803,
+            "longitude": 145.2737,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292263071743,
+            "event_title": "Victoria, Strathewen",
+            "event_description": "It hasn't been a good start to the New Year for Black Saturday victims in Strathewen after torrential rain and a landslide cut off the fire ravaged town in Victoria. A huge mudslide crashed into the main bridge at the entrance to the town, shutting the road for at least a week. Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path.",
+            "location_description": "Victoria, Strathewen",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "ba35d685b9d8b3c95f58cbdbb166a1400b3a1e3cc4fb94ef3939539f088bd56d",
+        "sample": [
+          {
+            "n": 127,
+            "fatalities": 436
+          }
+        ]
+      }
+    },
+    "sf100": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "41f2de506651ab252c2f38840f1ba93e686c0453a837832694e15c70bfa5ad21",
+        "sample": [
+          {
+            "n": 1103300
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 282,
+        "sha256": "ccf334d35b1e3c92399d06693ef012c2c469aa29c35c50b0044bd77e47b32ca7",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "28fe24a06e27760b30abb29cdee15b0b9b978912a4e327e0c53a8835f67432d1",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 8136,
+            "fatalities": 16042
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 7470,
+            "fatalities": 28044
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 11962,
+            "fatalities": 44578
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 14849,
+            "fatalities": 28895
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 12597,
+            "fatalities": 26350
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "39345f9040846feaebe9722cfa3a0bd8720342c265f6815be6d3a401a92c8a5c",
+        "sample": [
+          {
+            "n": 2700
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "1cead6ef2bcfe4a7b8830bf37b2d86591638f0cfcba56c2b10eb0ca78c9b1e13",
+        "sample": [
+          {
+            "h3_r5": 599698931630211071,
+            "n": 4073,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 4010,
+            "fatalities": 308
+          },
+          {
+            "h3_r5": 599696780925337599,
+            "n": 3784,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 599726724363583487,
+            "n": 3622,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 601945261803044863,
+            "n": 3180,
+            "fatalities": 18259
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "a7e1a2e4d1ab8f9d16acfc0d33323b780cd9bedb8d9ff817953b2eecd631593e",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 20700,
+            "fatalities": 90300
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 10100,
+            "fatalities": 55000
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 1500,
+            "fatalities": 4300
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 1300,
+            "fatalities": 3900
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 700,
+            "fatalities": 10900
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "671099a594613d0129ea799162b34739c75a0fb716977316a20ca10531314793",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 600
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 3300
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 24200
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "489b6ed9de8cde5cff0e5a89a5f7ec896c9834abf5f1368a3097e6c3ecb5fd18",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968678,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -22.90145,
+            "longitude": -44.41408,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952553567354879,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968715,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "PH",
+            "country_name": "Philippines",
+            "admin_division": "Davao",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": 6.37778,
+            "longitude": 125.49702,
+            "h3_r5": 600814408725168127,
+            "h3_r7": 609821607560478719,
+            "event_title": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "event_description": "In Davao del Sur, a landslide also hit Sitio Lapuan in Barangay Lanao in Don Marcelio town. Roderick Milana, provincial disaster coordinator, said no one was injured in the landslide that destroyed several houses on Wednesday. He said that due to the nonstop rains, the disaster council was tightly monitoring the situations in Don Marcelino, Malita, Sta. Maria and Jose Abad Santos towns, where major landslides had been recorded in the past. Eight families were affected and their crops were damaged.",
+            "location_description": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "source_name": "newsinfo.inquirer",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 8589935982,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "ID",
+            "country_name": "Indonesia",
+            "admin_division": "South Sumatra",
+            "landslide_category": "complex",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -3.85025,
+            "longitude": 103.38558,
+            "h3_r5": 601458608722411519,
+            "h3_r7": 610465807138291711,
+            "event_title": "Pagaralam, South Sumatra",
+            "event_description": "Torrential rain over the weekend left several parts of the country under water. In East Java, storms submerged thousands of homes and left at as many as four people dead. In Pagaralam, South Sumatra, the heavy rain caused landslides in several parts of the district. Abdul said that as a result of the landslides, mud, huge rocks and trees were now proving a danger to motorists in several areas of the district.",
+            "location_description": "Pagaralam, South Sumatra",
+            "source_name": "thejakartaglobe.com",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "7e1cb0e7d59d566cc7e0c723f0048ed03151a04bce18d2b84356deb645d6910e",
+        "sample": [
+          {
+            "n": 12669,
+            "fatalities": 47555
+          }
+        ]
+      }
+    }
+  },
+  "verify_arm_c_prime": {
+    "sf1": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "3a7173d6d72a901c135e08105bf2e2e0a4c3c853438ec2a73f0709569c92ec82",
+        "sample": [
+          {
+            "n": 11033
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 15,
+        "sha256": "414dc67ac18aa46e9fa4ecad1a5f8ade747f1953a3fe5edb52ceac4302e90b9c",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "a81340d9a13146e8f9f21d60a6b0d89dc3ea13865558aff7b6c74a528d29e39d",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 83,
+            "fatalities": 118
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 75,
+            "fatalities": 183
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 73,
+            "fatalities": 439
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 191,
+            "fatalities": 441
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 131,
+            "fatalities": 239
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "cd6951f050e992f2632ef0be1a1e0d648034fc5791b85c647fa989c529691975",
+        "sample": [
+          {
+            "n": 27
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "18f412efc666d85669f2a16b1d881200d37fa0823d460bf71f560a515322b8be",
+        "sample": [
+          {
+            "h3_r5": 599696780925337599,
+            "n": 59,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 52,
+            "fatalities": 3
+          },
+          {
+            "h3_r5": 600833266852823039,
+            "n": 42,
+            "fatalities": 210
+          },
+          {
+            "h3_r5": 599698931630211071,
+            "n": 41,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600049767107526655,
+            "n": 38,
+            "fatalities": 32
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "7686f92b3dfe9e6ed3129fd4c28e07498156360d3893f8b193f27c964992a425",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 207,
+            "fatalities": 903
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 101,
+            "fatalities": 550
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 15,
+            "fatalities": 43
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 13,
+            "fatalities": 39
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 7,
+            "fatalities": 109
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "40838aeb78b6561a295d4d9478fc7b187f78e6278e56ae375f0fcd1dd61cb80e",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 6
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 33
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 242
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "51d2d30add5a93bc0b55c15646445261aa2be47d602632f718fc0e4a191af4fb",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1381,
+            "event_ts": "2010-01-01 06:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "very_large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 35,
+            "injury_count": "null",
+            "latitude": -23.1077,
+            "longitude": -44.248,
+            "h3_r5": 601945354144841727,
+            "h3_r7": 610952552963375103,
+            "event_title": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "event_description": "At least 14 people were killed after being buried by a landslide in the island of Ilha Grande, following flooding from recent torrential rains. Shortly after dawn a mountain landslide buried a nearby luxury local hotel, killing its occupants. 'Eleven bodies were pulled from the wreckage and three more were found in the water,' said a government statement, as rescue workers continued to comb the rubble at the popular tourist spot.",
+            "location_description": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "source_name": "rte",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1379,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5947,
+            "longitude": 145.2842,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292011413503,
+            "event_title": "St Andrews to King Lake road",
+            "event_description": "Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path. A series of landslides also occurred along the St Andrews to King Lake road.",
+            "location_description": "St Andrews to King Lake road",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1380,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5803,
+            "longitude": 145.2737,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292263071743,
+            "event_title": "Victoria, Strathewen",
+            "event_description": "It hasn't been a good start to the New Year for Black Saturday victims in Strathewen after torrential rain and a landslide cut off the fire ravaged town in Victoria. A huge mudslide crashed into the main bridge at the entrance to the town, shutting the road for at least a week. Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path.",
+            "location_description": "Victoria, Strathewen",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "ba35d685b9d8b3c95f58cbdbb166a1400b3a1e3cc4fb94ef3939539f088bd56d",
+        "sample": [
+          {
+            "n": 127,
+            "fatalities": 436
+          }
+        ]
+      }
+    },
+    "sf100": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "41f2de506651ab252c2f38840f1ba93e686c0453a837832694e15c70bfa5ad21",
+        "sample": [
+          {
+            "n": 1103300
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 282,
+        "sha256": "ccf334d35b1e3c92399d06693ef012c2c469aa29c35c50b0044bd77e47b32ca7",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "28fe24a06e27760b30abb29cdee15b0b9b978912a4e327e0c53a8835f67432d1",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 8136,
+            "fatalities": 16042
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 7470,
+            "fatalities": 28044
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 11962,
+            "fatalities": 44578
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 14849,
+            "fatalities": 28895
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 12597,
+            "fatalities": 26350
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "39345f9040846feaebe9722cfa3a0bd8720342c265f6815be6d3a401a92c8a5c",
+        "sample": [
+          {
+            "n": 2700
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "1cead6ef2bcfe4a7b8830bf37b2d86591638f0cfcba56c2b10eb0ca78c9b1e13",
+        "sample": [
+          {
+            "h3_r5": 599698931630211071,
+            "n": 4073,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 4010,
+            "fatalities": 308
+          },
+          {
+            "h3_r5": 599696780925337599,
+            "n": 3784,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 599726724363583487,
+            "n": 3622,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 601945261803044863,
+            "n": 3180,
+            "fatalities": 18259
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "a7e1a2e4d1ab8f9d16acfc0d33323b780cd9bedb8d9ff817953b2eecd631593e",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 20700,
+            "fatalities": 90300
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 10100,
+            "fatalities": 55000
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 1500,
+            "fatalities": 4300
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 1300,
+            "fatalities": 3900
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 700,
+            "fatalities": 10900
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "671099a594613d0129ea799162b34739c75a0fb716977316a20ca10531314793",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 600
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 3300
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 24200
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "489b6ed9de8cde5cff0e5a89a5f7ec896c9834abf5f1368a3097e6c3ecb5fd18",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968678,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -22.90145,
+            "longitude": -44.41408,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952553567354879,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 4294968715,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "PH",
+            "country_name": "Philippines",
+            "admin_division": "Davao",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": 6.37778,
+            "longitude": 125.49702,
+            "h3_r5": 600814408725168127,
+            "h3_r7": 609821607560478719,
+            "event_title": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "event_description": "In Davao del Sur, a landslide also hit Sitio Lapuan in Barangay Lanao in Don Marcelio town. Roderick Milana, provincial disaster coordinator, said no one was injured in the landslide that destroyed several houses on Wednesday. He said that due to the nonstop rains, the disaster council was tightly monitoring the situations in Don Marcelino, Malita, Sta. Maria and Jose Abad Santos towns, where major landslides had been recorded in the past. Eight families were affected and their crops were damaged.",
+            "location_description": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "source_name": "newsinfo.inquirer",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          },
+          {
+            "event_id": 8589935982,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_year": 2010,
+            "event_month": 1,
+            "country_code": "ID",
+            "country_name": "Indonesia",
+            "admin_division": "South Sumatra",
+            "landslide_category": "complex",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -3.85025,
+            "longitude": 103.38558,
+            "h3_r5": 601458608722411519,
+            "h3_r7": 610465807138291711,
+            "event_title": "Pagaralam, South Sumatra",
+            "event_description": "Torrential rain over the weekend left several parts of the country under water. In East Java, storms submerged thousands of homes and left at as many as four people dead. In Pagaralam, South Sumatra, the heavy rain caused landslides in several parts of the district. Abdul said that as a result of the landslides, mud, huge rocks and trees were now proving a danger to motorists in several areas of the district.",
+            "location_description": "Pagaralam, South Sumatra",
+            "source_name": "thejakartaglobe.com",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d"
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "7e1cb0e7d59d566cc7e0c723f0048ed03151a04bce18d2b84356deb645d6910e",
+        "sample": [
+          {
+            "n": 12669,
+            "fatalities": 47555
+          }
+        ]
+      }
+    }
+  },
+  "expected": {
+    "sf1": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "3a7173d6d72a901c135e08105bf2e2e0a4c3c853438ec2a73f0709569c92ec82",
+        "sample": [
+          {
+            "n": 11033
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 15,
+        "sha256": "414dc67ac18aa46e9fa4ecad1a5f8ade747f1953a3fe5edb52ceac4302e90b9c",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "a81340d9a13146e8f9f21d60a6b0d89dc3ea13865558aff7b6c74a528d29e39d",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 83,
+            "fatalities": 118
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 75,
+            "fatalities": 183
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 73,
+            "fatalities": 439
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 191,
+            "fatalities": 441
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 131,
+            "fatalities": 239
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "cd6951f050e992f2632ef0be1a1e0d648034fc5791b85c647fa989c529691975",
+        "sample": [
+          {
+            "n": 27
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "18f412efc666d85669f2a16b1d881200d37fa0823d460bf71f560a515322b8be",
+        "sample": [
+          {
+            "h3_r5": 599696780925337599,
+            "n": 59,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 52,
+            "fatalities": 3
+          },
+          {
+            "h3_r5": 600833266852823039,
+            "n": 42,
+            "fatalities": 210
+          },
+          {
+            "h3_r5": 599698931630211071,
+            "n": 41,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600049767107526655,
+            "n": 38,
+            "fatalities": 32
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "7686f92b3dfe9e6ed3129fd4c28e07498156360d3893f8b193f27c964992a425",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 207,
+            "fatalities": 903
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 101,
+            "fatalities": 550
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 15,
+            "fatalities": 43
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 13,
+            "fatalities": 39
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 7,
+            "fatalities": 109
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "40838aeb78b6561a295d4d9478fc7b187f78e6278e56ae375f0fcd1dd61cb80e",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 6
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 1
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 33
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 242
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "51d2d30add5a93bc0b55c15646445261aa2be47d602632f718fc0e4a191af4fb",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1381,
+            "event_ts": "2010-01-01 06:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "very_large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 35,
+            "injury_count": "null",
+            "latitude": -23.1077,
+            "longitude": -44.248,
+            "h3_r5": 601945354144841727,
+            "h3_r7": 610952552963375103,
+            "event_title": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "event_description": "At least 14 people were killed after being buried by a landslide in the island of Ilha Grande, following flooding from recent torrential rains. Shortly after dawn a mountain landslide buried a nearby luxury local hotel, killing its occupants. 'Eleven bodies were pulled from the wreckage and three more were found in the water,' said a government statement, as rescue workers continued to comb the rubble at the popular tourist spot.",
+            "location_description": "Ilha Grande, Angra dos Reis and Sankay Lodge",
+            "source_name": "rte",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1379,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5947,
+            "longitude": 145.2842,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292011413503,
+            "event_title": "St Andrews to King Lake road",
+            "event_description": "Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path. A series of landslides also occurred along the St Andrews to King Lake road.",
+            "location_description": "St Andrews to King Lake road",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1380,
+            "event_ts": "2010-01-01 23:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "AU",
+            "country_name": "Australia",
+            "admin_division": "Victoria",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 10,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -37.5803,
+            "longitude": 145.2737,
+            "h3_r5": 602328093712973823,
+            "h3_r7": 611335292263071743,
+            "event_title": "Victoria, Strathewen",
+            "event_description": "It hasn't been a good start to the New Year for Black Saturday victims in Strathewen after torrential rain and a landslide cut off the fire ravaged town in Victoria. A huge mudslide crashed into the main bridge at the entrance to the town, shutting the road for at least a week. Up to 70 millimetres of rain fell during the night with the water sweeping up everything in its path.",
+            "location_description": "Victoria, Strathewen",
+            "source_name": "bigpondnews.com",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "ba35d685b9d8b3c95f58cbdbb166a1400b3a1e3cc4fb94ef3939539f088bd56d",
+        "sample": [
+          {
+            "n": 127,
+            "fatalities": 436
+          }
+        ]
+      }
+    },
+    "sf100": {
+      "Q1": {
+        "rows": 1,
+        "sha256": "41f2de506651ab252c2f38840f1ba93e686c0453a837832694e15c70bfa5ad21",
+        "sample": [
+          {
+            "n": 1103300
+          }
+        ]
+      },
+      "Q2": {
+        "rows": 282,
+        "sha256": "ccf334d35b1e3c92399d06693ef012c2c469aa29c35c50b0044bd77e47b32ca7",
+        "sample": [
+          {
+            "event_id": 419,
+            "event_ts": "2008-01-09 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 452,
+            "event_ts": "2008-02-13 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 940,
+            "event_ts": "2008-12-20 00:00:00",
+            "landslide_trigger": "rain",
+            "fatality_count": "null"
+          },
+          {
+            "event_id": 2502,
+            "event_ts": "2010-09-25 00:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          },
+          {
+            "event_id": 4139,
+            "event_ts": "2012-01-12 22:00:00",
+            "landslide_trigger": "downpour",
+            "fatality_count": 0
+          }
+        ]
+      },
+      "Q3a": {
+        "rows": 36,
+        "sha256": "28fe24a06e27760b30abb29cdee15b0b9b978912a4e327e0c53a8835f67432d1",
+        "sample": [
+          {
+            "event_year": 2010,
+            "event_month": 1,
+            "n": 8136,
+            "fatalities": 16042
+          },
+          {
+            "event_year": 2010,
+            "event_month": 2,
+            "n": 7470,
+            "fatalities": 28044
+          },
+          {
+            "event_year": 2010,
+            "event_month": 3,
+            "n": 11962,
+            "fatalities": 44578
+          },
+          {
+            "event_year": 2010,
+            "event_month": 4,
+            "n": 14849,
+            "fatalities": 28895
+          },
+          {
+            "event_year": 2010,
+            "event_month": 5,
+            "n": 12597,
+            "fatalities": 26350
+          }
+        ]
+      },
+      "Q3b": {
+        "rows": 1,
+        "sha256": "39345f9040846feaebe9722cfa3a0bd8720342c265f6815be6d3a401a92c8a5c",
+        "sample": [
+          {
+            "n": 2700
+          }
+        ]
+      },
+      "Q4": {
+        "rows": 50,
+        "sha256": "1cead6ef2bcfe4a7b8830bf37b2d86591638f0cfcba56c2b10eb0ca78c9b1e13",
+        "sample": [
+          {
+            "h3_r5": 599698931630211071,
+            "n": 4073,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 600813016082022399,
+            "n": 4010,
+            "fatalities": 308
+          },
+          {
+            "h3_r5": 599696780925337599,
+            "n": 3784,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 599726724363583487,
+            "n": 3622,
+            "fatalities": 0
+          },
+          {
+            "h3_r5": 601945261803044863,
+            "n": 3180,
+            "fatalities": 18259
+          }
+        ]
+      },
+      "Q5": {
+        "rows": 10,
+        "sha256": "a7e1a2e4d1ab8f9d16acfc0d33323b780cd9bedb8d9ff817953b2eecd631593e",
+        "sample": [
+          {
+            "trigger_kind": "downpour",
+            "n": 20700,
+            "fatalities": 90300
+          },
+          {
+            "trigger_kind": "rain",
+            "n": 10100,
+            "fatalities": 55000
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "n": 1500,
+            "fatalities": 4300
+          },
+          {
+            "trigger_kind": "unknown",
+            "n": 1300,
+            "fatalities": 3900
+          },
+          {
+            "trigger_kind": "monsoon",
+            "n": 700,
+            "fatalities": 10900
+          }
+        ]
+      },
+      "Q6": {
+        "rows": 58,
+        "sha256": "671099a594613d0129ea799162b34739c75a0fb716977316a20ca10531314793",
+        "sample": [
+          {
+            "trigger_kind": "construction",
+            "size_kind": "medium",
+            "n": 600
+          },
+          {
+            "trigger_kind": "construction",
+            "size_kind": "small",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "catastrophic",
+            "n": 100
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "large",
+            "n": 3300
+          },
+          {
+            "trigger_kind": "continuous_rain",
+            "size_kind": "medium",
+            "n": 24200
+          }
+        ]
+      },
+      "Q7": {
+        "rows": 1000,
+        "sha256": "489b6ed9de8cde5cff0e5a89a5f7ec896c9834abf5f1368a3097e6c3ecb5fd18",
+        "sample": [
+          {
+            "event_id": 1382,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -23.01374,
+            "longitude": -44.3225,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 1383,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 1,
+            "fatality_count": 12,
+            "injury_count": "null",
+            "latitude": -23.0085,
+            "longitude": -44.3228,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952554221666303,
+            "event_title": "Morro da Carioca",
+            "event_description": "In the center of Angra dos Reis, the Civil Defense said that 22 people were missing in the Morro da Carioca, where a landslide hit several houses",
+            "location_description": "Morro da Carioca",
+            "source_name": "news.bbc",
+            "is_synthetic": 0,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 4294968678,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "BR",
+            "country_name": "Brazil",
+            "admin_division": "Rio de Janeiro",
+            "landslide_category": "mudslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "large",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 22,
+            "injury_count": 28,
+            "latitude": -22.90145,
+            "longitude": -44.41408,
+            "h3_r5": 601945355218583551,
+            "h3_r7": 610952553567354879,
+            "event_title": "Mudslide crushed the Sankay Inn",
+            "event_description": "Lodge and nearby houses were hit by a 300 m wide landslide and went into the sea at 4:30 am",
+            "location_description": "Rio de Janeiro state",
+            "source_name": "CNN",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 4294968715,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "PH",
+            "country_name": "Philippines",
+            "admin_division": "Davao",
+            "landslide_category": "landslide",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": 6.37778,
+            "longitude": 125.49702,
+            "h3_r5": 600814408725168127,
+            "h3_r7": 609821607560478719,
+            "event_title": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "event_description": "In Davao del Sur, a landslide also hit Sitio Lapuan in Barangay Lanao in Don Marcelio town. Roderick Milana, provincial disaster coordinator, said no one was injured in the landslide that destroyed several houses on Wednesday. He said that due to the nonstop rains, the disaster council was tightly monitoring the situations in Don Marcelino, Malita, Sta. Maria and Jose Abad Santos towns, where major landslides had been recorded in the past. Eight families were affected and their crops were damaged.",
+            "location_description": "Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",
+            "source_name": "newsinfo.inquirer",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          },
+          {
+            "event_id": 8589935982,
+            "event_ts": "2010-01-01 00:00:00",
+            "event_date": "2010-01-01",
+            "event_month": 1,
+            "country_code": "ID",
+            "country_name": "Indonesia",
+            "admin_division": "South Sumatra",
+            "landslide_category": "complex",
+            "landslide_trigger": "downpour",
+            "landslide_size": "medium",
+            "landslide_setting": "unknown",
+            "location_accuracy_km": 25,
+            "fatality_count": 0,
+            "injury_count": "null",
+            "latitude": -3.85025,
+            "longitude": 103.38558,
+            "h3_r5": 601458608722411519,
+            "h3_r7": 610465807138291711,
+            "event_title": "Pagaralam, South Sumatra",
+            "event_description": "Torrential rain over the weekend left several parts of the country under water. In East Java, storms submerged thousands of homes and left at as many as four people dead. In Pagaralam, South Sumatra, the heavy rain caused landslides in several parts of the district. Abdul said that as a result of the landslides, mud, huge rocks and trees were now proving a danger to motorists in several areas of the district.",
+            "location_description": "Pagaralam, South Sumatra",
+            "source_name": "thejakartaglobe.com",
+            "is_synthetic": 1,
+            "ingest_run_id": "20261201T124740Z-86e6d0d",
+            "event_year": 2010
+          }
+        ]
+      },
+      "Q8": {
+        "rows": 1,
+        "sha256": "7e1cb0e7d59d566cc7e0c723f0048ed03151a04bce18d2b84356deb645d6910e",
+        "sample": [
+          {
+            "n": 12669,
+            "fatalities": 47555
+          }
+        ]
+      }
+    }
+  }
+}

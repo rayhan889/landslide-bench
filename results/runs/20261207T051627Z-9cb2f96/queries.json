@@ -1,0 +1,5759 @@
+{
+  "run_id": "20261207T051627Z-9cb2f96",
+  "config": {
+    "images": {
+      "SPARK_VERSION": "4.0.2",
+      "SPARK_BASE_IMAGE": "apache/spark:4.0.2-scala2.13-java17-ubuntu",
+      "ICEBERG_VERSION": "1.11.0",
+      "HADOOP_VERSION": "3.4.1",
+      "HADOOP_JRE_IMAGE": "eclipse-temurin:11-jre-jammy",
+      "CLICKHOUSE_IMAGE": "clickhouse/clickhouse-server:26.8",
+      "UV_VERSION": "0.11.32"
+    },
+    "limits": {
+      "NAMENODE_CPUS": "1",
+      "NAMENODE_MEM": "1g",
+      "DATANODE_CPUS": "1",
+      "DATANODE_MEM": "1536m",
+      "SPARK_MASTER_CPUS": "1",
+      "SPARK_MASTER_MEM": "2g",
+      "SPARK_WORKER_CPUS": "3",
+      "SPARK_WORKER_MEM": "4g",
+      "SPARK_WORKER_CORES": "3",
+      "SPARK_WORKER_MEMORY": "3g",
+      "CLICKHOUSE_CPUS": "4",
+      "CLICKHOUSE_MEM": "6g"
+    },
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04",
+    "git_dirty": false
+  },
+  "arm_a": {
+    "sf1": {
+      "Q1": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q1-cold0",
+          "sec": 3.0607,
+          "started": 1796620598.5031762,
+          "ended": 1796620601.5638914,
+          "metrics": {
+            "files_read": 21,
+            "bytes_read": 2310756,
+            "scan_rows": 11033,
+            "scan": {
+              "numFiles": 21,
+              "scanTime": 306,
+              "pruningTime": 0,
+              "metadataTime": 51,
+              "filesSize": 2310756,
+              "numOutputRows": 11033,
+              "numPartitions": 21
+            }
+          },
+          "pass": true,
+          "result_rows": 1
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1347,
+          "min_sec": 0.0742,
+          "max_sec": 0.2447,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q1-warm0",
+              "sec": 0.2447,
+              "started": 1796620860.3440015,
+              "ended": 1796620860.5887287,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 53,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q1-warm1",
+              "sec": 0.1872,
+              "started": 1796620865.3870945,
+              "ended": 1796620865.574329,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 51,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q1-warm2",
+              "sec": 0.1347,
+              "started": 1796620866.7393358,
+              "ended": 1796620866.8740373,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 46,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q1-warm3",
+              "sec": 0.0763,
+              "started": 1796620870.3099453,
+              "ended": 1796620870.3862267,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 33,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q1-warm4",
+              "sec": 0.0742,
+              "started": 1796620871.4765542,
+              "ended": 1796620871.5507727,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 30,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            }
+          ]
+        }
+      },
+      "Q2": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q2-cold0",
+          "sec": 3.8429,
+          "started": 1796620612.3720438,
+          "ended": 1796620616.2149756,
+          "metrics": {
+            "files_read": 21,
+            "bytes_read": 2310756,
+            "scan_rows": 22002,
+            "scan": {
+              "numFiles": 21,
+              "scanTime": 1513,
+              "pruningTime": 0,
+              "metadataTime": 2,
+              "filesSize": 2310756,
+              "numOutputRows": 22002,
+              "numPartitions": 21
+            }
+          },
+          "pass": true,
+          "result_rows": 15
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1633,
+          "min_sec": 0.1231,
+          "max_sec": 0.2779,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q2-warm0",
+              "sec": 0.2779,
+              "started": 1796620860.5906923,
+              "ended": 1796620860.8685822,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 22002,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 137,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 22002,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q2-warm1",
+              "sec": 0.1633,
+              "started": 1796620865.5817096,
+              "ended": 1796620865.7450485,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 22002,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 118,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 22002,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q2-warm2",
+              "sec": 0.1472,
+              "started": 1796620866.8754342,
+              "ended": 1796620867.022684,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 22002,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 141,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 22002,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q2-warm3",
+              "sec": 0.1693,
+              "started": 1796620870.388358,
+              "ended": 1796620870.557621,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 22002,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 113,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 22002,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q2-warm4",
+              "sec": 0.1231,
+              "started": 1796620871.5550334,
+              "ended": 1796620871.678096,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 22002,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 84,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 22002,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            }
+          ]
+        }
+      },
+      "Q3a": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3a-cold0",
+          "sec": 3.8762,
+          "started": 1796620627.4942086,
+          "ended": 1796620631.3703868,
+          "metrics": {
+            "files_read": 3,
+            "bytes_read": 852960,
+            "scan_rows": 3654,
+            "scan": {
+              "numFiles": 3,
+              "scanTime": 495,
+              "pruningTime": 0,
+              "metadataTime": 4,
+              "filesSize": 852960,
+              "numOutputRows": 3654,
+              "numPartitions": 3
+            }
+          },
+          "pass": true,
+          "result_rows": 36
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1595,
+          "min_sec": 0.1202,
+          "max_sec": 0.2247,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3a-warm0",
+              "sec": 0.2247,
+              "started": 1796620860.870177,
+              "ended": 1796620861.094844,
+              "metrics": {
+                "files_read": 3,
+                "bytes_read": 852960,
+                "scan_rows": 3654,
+                "scan": {
+                  "numFiles": 3,
+                  "scanTime": 24,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 852960,
+                  "numOutputRows": 3654,
+                  "numPartitions": 3
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3a-warm1",
+              "sec": 0.1674,
+              "started": 1796620865.7462418,
+              "ended": 1796620865.9136608,
+              "metrics": {
+                "files_read": 3,
+                "bytes_read": 852960,
+                "scan_rows": 3654,
+                "scan": {
+                  "numFiles": 3,
+                  "scanTime": 19,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 852960,
+                  "numOutputRows": 3654,
+                  "numPartitions": 3
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3a-warm2",
+              "sec": 0.1595,
+              "started": 1796620867.024045,
+              "ended": 1796620867.1835022,
+              "metrics": {
+                "files_read": 3,
+                "bytes_read": 852960,
+                "scan_rows": 3654,
+                "scan": {
+                  "numFiles": 3,
+                  "scanTime": 23,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 852960,
+                  "numOutputRows": 3654,
+                  "numPartitions": 3
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3a-warm3",
+              "sec": 0.1459,
+              "started": 1796620870.559035,
+              "ended": 1796620870.704919,
+              "metrics": {
+                "files_read": 3,
+                "bytes_read": 852960,
+                "scan_rows": 3654,
+                "scan": {
+                  "numFiles": 3,
+                  "scanTime": 18,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 852960,
+                  "numOutputRows": 3654,
+                  "numPartitions": 3
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3a-warm4",
+              "sec": 0.1202,
+              "started": 1796620871.6832356,
+              "ended": 1796620871.8034325,
+              "metrics": {
+                "files_read": 3,
+                "bytes_read": 852960,
+                "scan_rows": 3654,
+                "scan": {
+                  "numFiles": 3,
+                  "scanTime": 12,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 852960,
+                  "numOutputRows": 3654,
+                  "numPartitions": 3
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            }
+          ]
+        }
+      },
+      "Q3b": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3b-cold0",
+          "sec": 2.9406,
+          "started": 1796620641.89544,
+          "ended": 1796620644.8360376,
+          "metrics": {
+            "files_read": 6,
+            "bytes_read": 55734,
+            "scan_rows": 27,
+            "scan": {
+              "numFiles": 6,
+              "scanTime": 204,
+              "pruningTime": 0,
+              "metadataTime": 4,
+              "filesSize": 55734,
+              "numOutputRows": 27,
+              "numPartitions": 6
+            }
+          },
+          "pass": true,
+          "result_rows": 1
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1037,
+          "min_sec": 0.0675,
+          "max_sec": 0.1783,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3b-warm0",
+              "sec": 0.1783,
+              "started": 1796620861.0966597,
+              "ended": 1796620861.2749493,
+              "metrics": {
+                "files_read": 6,
+                "bytes_read": 55734,
+                "scan_rows": 27,
+                "scan": {
+                  "numFiles": 6,
+                  "scanTime": 22,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 55734,
+                  "numOutputRows": 27,
+                  "numPartitions": 6
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3b-warm1",
+              "sec": 0.1035,
+              "started": 1796620865.9152262,
+              "ended": 1796620866.0187323,
+              "metrics": {
+                "files_read": 6,
+                "bytes_read": 55734,
+                "scan_rows": 27,
+                "scan": {
+                  "numFiles": 6,
+                  "scanTime": 27,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 55734,
+                  "numOutputRows": 27,
+                  "numPartitions": 6
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3b-warm2",
+              "sec": 0.1106,
+              "started": 1796620867.1852477,
+              "ended": 1796620867.295867,
+              "metrics": {
+                "files_read": 6,
+                "bytes_read": 55734,
+                "scan_rows": 27,
+                "scan": {
+                  "numFiles": 6,
+                  "scanTime": 21,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 55734,
+                  "numOutputRows": 27,
+                  "numPartitions": 6
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3b-warm3",
+              "sec": 0.1037,
+              "started": 1796620870.707018,
+              "ended": 1796620870.81074,
+              "metrics": {
+                "files_read": 6,
+                "bytes_read": 55734,
+                "scan_rows": 27,
+                "scan": {
+                  "numFiles": 6,
+                  "scanTime": 17,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 55734,
+                  "numOutputRows": 27,
+                  "numPartitions": 6
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q3b-warm4",
+              "sec": 0.0675,
+              "started": 1796620871.8100262,
+              "ended": 1796620871.8775656,
+              "metrics": {
+                "files_read": 6,
+                "bytes_read": 55734,
+                "scan_rows": 27,
+                "scan": {
+                  "numFiles": 6,
+                  "scanTime": 15,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 55734,
+                  "numOutputRows": 27,
+                  "numPartitions": 6
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            }
+          ]
+        }
+      },
+      "Q4": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q4-cold0",
+          "sec": 3.3953,
+          "started": 1796620655.174909,
+          "ended": 1796620658.5702229,
+          "metrics": {
+            "files_read": 21,
+            "bytes_read": 2310756,
+            "scan_rows": 11033,
+            "scan": {
+              "numFiles": 21,
+              "scanTime": 575,
+              "pruningTime": 0,
+              "metadataTime": 2,
+              "filesSize": 2310756,
+              "numOutputRows": 11033,
+              "numPartitions": 21
+            }
+          },
+          "pass": true,
+          "result_rows": 50
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1357,
+          "min_sec": 0.1283,
+          "max_sec": 0.2082,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q4-warm0",
+              "sec": 0.2082,
+              "started": 1796620861.2807782,
+              "ended": 1796620861.4889822,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 72,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q4-warm1",
+              "sec": 0.1283,
+              "started": 1796620866.0233536,
+              "ended": 1796620866.151691,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 51,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q4-warm2",
+              "sec": 0.1357,
+              "started": 1796620867.299947,
+              "ended": 1796620867.435659,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 44,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q4-warm3",
+              "sec": 0.1292,
+              "started": 1796620870.81209,
+              "ended": 1796620870.9413123,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 40,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q4-warm4",
+              "sec": 0.1445,
+              "started": 1796620871.8823283,
+              "ended": 1796620872.0267978,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11033,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 39,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11033,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            }
+          ]
+        }
+      },
+      "Q5": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q5-cold0",
+          "sec": 3.6061,
+          "started": 1796620669.4714317,
+          "ended": 1796620673.0775552,
+          "metrics": {
+            "files_read": 21,
+            "bytes_read": 2310756,
+            "scan_rows": 9746,
+            "scan": {
+              "numFiles": 21,
+              "scanTime": 527,
+              "pruningTime": 0,
+              "metadataTime": 2,
+              "filesSize": 2310756,
+              "numOutputRows": 9746,
+              "numPartitions": 21
+            }
+          },
+          "pass": true,
+          "result_rows": 10
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.145,
+          "min_sec": 0.125,
+          "max_sec": 0.2161,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q5-warm0",
+              "sec": 0.2161,
+              "started": 1796620861.4905598,
+              "ended": 1796620861.706641,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 9746,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 133,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 9746,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q5-warm1",
+              "sec": 0.145,
+              "started": 1796620866.1572387,
+              "ended": 1796620866.3022423,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 9746,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 66,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 9746,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q5-warm2",
+              "sec": 0.1649,
+              "started": 1796620867.436875,
+              "ended": 1796620867.6017346,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 9746,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 57,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 9746,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q5-warm3",
+              "sec": 0.125,
+              "started": 1796620870.9458866,
+              "ended": 1796620871.070889,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 9746,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 56,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 9746,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q5-warm4",
+              "sec": 0.1426,
+              "started": 1796620872.0314598,
+              "ended": 1796620872.1740515,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 9746,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 66,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 9746,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            }
+          ]
+        }
+      },
+      "Q6": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q6-cold0",
+          "sec": 3.5923,
+          "started": 1796620684.0844147,
+          "ended": 1796620687.6766832,
+          "metrics": {
+            "files_read": 21,
+            "bytes_read": 2310756,
+            "scan_rows": 11019,
+            "scan": {
+              "numFiles": 21,
+              "scanTime": 731,
+              "pruningTime": 0,
+              "metadataTime": 2,
+              "filesSize": 2310756,
+              "numOutputRows": 11019,
+              "numPartitions": 21
+            }
+          },
+          "pass": true,
+          "result_rows": 58
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1742,
+          "min_sec": 0.1314,
+          "max_sec": 0.2257,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q6-warm0",
+              "sec": 0.2257,
+              "started": 1796620861.7087955,
+              "ended": 1796620861.9345255,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11019,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 95,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11019,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q6-warm1",
+              "sec": 0.1587,
+              "started": 1796620866.3094683,
+              "ended": 1796620866.468214,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11019,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 68,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11019,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q6-warm2",
+              "sec": 0.1742,
+              "started": 1796620867.6036253,
+              "ended": 1796620867.777788,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11019,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 66,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11019,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q6-warm3",
+              "sec": 0.1844,
+              "started": 1796620871.0773897,
+              "ended": 1796620871.2617886,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11019,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 82,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11019,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q6-warm4",
+              "sec": 0.1314,
+              "started": 1796620872.1805937,
+              "ended": 1796620872.3119588,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 11019,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 58,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 11019,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            }
+          ]
+        }
+      },
+      "Q7": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q7-cold0",
+          "sec": 2.899,
+          "started": 1796620698.8696628,
+          "ended": 1796620701.768687,
+          "metrics": {
+            "files_read": 1,
+            "bytes_read": 353978,
+            "scan_rows": 1536,
+            "scan": {
+              "numFiles": 1,
+              "scanTime": 131,
+              "pruningTime": 0,
+              "metadataTime": 6,
+              "filesSize": 353978,
+              "numOutputRows": 1536,
+              "numPartitions": 1
+            }
+          },
+          "pass": true,
+          "result_rows": 1000
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1041,
+          "min_sec": 0.0946,
+          "max_sec": 0.1201,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q7-warm0",
+              "sec": 0.1201,
+              "started": 1796620861.9694402,
+              "ended": 1796620862.0895169,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353978,
+                "scan_rows": 1536,
+                "scan": {
+                  "numFiles": 1,
+                  "scanTime": 6,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 353978,
+                  "numOutputRows": 1536,
+                  "numPartitions": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q7-warm1",
+              "sec": 0.0961,
+              "started": 1796620866.4749985,
+              "ended": 1796620866.5711138,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353978,
+                "scan_rows": 1536,
+                "scan": {
+                  "numFiles": 1,
+                  "scanTime": 5,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 353978,
+                  "numOutputRows": 1536,
+                  "numPartitions": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q7-warm2",
+              "sec": 0.115,
+              "started": 1796620867.7847717,
+              "ended": 1796620867.899807,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353978,
+                "scan_rows": 1536,
+                "scan": {
+                  "numFiles": 1,
+                  "scanTime": 6,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 353978,
+                  "numOutputRows": 1536,
+                  "numPartitions": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q7-warm3",
+              "sec": 0.1041,
+              "started": 1796620871.2633789,
+              "ended": 1796620871.3675086,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353978,
+                "scan_rows": 1536,
+                "scan": {
+                  "numFiles": 1,
+                  "scanTime": 7,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 353978,
+                  "numOutputRows": 1536,
+                  "numPartitions": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q7-warm4",
+              "sec": 0.0946,
+              "started": 1796620872.3193035,
+              "ended": 1796620872.413892,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353978,
+                "scan_rows": 1536,
+                "scan": {
+                  "numFiles": 1,
+                  "scanTime": 4,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 353978,
+                  "numOutputRows": 1536,
+                  "numPartitions": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            }
+          ]
+        }
+      },
+      "Q8": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q8-cold0",
+          "sec": 3.021,
+          "started": 1796620712.5668187,
+          "ended": 1796620715.5877826,
+          "metrics": {
+            "files_read": 21,
+            "bytes_read": 2310756,
+            "scan_rows": 10988,
+            "scan": {
+              "numFiles": 21,
+              "scanTime": 519,
+              "pruningTime": 0,
+              "metadataTime": 7,
+              "filesSize": 2310756,
+              "numOutputRows": 10988,
+              "numPartitions": 21
+            }
+          },
+          "pass": true,
+          "result_rows": 1
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1265,
+          "min_sec": 0.088,
+          "max_sec": 0.2076,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q8-warm0",
+              "sec": 0.2076,
+              "started": 1796620862.1083121,
+              "ended": 1796620862.3158739,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 10988,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 234,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 10988,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q8-warm1",
+              "sec": 0.1482,
+              "started": 1796620866.589913,
+              "ended": 1796620866.73812,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 10988,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 82,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 10988,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q8-warm2",
+              "sec": 0.1265,
+              "started": 1796620867.9171906,
+              "ended": 1796620868.0437036,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 10988,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 69,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 10988,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q8-warm3",
+              "sec": 0.088,
+              "started": 1796620871.3835697,
+              "ended": 1796620871.4715748,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 10988,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 57,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 10988,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_a-Q8-warm4",
+              "sec": 0.1058,
+              "started": 1796620872.430017,
+              "ended": 1796620872.5358171,
+              "metrics": {
+                "files_read": 21,
+                "bytes_read": 2310756,
+                "scan_rows": 10988,
+                "scan": {
+                  "numFiles": 21,
+                  "scanTime": 46,
+                  "pruningTime": 0,
+                  "metadataTime": 0,
+                  "filesSize": 2310756,
+                  "numOutputRows": 10988,
+                  "numPartitions": 21
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            }
+          ]
+        }
+      }
+    }
+  },
+  "arm_b": {
+    "sf1": {
+      "Q1": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q1-cold0",
+          "sec": 2.3917,
+          "started": 1796620726.391989,
+          "ended": 1796620728.7837021,
+          "metrics": {
+            "files_read": 0,
+            "bytes_read": 0,
+            "scan_rows": 1,
+            "scan": {
+              "numOutputRows": 1
+            }
+          },
+          "pass": true,
+          "result_rows": 1
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0515,
+          "min_sec": 0.0282,
+          "max_sec": 0.0883,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q1-warm0",
+              "sec": 0.0523,
+              "started": 1796620862.3210528,
+              "ended": 1796620862.3733382,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q1-warm1",
+              "sec": 0.0883,
+              "started": 1796620863.8870933,
+              "ended": 1796620863.9753578,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q1-warm2",
+              "sec": 0.0465,
+              "started": 1796620868.0485067,
+              "ended": 1796620868.0949755,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q1-warm3",
+              "sec": 0.0515,
+              "started": 1796620869.2166889,
+              "ended": 1796620869.2681634,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q1-warm4",
+              "sec": 0.0282,
+              "started": 1796620872.5682027,
+              "ended": 1796620872.596377,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            }
+          ]
+        }
+      },
+      "Q2": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q2-cold0",
+          "sec": 3.5828,
+          "started": 1796620739.508163,
+          "ended": 1796620743.0909612,
+          "metrics": {
+            "files_read": 14,
+            "bytes_read": 2258552,
+            "scan_rows": 22002,
+            "scan": {
+              "numDeletes": 0,
+              "skippedDeleteFiles": 0,
+              "skippedDataFiles": 9,
+              "totalDataManifest": 1,
+              "totalPlanningDuration": 94,
+              "scannedDeleteManifests": 0,
+              "numSplits": 28,
+              "numOutputRows": 22002,
+              "skippedDeleteManifests": 0,
+              "totalDeleteManifests": 0,
+              "equalityDeleteFiles": 0,
+              "totalDataFileSize": 2258552,
+              "indexedDeleteFiles": 0,
+              "positionalDeleteFiles": 0,
+              "resultDeleteFiles": 0,
+              "totalDeleteFileSize": 0,
+              "scannedDataManifests": 1,
+              "resultDataFiles": 14,
+              "skippedDataManifests": 0
+            }
+          },
+          "pass": true,
+          "result_rows": 15
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1645,
+          "min_sec": 0.1128,
+          "max_sec": 0.2971,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q2-warm0",
+              "sec": 0.2202,
+              "started": 1796620862.374658,
+              "ended": 1796620862.5948353,
+              "metrics": {
+                "files_read": 14,
+                "bytes_read": 2258552,
+                "scan_rows": 22002,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 9,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 4,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 28,
+                  "numOutputRows": 22002,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2258552,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 14,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q2-warm1",
+              "sec": 0.1583,
+              "started": 1796620863.9778228,
+              "ended": 1796620864.1360905,
+              "metrics": {
+                "files_read": 14,
+                "bytes_read": 2258552,
+                "scan_rows": 22002,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 9,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 28,
+                  "numOutputRows": 22002,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2258552,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 14,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q2-warm2",
+              "sec": 0.1645,
+              "started": 1796620868.0981398,
+              "ended": 1796620868.2626605,
+              "metrics": {
+                "files_read": 14,
+                "bytes_read": 2258552,
+                "scan_rows": 22002,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 9,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 28,
+                  "numOutputRows": 22002,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2258552,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 14,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q2-warm3",
+              "sec": 0.1128,
+              "started": 1796620869.2717922,
+              "ended": 1796620869.3846169,
+              "metrics": {
+                "files_read": 14,
+                "bytes_read": 2258552,
+                "scan_rows": 22002,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 9,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 28,
+                  "numOutputRows": 22002,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2258552,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 14,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q2-warm4",
+              "sec": 0.2971,
+              "started": 1796620872.5970435,
+              "ended": 1796620872.8941603,
+              "metrics": {
+                "files_read": 14,
+                "bytes_read": 2258552,
+                "scan_rows": 22002,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 9,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 4,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 28,
+                  "numOutputRows": 22002,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2258552,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 14,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 15
+            }
+          ]
+        }
+      },
+      "Q3a": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3a-cold0",
+          "sec": 3.8635,
+          "started": 1796620753.402979,
+          "ended": 1796620757.2664425,
+          "metrics": {
+            "files_read": 4,
+            "bytes_read": 870203,
+            "scan_rows": 3654,
+            "scan": {
+              "numDeletes": 0,
+              "skippedDeleteFiles": 0,
+              "skippedDataFiles": 19,
+              "totalDataManifest": 1,
+              "totalPlanningDuration": 144,
+              "scannedDeleteManifests": 0,
+              "numSplits": 4,
+              "numOutputRows": 3654,
+              "skippedDeleteManifests": 0,
+              "totalDeleteManifests": 0,
+              "equalityDeleteFiles": 0,
+              "totalDataFileSize": 870203,
+              "indexedDeleteFiles": 0,
+              "positionalDeleteFiles": 0,
+              "resultDeleteFiles": 0,
+              "totalDeleteFileSize": 0,
+              "scannedDataManifests": 1,
+              "resultDataFiles": 4,
+              "skippedDataManifests": 0
+            }
+          },
+          "pass": true,
+          "result_rows": 36
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1582,
+          "min_sec": 0.1336,
+          "max_sec": 0.2065,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3a-warm0",
+              "sec": 0.1965,
+              "started": 1796620862.5968263,
+              "ended": 1796620862.7933755,
+              "metrics": {
+                "files_read": 4,
+                "bytes_read": 870203,
+                "scan_rows": 3654,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 19,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 5,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 4,
+                  "numOutputRows": 3654,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 870203,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 4,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3a-warm1",
+              "sec": 0.1582,
+              "started": 1796620864.1444154,
+              "ended": 1796620864.30263,
+              "metrics": {
+                "files_read": 4,
+                "bytes_read": 870203,
+                "scan_rows": 3654,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 19,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 4,
+                  "numOutputRows": 3654,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 870203,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 4,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3a-warm2",
+              "sec": 0.1336,
+              "started": 1796620868.2702348,
+              "ended": 1796620868.4038172,
+              "metrics": {
+                "files_read": 4,
+                "bytes_read": 870203,
+                "scan_rows": 3654,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 19,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 4,
+                  "numOutputRows": 3654,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 870203,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 4,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3a-warm3",
+              "sec": 0.1513,
+              "started": 1796620869.3862636,
+              "ended": 1796620869.537518,
+              "metrics": {
+                "files_read": 4,
+                "bytes_read": 870203,
+                "scan_rows": 3654,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 19,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 4,
+                  "numOutputRows": 3654,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 870203,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 4,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3a-warm4",
+              "sec": 0.2065,
+              "started": 1796620872.8960652,
+              "ended": 1796620873.1025815,
+              "metrics": {
+                "files_read": 4,
+                "bytes_read": 870203,
+                "scan_rows": 3654,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 19,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 60,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 4,
+                  "numOutputRows": 3654,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 870203,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 4,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 36
+            }
+          ]
+        }
+      },
+      "Q3b": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3b-cold0",
+          "sec": 2.3862,
+          "started": 1796620768.178015,
+          "ended": 1796620770.5642524,
+          "metrics": {
+            "files_read": 0,
+            "bytes_read": 0,
+            "scan_rows": 1,
+            "scan": {
+              "numOutputRows": 1
+            }
+          },
+          "pass": true,
+          "result_rows": 1
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0683,
+          "min_sec": 0.0338,
+          "max_sec": 0.0832,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3b-warm0",
+              "sec": 0.0761,
+              "started": 1796620862.8027375,
+              "ended": 1796620862.8788688,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3b-warm1",
+              "sec": 0.0832,
+              "started": 1796620864.3124309,
+              "ended": 1796620864.3956811,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3b-warm2",
+              "sec": 0.0683,
+              "started": 1796620868.4124517,
+              "ended": 1796620868.4807343,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3b-warm3",
+              "sec": 0.053,
+              "started": 1796620869.539518,
+              "ended": 1796620869.592529,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q3b-warm4",
+              "sec": 0.0338,
+              "started": 1796620873.111928,
+              "ended": 1796620873.1457756,
+              "metrics": {
+                "files_read": 0,
+                "bytes_read": 0,
+                "scan_rows": 1,
+                "scan": {
+                  "numOutputRows": 1
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            }
+          ]
+        }
+      },
+      "Q4": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q4-cold0",
+          "sec": 4.0312,
+          "started": 1796620781.109992,
+          "ended": 1796620785.1412163,
+          "metrics": {
+            "files_read": 23,
+            "bytes_read": 2339251,
+            "scan_rows": 11033,
+            "scan": {
+              "numDeletes": 0,
+              "skippedDeleteFiles": 0,
+              "skippedDataFiles": 0,
+              "totalDataManifest": 1,
+              "totalPlanningDuration": 100,
+              "scannedDeleteManifests": 0,
+              "numSplits": 23,
+              "numOutputRows": 11033,
+              "skippedDeleteManifests": 0,
+              "totalDeleteManifests": 0,
+              "equalityDeleteFiles": 0,
+              "totalDataFileSize": 2339251,
+              "indexedDeleteFiles": 0,
+              "positionalDeleteFiles": 0,
+              "resultDeleteFiles": 0,
+              "totalDeleteFileSize": 0,
+              "scannedDataManifests": 1,
+              "resultDataFiles": 23,
+              "skippedDataManifests": 0
+            }
+          },
+          "pass": true,
+          "result_rows": 50
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1771,
+          "min_sec": 0.1071,
+          "max_sec": 0.2163,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q4-warm0",
+              "sec": 0.2024,
+              "started": 1796620862.8822224,
+              "ended": 1796620863.084662,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q4-warm1",
+              "sec": 0.2163,
+              "started": 1796620864.3989892,
+              "ended": 1796620864.615322,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q4-warm2",
+              "sec": 0.1771,
+              "started": 1796620868.4841478,
+              "ended": 1796620868.661226,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q4-warm3",
+              "sec": 0.1301,
+              "started": 1796620869.595098,
+              "ended": 1796620869.7252097,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q4-warm4",
+              "sec": 0.1071,
+              "started": 1796620873.1652212,
+              "ended": 1796620873.2723563,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 50
+            }
+          ]
+        }
+      },
+      "Q5": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q5-cold0",
+          "sec": 4.2608,
+          "started": 1796620796.2652814,
+          "ended": 1796620800.526105,
+          "metrics": {
+            "files_read": 11,
+            "bytes_read": 1787409,
+            "scan_rows": 8516,
+            "scan": {
+              "numDeletes": 0,
+              "skippedDeleteFiles": 0,
+              "skippedDataFiles": 12,
+              "totalDataManifest": 1,
+              "totalPlanningDuration": 126,
+              "scannedDeleteManifests": 0,
+              "numSplits": 11,
+              "numOutputRows": 8516,
+              "skippedDeleteManifests": 0,
+              "totalDeleteManifests": 0,
+              "equalityDeleteFiles": 0,
+              "totalDataFileSize": 1787409,
+              "indexedDeleteFiles": 0,
+              "positionalDeleteFiles": 0,
+              "resultDeleteFiles": 0,
+              "totalDeleteFileSize": 0,
+              "scannedDataManifests": 1,
+              "resultDataFiles": 11,
+              "skippedDataManifests": 0
+            }
+          },
+          "pass": true,
+          "result_rows": 10
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1167,
+          "min_sec": 0.1088,
+          "max_sec": 0.2489,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q5-warm0",
+              "sec": 0.1913,
+              "started": 1796620863.0920541,
+              "ended": 1796620863.2833178,
+              "metrics": {
+                "files_read": 11,
+                "bytes_read": 1787409,
+                "scan_rows": 8516,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 12,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 11,
+                  "numOutputRows": 8516,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 1787409,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 11,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q5-warm1",
+              "sec": 0.2489,
+              "started": 1796620864.6174388,
+              "ended": 1796620864.866335,
+              "metrics": {
+                "files_read": 11,
+                "bytes_read": 1787409,
+                "scan_rows": 8516,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 12,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 39,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 11,
+                  "numOutputRows": 8516,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 1787409,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 11,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q5-warm2",
+              "sec": 0.1167,
+              "started": 1796620868.6696799,
+              "ended": 1796620868.786431,
+              "metrics": {
+                "files_read": 11,
+                "bytes_read": 1787409,
+                "scan_rows": 8516,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 12,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 11,
+                  "numOutputRows": 8516,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 1787409,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 11,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q5-warm3",
+              "sec": 0.1088,
+              "started": 1796620869.7268476,
+              "ended": 1796620869.8356817,
+              "metrics": {
+                "files_read": 11,
+                "bytes_read": 1787409,
+                "scan_rows": 8516,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 12,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 11,
+                  "numOutputRows": 8516,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 1787409,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 11,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q5-warm4",
+              "sec": 0.1165,
+              "started": 1796620873.282564,
+              "ended": 1796620873.3990781,
+              "metrics": {
+                "files_read": 11,
+                "bytes_read": 1787409,
+                "scan_rows": 8516,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 12,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 11,
+                  "numOutputRows": 8516,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 1787409,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 11,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 10
+            }
+          ]
+        }
+      },
+      "Q6": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q6-cold0",
+          "sec": 4.8669,
+          "started": 1796620811.510619,
+          "ended": 1796620816.3775115,
+          "metrics": {
+            "files_read": 23,
+            "bytes_read": 2339251,
+            "scan_rows": 11033,
+            "scan": {
+              "numDeletes": 0,
+              "skippedDeleteFiles": 0,
+              "skippedDataFiles": 0,
+              "totalDataManifest": 1,
+              "totalPlanningDuration": 167,
+              "scannedDeleteManifests": 0,
+              "numSplits": 23,
+              "numOutputRows": 11033,
+              "skippedDeleteManifests": 0,
+              "totalDeleteManifests": 0,
+              "equalityDeleteFiles": 0,
+              "totalDataFileSize": 2339251,
+              "indexedDeleteFiles": 0,
+              "positionalDeleteFiles": 0,
+              "resultDeleteFiles": 0,
+              "totalDeleteFileSize": 0,
+              "scannedDataManifests": 1,
+              "resultDataFiles": 23,
+              "skippedDataManifests": 0
+            }
+          },
+          "pass": true,
+          "result_rows": 58
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.2087,
+          "min_sec": 0.1614,
+          "max_sec": 0.2196,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q6-warm0",
+              "sec": 0.2087,
+              "started": 1796620863.3094034,
+              "ended": 1796620863.518111,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 43,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q6-warm1",
+              "sec": 0.2095,
+              "started": 1796620864.8687465,
+              "ended": 1796620865.0782988,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q6-warm2",
+              "sec": 0.1734,
+              "started": 1796620868.7944517,
+              "ended": 1796620868.9678423,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q6-warm3",
+              "sec": 0.2196,
+              "started": 1796620869.8630373,
+              "ended": 1796620870.0826206,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q6-warm4",
+              "sec": 0.1614,
+              "started": 1796620873.401113,
+              "ended": 1796620873.5625596,
+              "metrics": {
+                "files_read": 23,
+                "bytes_read": 2339251,
+                "scan_rows": 11033,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 0,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 23,
+                  "numOutputRows": 11033,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2339251,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 23,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 58
+            }
+          ]
+        }
+      },
+      "Q7": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q7-cold0",
+          "sec": 3.2089,
+          "started": 1796620827.5793085,
+          "ended": 1796620830.7881749,
+          "metrics": {
+            "files_read": 1,
+            "bytes_read": 353691,
+            "scan_rows": 1536,
+            "scan": {
+              "numDeletes": 0,
+              "skippedDeleteFiles": 0,
+              "skippedDataFiles": 22,
+              "totalDataManifest": 1,
+              "totalPlanningDuration": 100,
+              "scannedDeleteManifests": 0,
+              "numSplits": 1,
+              "numOutputRows": 1536,
+              "skippedDeleteManifests": 0,
+              "totalDeleteManifests": 0,
+              "equalityDeleteFiles": 0,
+              "totalDataFileSize": 353691,
+              "indexedDeleteFiles": 0,
+              "positionalDeleteFiles": 0,
+              "resultDeleteFiles": 0,
+              "totalDeleteFileSize": 0,
+              "scannedDataManifests": 1,
+              "resultDataFiles": 1,
+              "skippedDataManifests": 0
+            }
+          },
+          "pass": true,
+          "result_rows": 1000
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.1035,
+          "min_sec": 0.0612,
+          "max_sec": 0.1169,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q7-warm0",
+              "sec": 0.1051,
+              "started": 1796620863.5638793,
+              "ended": 1796620863.6689837,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353691,
+                "scan_rows": 1536,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 22,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 1,
+                  "numOutputRows": 1536,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 353691,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 1,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q7-warm1",
+              "sec": 0.1169,
+              "started": 1796620865.0807147,
+              "ended": 1796620865.1976032,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353691,
+                "scan_rows": 1536,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 22,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 1,
+                  "numOutputRows": 1536,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 353691,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 1,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q7-warm2",
+              "sec": 0.1035,
+              "started": 1796620868.975551,
+              "ended": 1796620869.0790586,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353691,
+                "scan_rows": 1536,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 22,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 1,
+                  "numOutputRows": 1536,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 353691,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 1,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q7-warm3",
+              "sec": 0.0612,
+              "started": 1796620870.0926726,
+              "ended": 1796620870.1538465,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353691,
+                "scan_rows": 1536,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 22,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 1,
+                  "numOutputRows": 1536,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 353691,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 1,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q7-warm4",
+              "sec": 0.069,
+              "started": 1796620873.5705035,
+              "ended": 1796620873.6394815,
+              "metrics": {
+                "files_read": 1,
+                "bytes_read": 353691,
+                "scan_rows": 1536,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 22,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 1,
+                  "numOutputRows": 1536,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 353691,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 1,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1000
+            }
+          ]
+        }
+      },
+      "Q8": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q8-cold0",
+          "sec": 3.2858,
+          "started": 1796620841.6693196,
+          "ended": 1796620844.9551506,
+          "metrics": {
+            "files_read": 13,
+            "bytes_read": 2247275,
+            "scan_rows": 10988,
+            "scan": {
+              "numDeletes": 0,
+              "skippedDeleteFiles": 0,
+              "skippedDataFiles": 10,
+              "totalDataManifest": 1,
+              "totalPlanningDuration": 123,
+              "scannedDeleteManifests": 0,
+              "numSplits": 13,
+              "numOutputRows": 10988,
+              "skippedDeleteManifests": 0,
+              "totalDeleteManifests": 0,
+              "equalityDeleteFiles": 0,
+              "totalDataFileSize": 2247275,
+              "indexedDeleteFiles": 0,
+              "positionalDeleteFiles": 0,
+              "resultDeleteFiles": 0,
+              "totalDeleteFileSize": 0,
+              "scannedDataManifests": 1,
+              "resultDataFiles": 13,
+              "skippedDataManifests": 0
+            }
+          },
+          "pass": true,
+          "result_rows": 1
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.114,
+          "min_sec": 0.0781,
+          "max_sec": 0.1903,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q8-warm0",
+              "sec": 0.1903,
+              "started": 1796620863.688363,
+              "ended": 1796620863.8787048,
+              "metrics": {
+                "files_read": 13,
+                "bytes_read": 2247275,
+                "scan_rows": 10988,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 10,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 13,
+                  "numOutputRows": 10988,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2247275,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 13,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q8-warm1",
+              "sec": 0.114,
+              "started": 1796620865.263995,
+              "ended": 1796620865.378036,
+              "metrics": {
+                "files_read": 13,
+                "bytes_read": 2247275,
+                "scan_rows": 10988,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 10,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 13,
+                  "numOutputRows": 10988,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2247275,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 13,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q8-warm2",
+              "sec": 0.1117,
+              "started": 1796620869.0984135,
+              "ended": 1796620869.2100856,
+              "metrics": {
+                "files_read": 13,
+                "bytes_read": 2247275,
+                "scan_rows": 10988,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 10,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 2,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 13,
+                  "numOutputRows": 10988,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2247275,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 13,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q8-warm3",
+              "sec": 0.1221,
+              "started": 1796620870.1801054,
+              "ended": 1796620870.302171,
+              "metrics": {
+                "files_read": 13,
+                "bytes_read": 2247275,
+                "scan_rows": 10988,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 10,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 13,
+                  "numOutputRows": 10988,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2247275,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 13,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_b-Q8-warm4",
+              "sec": 0.0781,
+              "started": 1796620873.6789713,
+              "ended": 1796620873.7571073,
+              "metrics": {
+                "files_read": 13,
+                "bytes_read": 2247275,
+                "scan_rows": 10988,
+                "scan": {
+                  "numDeletes": 0,
+                  "skippedDeleteFiles": 0,
+                  "skippedDataFiles": 10,
+                  "totalDataManifest": 1,
+                  "totalPlanningDuration": 3,
+                  "scannedDeleteManifests": 0,
+                  "numSplits": 13,
+                  "numOutputRows": 10988,
+                  "skippedDeleteManifests": 0,
+                  "totalDeleteManifests": 0,
+                  "equalityDeleteFiles": 0,
+                  "totalDataFileSize": 2247275,
+                  "indexedDeleteFiles": 0,
+                  "positionalDeleteFiles": 0,
+                  "resultDeleteFiles": 0,
+                  "totalDeleteFileSize": 0,
+                  "scannedDataManifests": 1,
+                  "resultDataFiles": 13,
+                  "skippedDataManifests": 0
+                }
+              },
+              "pass": true,
+              "result_rows": 1
+            }
+          ]
+        }
+      }
+    }
+  },
+  "settings": {
+    "arm_c": {
+      "use_iceberg_metadata_files_cache": "1",
+      "use_query_cache": "0",
+      "use_query_condition_cache": "1",
+      "use_iceberg_partition_pruning": "1"
+    },
+    "arm_c_zstd": {
+      "use_iceberg_metadata_files_cache": "1",
+      "use_query_cache": "0",
+      "use_query_condition_cache": "1",
+      "use_iceberg_partition_pruning": "1"
+    },
+    "arm_c_prime": {
+      "use_iceberg_metadata_files_cache": "1",
+      "use_query_cache": "0",
+      "use_query_condition_cache": "1",
+      "use_iceberg_partition_pruning": "1"
+    }
+  },
+  "arm_c": {
+    "sf1": {
+      "Q1": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q1-cold0",
+          "sec": 0.0012,
+          "started": 1796620884.9326558,
+          "ended": 1796620884.9338472,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 0,
+            "read_rows": 1,
+            "read_bytes": 16,
+            "memory_usage": 5355667,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0009,
+          "min_sec": 0.0006,
+          "max_sec": 0.0009,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q1-warm0",
+              "sec": 0.0009,
+              "started": 1796621145.4535015,
+              "ended": 1796621145.4544013,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 4286156,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q1-warm1",
+              "sec": 0.0009,
+              "started": 1796621145.7066438,
+              "ended": 1796621145.7075038,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5335171,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q1-warm2",
+              "sec": 0.0009,
+              "started": 1796621145.812546,
+              "ended": 1796621145.8134594,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5335171,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q1-warm3",
+              "sec": 0.0006,
+              "started": 1796621145.8851624,
+              "ended": 1796621145.8857942,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5334803,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q1-warm4",
+              "sec": 0.0009,
+              "started": 1796621146.1215718,
+              "ended": 1796621146.122485,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5335171,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      },
+      "Q2": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q2-cold0",
+          "sec": 0.0105,
+          "started": 1796620894.4195611,
+          "ended": 1796620894.4300535,
+          "pass": true,
+          "result_rows": 15,
+          "metrics": {
+            "query_duration_ms": 10,
+            "read_rows": 11001,
+            "read_bytes": 221276,
+            "memory_usage": 7843930,
+            "result_rows": 15
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0017,
+          "min_sec": 0.0016,
+          "max_sec": 0.0018,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q2-warm0",
+              "sec": 0.0018,
+              "started": 1796621145.454443,
+              "ended": 1796621145.4562762,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 7579411,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q2-warm1",
+              "sec": 0.0018,
+              "started": 1796621145.7075176,
+              "ended": 1796621145.709283,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5474994,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q2-warm2",
+              "sec": 0.0016,
+              "started": 1796621145.8134768,
+              "ended": 1796621145.8150492,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5475762,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q2-warm3",
+              "sec": 0.0016,
+              "started": 1796621145.8858063,
+              "ended": 1796621145.8874128,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5475762,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q2-warm4",
+              "sec": 0.0017,
+              "started": 1796621146.122501,
+              "ended": 1796621146.1242118,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5476450,
+                "result_rows": 15
+              }
+            }
+          ]
+        }
+      },
+      "Q3a": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3a-cold0",
+          "sec": 0.0087,
+          "started": 1796620905.005403,
+          "ended": 1796620905.0141065,
+          "pass": true,
+          "result_rows": 36,
+          "metrics": {
+            "query_duration_ms": 8,
+            "read_rows": 3654,
+            "read_bytes": 29232,
+            "memory_usage": 5643150,
+            "result_rows": 36
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0018,
+          "min_sec": 0.0015,
+          "max_sec": 0.002,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3a-warm0",
+              "sec": 0.0019,
+              "started": 1796621145.4563198,
+              "ended": 1796621145.4582336,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5584542,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3a-warm1",
+              "sec": 0.0018,
+              "started": 1796621145.7093248,
+              "ended": 1796621145.7111208,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 3487307,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3a-warm2",
+              "sec": 0.002,
+              "started": 1796621145.8150828,
+              "ended": 1796621145.81707,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5582302,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3a-warm3",
+              "sec": 0.0015,
+              "started": 1796621145.8874445,
+              "ended": 1796621145.888988,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5587966,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3a-warm4",
+              "sec": 0.0016,
+              "started": 1796621146.1242478,
+              "ended": 1796621146.1258104,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 4535495,
+                "result_rows": 36
+              }
+            }
+          ]
+        }
+      },
+      "Q3b": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3b-cold0",
+          "sec": 0.0013,
+          "started": 1796620914.800947,
+          "ended": 1796620914.8022995,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 1,
+            "read_rows": 6,
+            "read_bytes": 156,
+            "memory_usage": 5373003,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0008,
+          "min_sec": 0.0008,
+          "max_sec": 0.0011,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3b-warm0",
+              "sec": 0.0011,
+              "started": 1796621145.4582858,
+              "ended": 1796621145.459355,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5347331,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3b-warm1",
+              "sec": 0.0009,
+              "started": 1796621145.7111838,
+              "ended": 1796621145.7121072,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5346595,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3b-warm2",
+              "sec": 0.0008,
+              "started": 1796621145.8171344,
+              "ended": 1796621145.8179436,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5346595,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3b-warm3",
+              "sec": 0.0008,
+              "started": 1796621145.8890426,
+              "ended": 1796621145.8898187,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5346595,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q3b-warm4",
+              "sec": 0.0008,
+              "started": 1796621146.1258776,
+              "ended": 1796621146.1267009,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5346595,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      },
+      "Q4": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q4-cold0",
+          "sec": 0.0043,
+          "started": 1796620923.5045602,
+          "ended": 1796620923.5088863,
+          "pass": true,
+          "result_rows": 50,
+          "metrics": {
+            "query_duration_ms": 4,
+            "read_rows": 11033,
+            "read_bytes": 143429,
+            "memory_usage": 6482427,
+            "result_rows": 50
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0021,
+          "min_sec": 0.0019,
+          "max_sec": 0.0021,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q4-warm0",
+              "sec": 0.0021,
+              "started": 1796621145.4593723,
+              "ended": 1796621145.4614995,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6428427,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q4-warm1",
+              "sec": 0.0021,
+              "started": 1796621145.7121222,
+              "ended": 1796621145.714259,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6342555,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q4-warm2",
+              "sec": 0.0019,
+              "started": 1796621145.8179536,
+              "ended": 1796621145.8199017,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6117411,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q4-warm3",
+              "sec": 0.002,
+              "started": 1796621145.8898323,
+              "ended": 1796621145.8918152,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6080395,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q4-warm4",
+              "sec": 0.0021,
+              "started": 1796621146.126712,
+              "ended": 1796621146.128843,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6117001,
+                "result_rows": 50
+              }
+            }
+          ]
+        }
+      },
+      "Q5": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q5-cold0",
+          "sec": 0.0047,
+          "started": 1796620933.1986363,
+          "ended": 1796620933.2033346,
+          "pass": true,
+          "result_rows": 10,
+          "metrics": {
+            "query_duration_ms": 4,
+            "read_rows": 9746,
+            "read_bytes": 320646,
+            "memory_usage": 5647991,
+            "result_rows": 10
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0021,
+          "min_sec": 0.0017,
+          "max_sec": 0.0024,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q5-warm0",
+              "sec": 0.0022,
+              "started": 1796621145.4615674,
+              "ended": 1796621145.463758,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5576911,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q5-warm1",
+              "sec": 0.0019,
+              "started": 1796621145.7143106,
+              "ended": 1796621145.7162113,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5649991,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q5-warm2",
+              "sec": 0.0021,
+              "started": 1796621145.819954,
+              "ended": 1796621145.8220599,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5643326,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q5-warm3",
+              "sec": 0.0024,
+              "started": 1796621145.8918638,
+              "ended": 1796621145.8942933,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5576255,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q5-warm4",
+              "sec": 0.0017,
+              "started": 1796621146.128895,
+              "ended": 1796621146.1306345,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5609574,
+                "result_rows": 10
+              }
+            }
+          ]
+        }
+      },
+      "Q6": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q6-cold0",
+          "sec": 0.006,
+          "started": 1796620942.8996117,
+          "ended": 1796620942.9055903,
+          "pass": true,
+          "result_rows": 58,
+          "metrics": {
+            "query_duration_ms": 5,
+            "read_rows": 11033,
+            "read_bytes": 4454768,
+            "memory_usage": 5662510,
+            "result_rows": 58
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0036,
+          "min_sec": 0.0031,
+          "max_sec": 0.004,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q6-warm0",
+              "sec": 0.0036,
+              "started": 1796621145.4637866,
+              "ended": 1796621145.4674344,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5603048,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q6-warm1",
+              "sec": 0.0037,
+              "started": 1796621145.7162356,
+              "ended": 1796621145.7199485,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5589272,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q6-warm2",
+              "sec": 0.0033,
+              "started": 1796621145.8220901,
+              "ended": 1796621145.825399,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5589496,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q6-warm3",
+              "sec": 0.0031,
+              "started": 1796621145.894315,
+              "ended": 1796621145.8974097,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5595096,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q6-warm4",
+              "sec": 0.004,
+              "started": 1796621146.1306562,
+              "ended": 1796621146.1346161,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5581785,
+                "result_rows": 58
+              }
+            }
+          ]
+        }
+      },
+      "Q7": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q7-cold0",
+          "sec": 0.0113,
+          "started": 1796620952.0027215,
+          "ended": 1796620952.0140736,
+          "pass": true,
+          "result_rows": 1000,
+          "metrics": {
+            "query_duration_ms": 6,
+            "read_rows": 3072,
+            "read_bytes": 1267582,
+            "memory_usage": 6022964,
+            "result_rows": 1000
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0095,
+          "min_sec": 0.0089,
+          "max_sec": 0.0099,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q7-warm0",
+              "sec": 0.0096,
+              "started": 1796621145.4675403,
+              "ended": 1796621145.4771953,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5998316,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q7-warm1",
+              "sec": 0.0099,
+              "started": 1796621145.7200186,
+              "ended": 1796621145.7299073,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5998364,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q7-warm2",
+              "sec": 0.0095,
+              "started": 1796621145.8254697,
+              "ended": 1796621145.834937,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5998364,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q7-warm3",
+              "sec": 0.0089,
+              "started": 1796621145.8974996,
+              "ended": 1796621145.9063773,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5998732,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q7-warm4",
+              "sec": 0.0095,
+              "started": 1796621146.1346943,
+              "ended": 1796621146.144239,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 7,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5998732,
+                "result_rows": 1000
+              }
+            }
+          ]
+        }
+      },
+      "Q8": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q8-cold0",
+          "sec": 0.012,
+          "started": 1796620961.7137814,
+          "ended": 1796620961.7257428,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 11,
+            "read_rows": 10988,
+            "read_bytes": 195518,
+            "memory_usage": 5831531,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0023,
+          "min_sec": 0.0021,
+          "max_sec": 0.0027,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q8-warm0",
+              "sec": 0.0024,
+              "started": 1796621145.4890687,
+              "ended": 1796621145.4915094,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5609859,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q8-warm1",
+              "sec": 0.0027,
+              "started": 1796621145.7419758,
+              "ended": 1796621145.7447164,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5611739,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q8-warm2",
+              "sec": 0.0022,
+              "started": 1796621145.8468754,
+              "ended": 1796621145.8490317,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5611787,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q8-warm3",
+              "sec": 0.0021,
+              "started": 1796621145.9182403,
+              "ended": 1796621145.9203753,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5610595,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c-Q8-warm4",
+              "sec": 0.0023,
+              "started": 1796621146.1561382,
+              "ended": 1796621146.1584563,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5607315,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "arm_c_zstd": {
+    "sf1": {
+      "Q1": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q1-cold0",
+          "sec": 0.0012,
+          "started": 1796620971.5073109,
+          "ended": 1796620971.5085497,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 0,
+            "read_rows": 1,
+            "read_bytes": 16,
+            "memory_usage": 5356483,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0008,
+          "min_sec": 0.0006,
+          "max_sec": 0.0009,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q1-warm0",
+              "sec": 0.0007,
+              "started": 1796621145.491526,
+              "ended": 1796621145.4922771,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5336083,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q1-warm1",
+              "sec": 0.0009,
+              "started": 1796621145.6017063,
+              "ended": 1796621145.6025934,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5335235,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q1-warm2",
+              "sec": 0.0008,
+              "started": 1796621145.8490455,
+              "ended": 1796621145.849804,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5336019,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q1-warm3",
+              "sec": 0.0006,
+              "started": 1796621145.9203908,
+              "ended": 1796621145.921016,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5335635,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q1-warm4",
+              "sec": 0.0008,
+              "started": 1796621146.0198689,
+              "ended": 1796621146.0207102,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5335683,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      },
+      "Q2": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q2-cold0",
+          "sec": 0.0078,
+          "started": 1796620981.299582,
+          "ended": 1796620981.3073823,
+          "pass": true,
+          "result_rows": 15,
+          "metrics": {
+            "query_duration_ms": 7,
+            "read_rows": 11001,
+            "read_bytes": 221276,
+            "memory_usage": 7844842,
+            "result_rows": 15
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0017,
+          "min_sec": 0.0014,
+          "max_sec": 0.0017,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q2-warm0",
+              "sec": 0.0017,
+              "started": 1796621145.4922926,
+              "ended": 1796621145.4939437,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5485083,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q2-warm1",
+              "sec": 0.0017,
+              "started": 1796621145.602606,
+              "ended": 1796621145.6043544,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5475970,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q2-warm2",
+              "sec": 0.0015,
+              "started": 1796621145.8498187,
+              "ended": 1796621145.851336,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 7579553,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q2-warm3",
+              "sec": 0.0014,
+              "started": 1796621145.9210248,
+              "ended": 1796621145.9224396,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5476898,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q2-warm4",
+              "sec": 0.0017,
+              "started": 1796621146.020728,
+              "ended": 1796621146.0223944,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3918,
+                "read_bytes": 164612,
+                "memory_usage": 5476738,
+                "result_rows": 15
+              }
+            }
+          ]
+        }
+      },
+      "Q3a": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3a-cold0",
+          "sec": 0.0034,
+          "started": 1796620991.1189885,
+          "ended": 1796620991.1224132,
+          "pass": true,
+          "result_rows": 36,
+          "metrics": {
+            "query_duration_ms": 3,
+            "read_rows": 3654,
+            "read_bytes": 29232,
+            "memory_usage": 4590607,
+            "result_rows": 36
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0017,
+          "min_sec": 0.0015,
+          "max_sec": 0.002,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3a-warm0",
+              "sec": 0.0017,
+              "started": 1796621145.4939837,
+              "ended": 1796621145.4956715,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5587630,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3a-warm1",
+              "sec": 0.002,
+              "started": 1796621145.6043944,
+              "ended": 1796621145.6064162,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5587726,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3a-warm2",
+              "sec": 0.0016,
+              "started": 1796621145.851368,
+              "ended": 1796621145.8529274,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5584046,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3a-warm3",
+              "sec": 0.0015,
+              "started": 1796621145.92247,
+              "ended": 1796621145.9239287,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5584926,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3a-warm4",
+              "sec": 0.0017,
+              "started": 1796621146.0224369,
+              "ended": 1796621146.0240998,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 3654,
+                "read_bytes": 29232,
+                "memory_usage": 5584542,
+                "result_rows": 36
+              }
+            }
+          ]
+        }
+      },
+      "Q3b": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3b-cold0",
+          "sec": 0.0015,
+          "started": 1796621000.8875074,
+          "ended": 1796621000.8889778,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 1,
+            "read_rows": 6,
+            "read_bytes": 156,
+            "memory_usage": 5373563,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0008,
+          "min_sec": 0.0007,
+          "max_sec": 0.0009,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3b-warm0",
+              "sec": 0.0008,
+              "started": 1796621145.4957254,
+              "ended": 1796621145.4965193,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5347507,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3b-warm1",
+              "sec": 0.0009,
+              "started": 1796621145.6064687,
+              "ended": 1796621145.607351,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5347507,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3b-warm2",
+              "sec": 0.0008,
+              "started": 1796621145.85299,
+              "ended": 1796621145.8537846,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5347123,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3b-warm3",
+              "sec": 0.0007,
+              "started": 1796621145.923977,
+              "ended": 1796621145.924685,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5347123,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q3b-warm4",
+              "sec": 0.0008,
+              "started": 1796621146.0241508,
+              "ended": 1796621146.0250003,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 0,
+                "read_rows": 6,
+                "read_bytes": 156,
+                "memory_usage": 5347507,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      },
+      "Q4": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q4-cold0",
+          "sec": 0.0055,
+          "started": 1796621010.823457,
+          "ended": 1796621010.8289595,
+          "pass": true,
+          "result_rows": 50,
+          "metrics": {
+            "query_duration_ms": 5,
+            "read_rows": 11033,
+            "read_bytes": 143429,
+            "memory_usage": 5632886,
+            "result_rows": 50
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0021,
+          "min_sec": 0.002,
+          "max_sec": 0.0024,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q4-warm0",
+              "sec": 0.0024,
+              "started": 1796621145.4965289,
+              "ended": 1796621145.4988856,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6334995,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q4-warm1",
+              "sec": 0.002,
+              "started": 1796621145.6073673,
+              "ended": 1796621145.60937,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6343259,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q4-warm2",
+              "sec": 0.0021,
+              "started": 1796621145.853794,
+              "ended": 1796621145.8559015,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6082379,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q4-warm3",
+              "sec": 0.0021,
+              "started": 1796621145.924695,
+              "ended": 1796621145.9267595,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 5587910,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q4-warm4",
+              "sec": 0.002,
+              "started": 1796621146.0250096,
+              "ended": 1796621146.0270324,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 11033,
+                "read_bytes": 143429,
+                "memory_usage": 6316374,
+                "result_rows": 50
+              }
+            }
+          ]
+        }
+      },
+      "Q5": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q5-cold0",
+          "sec": 0.0045,
+          "started": 1796621021.507232,
+          "ended": 1796621021.511709,
+          "pass": true,
+          "result_rows": 10,
+          "metrics": {
+            "query_duration_ms": 4,
+            "read_rows": 9746,
+            "read_bytes": 320646,
+            "memory_usage": 5714687,
+            "result_rows": 10
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0019,
+          "min_sec": 0.0018,
+          "max_sec": 0.002,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q5-warm0",
+              "sec": 0.0018,
+              "started": 1796621145.4989398,
+              "ended": 1796621145.5007684,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5643862,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q5-warm1",
+              "sec": 0.0019,
+              "started": 1796621145.609425,
+              "ended": 1796621145.6113532,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5642351,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q5-warm2",
+              "sec": 0.002,
+              "started": 1796621145.855953,
+              "ended": 1796621145.857907,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5609927,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q5-warm3",
+              "sec": 0.0019,
+              "started": 1796621145.9268074,
+              "ended": 1796621145.9287245,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5611254,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q5-warm4",
+              "sec": 0.0018,
+              "started": 1796621146.0271006,
+              "ended": 1796621146.028877,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 9746,
+                "read_bytes": 320646,
+                "memory_usage": 5643606,
+                "result_rows": 10
+              }
+            }
+          ]
+        }
+      },
+      "Q6": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q6-cold0",
+          "sec": 0.0133,
+          "started": 1796621030.4705994,
+          "ended": 1796621030.4838994,
+          "pass": true,
+          "result_rows": 58,
+          "metrics": {
+            "query_duration_ms": 12,
+            "read_rows": 11033,
+            "read_bytes": 4454768,
+            "memory_usage": 5663168,
+            "result_rows": 58
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0034,
+          "min_sec": 0.0029,
+          "max_sec": 0.0042,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q6-warm0",
+              "sec": 0.0034,
+              "started": 1796621145.5007894,
+              "ended": 1796621145.5042253,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5604440,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q6-warm1",
+              "sec": 0.0042,
+              "started": 1796621145.6113744,
+              "ended": 1796621145.6155584,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5584577,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q6-warm2",
+              "sec": 0.0031,
+              "started": 1796621145.8579326,
+              "ended": 1796621145.8610768,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5584963,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q6-warm3",
+              "sec": 0.0029,
+              "started": 1796621145.9287431,
+              "ended": 1796621145.9316757,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5591328,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q6-warm4",
+              "sec": 0.0038,
+              "started": 1796621146.0288968,
+              "ended": 1796621146.0326774,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 11002,
+                "read_bytes": 4451028,
+                "memory_usage": 5597858,
+                "result_rows": 58
+              }
+            }
+          ]
+        }
+      },
+      "Q7": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q7-cold0",
+          "sec": 0.0159,
+          "started": 1796621041.431286,
+          "ended": 1796621041.4472334,
+          "pass": true,
+          "result_rows": 1000,
+          "metrics": {
+            "query_duration_ms": 9,
+            "read_rows": 3072,
+            "read_bytes": 1267582,
+            "memory_usage": 6024036,
+            "result_rows": 1000
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0096,
+          "min_sec": 0.0092,
+          "max_sec": 0.012,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q7-warm0",
+              "sec": 0.012,
+              "started": 1796621145.504305,
+              "ended": 1796621145.5162942,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 7,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 6008868,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q7-warm1",
+              "sec": 0.0096,
+              "started": 1796621145.6156309,
+              "ended": 1796621145.625238,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5999804,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q7-warm2",
+              "sec": 0.0095,
+              "started": 1796621145.8611665,
+              "ended": 1796621145.870674,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5999420,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q7-warm3",
+              "sec": 0.0092,
+              "started": 1796621145.9317594,
+              "ended": 1796621145.9409897,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5999804,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q7-warm4",
+              "sec": 0.0097,
+              "started": 1796621146.0327535,
+              "ended": 1796621146.0424318,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 3072,
+                "read_bytes": 1267582,
+                "memory_usage": 5999804,
+                "result_rows": 1000
+              }
+            }
+          ]
+        }
+      },
+      "Q8": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q8-cold0",
+          "sec": 0.0077,
+          "started": 1796621051.4033835,
+          "ended": 1796621051.4110515,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 7,
+            "read_rows": 10988,
+            "read_bytes": 195518,
+            "memory_usage": 5833739,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0025,
+          "min_sec": 0.0019,
+          "max_sec": 0.0026,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q8-warm0",
+              "sec": 0.0025,
+              "started": 1796621145.5281856,
+              "ended": 1796621145.5306482,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5608723,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q8-warm1",
+              "sec": 0.0024,
+              "started": 1796621145.6371741,
+              "ended": 1796621145.6395419,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5608275,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q8-warm2",
+              "sec": 0.0026,
+              "started": 1796621145.8825777,
+              "ended": 1796621145.885146,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5607627,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q8-warm3",
+              "sec": 0.0019,
+              "started": 1796621145.9527905,
+              "ended": 1796621145.9547386,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5612179,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_zstd-Q8-warm4",
+              "sec": 0.0025,
+              "started": 1796621146.0543127,
+              "ended": 1796621146.0568643,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 5598,
+                "read_bytes": 117558,
+                "memory_usage": 5612379,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "arm_c_prime": {
+    "sf1": {
+      "Q1": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q1-cold0",
+          "sec": 0.0149,
+          "started": 1796621062.2129834,
+          "ended": 1796621062.2278607,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 14,
+            "read_rows": 1,
+            "read_bytes": 16,
+            "memory_usage": 5792083,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0016,
+          "min_sec": 0.0016,
+          "max_sec": 0.0019,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q1-warm0",
+              "sec": 0.0016,
+              "started": 1796621145.530665,
+              "ended": 1796621145.532287,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5336227,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q1-warm1",
+              "sec": 0.0016,
+              "started": 1796621145.6395607,
+              "ended": 1796621145.6411514,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5336227,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q1-warm2",
+              "sec": 0.0019,
+              "started": 1796621145.744734,
+              "ended": 1796621145.7466042,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5336243,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q1-warm3",
+              "sec": 0.0016,
+              "started": 1796621145.954749,
+              "ended": 1796621145.9563525,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5336243,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q1-warm4",
+              "sec": 0.0017,
+              "started": 1796621146.0568814,
+              "ended": 1796621146.0585823,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 1,
+                "read_rows": 1,
+                "read_bytes": 16,
+                "memory_usage": 5335843,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      },
+      "Q2": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q2-cold0",
+          "sec": 0.0444,
+          "started": 1796621073.2229028,
+          "ended": 1796621073.2672646,
+          "pass": true,
+          "result_rows": 15,
+          "metrics": {
+            "query_duration_ms": 44,
+            "read_rows": 15,
+            "read_bytes": 35196,
+            "memory_usage": 9475425,
+            "result_rows": 15
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.004,
+          "min_sec": 0.0035,
+          "max_sec": 0.0043,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q2-warm0",
+              "sec": 0.0043,
+              "started": 1796621145.5322988,
+              "ended": 1796621145.5366423,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 15,
+                "read_bytes": 35196,
+                "memory_usage": 9013595,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q2-warm1",
+              "sec": 0.0037,
+              "started": 1796621145.6411643,
+              "ended": 1796621145.644851,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 15,
+                "read_bytes": 35196,
+                "memory_usage": 9013163,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q2-warm2",
+              "sec": 0.0035,
+              "started": 1796621145.7466192,
+              "ended": 1796621145.7501192,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 15,
+                "read_bytes": 35196,
+                "memory_usage": 7963212,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q2-warm3",
+              "sec": 0.004,
+              "started": 1796621145.9563692,
+              "ended": 1796621145.9603631,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 15,
+                "read_bytes": 35196,
+                "memory_usage": 9013243,
+                "result_rows": 15
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q2-warm4",
+              "sec": 0.004,
+              "started": 1796621146.0585988,
+              "ended": 1796621146.0625806,
+              "pass": true,
+              "result_rows": 15,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 15,
+                "read_bytes": 35196,
+                "memory_usage": 8443689,
+                "result_rows": 15
+              }
+            }
+          ]
+        }
+      },
+      "Q3a": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3a-cold0",
+          "sec": 0.0188,
+          "started": 1796621084.2201855,
+          "ended": 1796621084.2390268,
+          "pass": true,
+          "result_rows": 36,
+          "metrics": {
+            "query_duration_ms": 18,
+            "read_rows": 3654,
+            "read_bytes": 4384,
+            "memory_usage": 6970840,
+            "result_rows": 36
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0044,
+          "min_sec": 0.0038,
+          "max_sec": 0.0062,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3a-warm0",
+              "sec": 0.0062,
+              "started": 1796621145.5366979,
+              "ended": 1796621145.5428767,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 6,
+                "read_rows": 3654,
+                "read_bytes": 4384,
+                "memory_usage": 6521488,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3a-warm1",
+              "sec": 0.0038,
+              "started": 1796621145.644896,
+              "ended": 1796621145.6487033,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 3654,
+                "read_bytes": 4384,
+                "memory_usage": 6521728,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3a-warm2",
+              "sec": 0.0051,
+              "started": 1796621145.7501624,
+              "ended": 1796621145.7552483,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 3654,
+                "read_bytes": 4384,
+                "memory_usage": 6772584,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3a-warm3",
+              "sec": 0.0044,
+              "started": 1796621145.9604049,
+              "ended": 1796621145.964775,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 3654,
+                "read_bytes": 4384,
+                "memory_usage": 6246200,
+                "result_rows": 36
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3a-warm4",
+              "sec": 0.0043,
+              "started": 1796621146.0626192,
+              "ended": 1796621146.0669155,
+              "pass": true,
+              "result_rows": 36,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 3654,
+                "read_bytes": 4384,
+                "memory_usage": 6769480,
+                "result_rows": 36
+              }
+            }
+          ]
+        }
+      },
+      "Q3b": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3b-cold0",
+          "sec": 0.0116,
+          "started": 1796621094.2196712,
+          "ended": 1796621094.2313173,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 11,
+            "read_rows": 27,
+            "read_bytes": 368,
+            "memory_usage": 5929750,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0032,
+          "min_sec": 0.0029,
+          "max_sec": 0.0041,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3b-warm0",
+              "sec": 0.0032,
+              "started": 1796621145.5429459,
+              "ended": 1796621145.5461388,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 27,
+                "read_bytes": 368,
+                "memory_usage": 5463418,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3b-warm1",
+              "sec": 0.0032,
+              "started": 1796621145.6487718,
+              "ended": 1796621145.6519468,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 27,
+                "read_bytes": 368,
+                "memory_usage": 5464290,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3b-warm2",
+              "sec": 0.0041,
+              "started": 1796621145.7553258,
+              "ended": 1796621145.7594013,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 27,
+                "read_bytes": 368,
+                "memory_usage": 5463170,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3b-warm3",
+              "sec": 0.0034,
+              "started": 1796621145.9648323,
+              "ended": 1796621145.96822,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 3,
+                "read_rows": 27,
+                "read_bytes": 368,
+                "memory_usage": 5462483,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q3b-warm4",
+              "sec": 0.0029,
+              "started": 1796621146.066973,
+              "ended": 1796621146.0698354,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 2,
+                "read_rows": 27,
+                "read_bytes": 368,
+                "memory_usage": 5463050,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      },
+      "Q4": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q4-cold0",
+          "sec": 0.0243,
+          "started": 1796621104.2146957,
+          "ended": 1796621104.2390027,
+          "pass": true,
+          "result_rows": 50,
+          "metrics": {
+            "query_duration_ms": 24,
+            "read_rows": 11033,
+            "read_bytes": 39965,
+            "memory_usage": 8132972,
+            "result_rows": 50
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0092,
+          "min_sec": 0.008,
+          "max_sec": 0.0114,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q4-warm0",
+              "sec": 0.0114,
+              "started": 1796621145.5461586,
+              "ended": 1796621145.557515,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 11,
+                "read_rows": 11033,
+                "read_bytes": 39965,
+                "memory_usage": 7167856,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q4-warm1",
+              "sec": 0.0097,
+              "started": 1796621145.651961,
+              "ended": 1796621145.6616743,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 9,
+                "read_rows": 11033,
+                "read_bytes": 39965,
+                "memory_usage": 7623032,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q4-warm2",
+              "sec": 0.0089,
+              "started": 1796621145.75942,
+              "ended": 1796621145.7683532,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 8,
+                "read_rows": 11033,
+                "read_bytes": 39965,
+                "memory_usage": 7440936,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q4-warm3",
+              "sec": 0.008,
+              "started": 1796621145.9682364,
+              "ended": 1796621145.976259,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 7,
+                "read_rows": 11033,
+                "read_bytes": 39965,
+                "memory_usage": 7294040,
+                "result_rows": 50
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q4-warm4",
+              "sec": 0.0092,
+              "started": 1796621146.0698538,
+              "ended": 1796621146.0790555,
+              "pass": true,
+              "result_rows": 50,
+              "metrics": {
+                "query_duration_ms": 9,
+                "read_rows": 11033,
+                "read_bytes": 39965,
+                "memory_usage": 6752844,
+                "result_rows": 50
+              }
+            }
+          ]
+        }
+      },
+      "Q5": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q5-cold0",
+          "sec": 0.01,
+          "started": 1796621114.094762,
+          "ended": 1796621114.104778,
+          "pass": true,
+          "result_rows": 10,
+          "metrics": {
+            "query_duration_ms": 9,
+            "read_rows": 355,
+            "read_bytes": 13881,
+            "memory_usage": 7165478,
+            "result_rows": 10
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0061,
+          "min_sec": 0.0055,
+          "max_sec": 0.0063,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q5-warm0",
+              "sec": 0.0062,
+              "started": 1796621145.5575948,
+              "ended": 1796621145.5638156,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 6,
+                "read_rows": 355,
+                "read_bytes": 13881,
+                "memory_usage": 6968574,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q5-warm1",
+              "sec": 0.006,
+              "started": 1796621145.661737,
+              "ended": 1796621145.667692,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 355,
+                "read_bytes": 13881,
+                "memory_usage": 6904366,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q5-warm2",
+              "sec": 0.0063,
+              "started": 1796621145.7684245,
+              "ended": 1796621145.7747386,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 355,
+                "read_bytes": 13881,
+                "memory_usage": 7129497,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q5-warm3",
+              "sec": 0.0061,
+              "started": 1796621145.9763331,
+              "ended": 1796621145.9823945,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 355,
+                "read_bytes": 13881,
+                "memory_usage": 7364878,
+                "result_rows": 10
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q5-warm4",
+              "sec": 0.0055,
+              "started": 1796621146.0791357,
+              "ended": 1796621146.0846639,
+              "pass": true,
+              "result_rows": 10,
+              "metrics": {
+                "query_duration_ms": 5,
+                "read_rows": 355,
+                "read_bytes": 13881,
+                "memory_usage": 6512430,
+                "result_rows": 10
+              }
+            }
+          ]
+        }
+      },
+      "Q6": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q6-cold0",
+          "sec": 0.0153,
+          "started": 1796621123.9074123,
+          "ended": 1796621123.922741,
+          "pass": true,
+          "result_rows": 58,
+          "metrics": {
+            "query_duration_ms": 15,
+            "read_rows": 4468,
+            "read_bytes": 1313275,
+            "memory_usage": 12830868,
+            "result_rows": 58
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0082,
+          "min_sec": 0.0079,
+          "max_sec": 0.0084,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q6-warm0",
+              "sec": 0.0082,
+              "started": 1796621145.5638568,
+              "ended": 1796621145.5720572,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 7,
+                "read_rows": 4468,
+                "read_bytes": 1313275,
+                "memory_usage": 16115052,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q6-warm1",
+              "sec": 0.0083,
+              "started": 1796621145.6677306,
+              "ended": 1796621145.676024,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 8,
+                "read_rows": 4468,
+                "read_bytes": 1313275,
+                "memory_usage": 13057563,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q6-warm2",
+              "sec": 0.0084,
+              "started": 1796621145.774778,
+              "ended": 1796621145.7831728,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 8,
+                "read_rows": 4468,
+                "read_bytes": 1313275,
+                "memory_usage": 13359546,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q6-warm3",
+              "sec": 0.0079,
+              "started": 1796621145.982435,
+              "ended": 1796621145.9903476,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 8,
+                "read_rows": 4468,
+                "read_bytes": 1313275,
+                "memory_usage": 13508953,
+                "result_rows": 58
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q6-warm4",
+              "sec": 0.0079,
+              "started": 1796621146.0847006,
+              "ended": 1796621146.0926154,
+              "pass": true,
+              "result_rows": 58,
+              "metrics": {
+                "query_duration_ms": 8,
+                "read_rows": 4468,
+                "read_bytes": 1313275,
+                "memory_usage": 12971595,
+                "result_rows": 58
+              }
+            }
+          ]
+        }
+      },
+      "Q7": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q7-cold0",
+          "sec": 0.0256,
+          "started": 1796621133.600071,
+          "ended": 1796621133.6256576,
+          "pass": true,
+          "result_rows": 1000,
+          "metrics": {
+            "query_duration_ms": 22,
+            "read_rows": 2536,
+            "read_bytes": 345181,
+            "memory_usage": 11457752,
+            "result_rows": 1000
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0126,
+          "min_sec": 0.0124,
+          "max_sec": 0.0136,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q7-warm0",
+              "sec": 0.0129,
+              "started": 1796621145.5721552,
+              "ended": 1796621145.5850527,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 9,
+                "read_rows": 2536,
+                "read_bytes": 345181,
+                "memory_usage": 11000992,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q7-warm1",
+              "sec": 0.0136,
+              "started": 1796621145.6761274,
+              "ended": 1796621145.6897638,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 9,
+                "read_rows": 2536,
+                "read_bytes": 345181,
+                "memory_usage": 10474840,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q7-warm2",
+              "sec": 0.0124,
+              "started": 1796621145.7832758,
+              "ended": 1796621145.795637,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 8,
+                "read_rows": 2536,
+                "read_bytes": 345181,
+                "memory_usage": 10381347,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q7-warm3",
+              "sec": 0.0126,
+              "started": 1796621145.990434,
+              "ended": 1796621146.0030806,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 8,
+                "read_rows": 2536,
+                "read_bytes": 345181,
+                "memory_usage": 11480100,
+                "result_rows": 1000
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q7-warm4",
+              "sec": 0.0126,
+              "started": 1796621146.0926988,
+              "ended": 1796621146.1052804,
+              "pass": true,
+              "result_rows": 1000,
+              "metrics": {
+                "query_duration_ms": 9,
+                "read_rows": 2536,
+                "read_bytes": 345181,
+                "memory_usage": 11000152,
+                "result_rows": 1000
+              }
+            }
+          ]
+        }
+      },
+      "Q8": {
+        "cold": {
+          "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q8-cold0",
+          "sec": 0.0125,
+          "started": 1796621143.3525865,
+          "ended": 1796621143.3651218,
+          "pass": true,
+          "result_rows": 1,
+          "metrics": {
+            "query_duration_ms": 12,
+            "read_rows": 127,
+            "read_bytes": 61454,
+            "memory_usage": 8207850,
+            "result_rows": 1
+          }
+        },
+        "warm": {
+          "pass": true,
+          "median_sec": 0.0049,
+          "min_sec": 0.0043,
+          "max_sec": 0.0051,
+          "runs": [
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q8-warm0",
+              "sec": 0.0048,
+              "started": 1796621145.5969284,
+              "ended": 1796621145.6016824,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 127,
+                "read_bytes": 61454,
+                "memory_usage": 6655554,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q8-warm1",
+              "sec": 0.0051,
+              "started": 1796621145.7015142,
+              "ended": 1796621145.706618,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 127,
+                "read_bytes": 61454,
+                "memory_usage": 6452357,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q8-warm2",
+              "sec": 0.0049,
+              "started": 1796621145.8076046,
+              "ended": 1796621145.8125231,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 127,
+                "read_bytes": 61454,
+                "memory_usage": 6655458,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q8-warm3",
+              "sec": 0.0049,
+              "started": 1796621146.0149896,
+              "ended": 1796621146.0198486,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 127,
+                "read_bytes": 61454,
+                "memory_usage": 6919986,
+                "result_rows": 1
+              }
+            },
+            {
+              "label": "20261207T051627Z-9cb2f96-sf1-arm_c_prime-Q8-warm4",
+              "sec": 0.0043,
+              "started": 1796621146.1172009,
+              "ended": 1796621146.1215482,
+              "pass": true,
+              "result_rows": 1,
+              "metrics": {
+                "query_duration_ms": 4,
+                "read_rows": 127,
+                "read_bytes": 61454,
+                "memory_usage": 6394498,
+                "result_rows": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
