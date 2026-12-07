@@ -56,3 +56,11 @@ def test_peaks_cover_a_run_shorter_than_one_window():
         "peak_cpu_pct": 50.0, "peak_mem_bytes": 300, "windows": 1,
     }
     assert sample_stats.peaks(windows, 11.0, 11.1)["windows"] == 0
+
+
+def test_clickhouse_caches_are_off_for_every_arm():
+    for arm in S.CLICKHOUSE_ARMS:
+        settings = S.clickhouse_settings(arm)
+        assert settings["use_query_cache"] == 0
+        assert settings["use_query_condition_cache"] == 0
+    assert S.clickhouse_settings("arm_c_prime")["use_iceberg_partition_pruning"] == 1

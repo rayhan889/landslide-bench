@@ -34,7 +34,7 @@ def spark_table(arm: str, sf: int) -> str:
 
 
 def clickhouse_settings(arm: str) -> dict[str, int]:
-    settings = {"use_query_cache": 0}
+    settings = {"use_query_cache": 0, "use_query_condition_cache": 0}
     if arm == "arm_c_prime":
         settings["use_iceberg_partition_pruning"] = 1
     return settings
