@@ -434,9 +434,15 @@ LIMITS = (
         "selected. ClickHouse counts uncompressed bytes. Use rows read within one engine."
     ),
     (
-        "- **Few repetitions of the operations tests.** Times are the median of a few runs. "
-        "Adding a column to B took 0.54 s in run `20261207T122603Z-68cc8b5` and 0.04 s in "
-        "run `20261207T123050Z-fb3726b`, so read them as orders of magnitude."
+        "- **Three repetitions of the operations tests.** Write times can vary by 5× or more between "
+        "repetitions, for example B delete took 0.74 s to 3.83 s. Read the median and the range, "
+        "not one number."
+    ),
+    (
+        "- **Read latency after each operation comes from one repetition.** Each point is the "
+        "median of 3 timed runs after one warm-up. Arm A gets faster after T1 and T2 even though nothing "
+        "made it faster, so differences under about 2× between steps are not reliable. "
+        "Only the rise of B and C′ after T2 is large and repeats in both ops runs."
     ),
     "- **Gaps inside the noise.** A gap counts only when the warm min-max ranges do not overlap.",
 )

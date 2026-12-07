@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 416" role="img">
+<style>svg{--surface:#ffffff;--text:#191919;--muted:#666666;--grid:#e5e5e5;--s0:#257de0;--s1:#f47230;--s2:#00b894;--s3:#f2a600;--s4:#ee7fac}@media (prefers-color-scheme: dark){svg{--surface:#191919;--text:#efefef;--muted:#9c9c9c;--grid:#383838;--s0:#338ced;--s1:#e76624;--s2:#00a888;--s3:#d28e05;--s4:#e24d8b}}.bg{fill:var(--surface)} .t{fill:var(--text);font:13px sans-serif}.m{fill:var(--muted);font:12px sans-serif} .h{fill:var(--text);font:600 14px sans-serif}.g{stroke:var(--grid);stroke-width:1} .ring{stroke:var(--surface);stroke-width:2} .s0{fill:var(--s0)} .s1{fill:var(--s1)} .s2{fill:var(--s2)} .s3{fill:var(--s3)} .s4{fill:var(--s4)} .l0{stroke:var(--s0);stroke-width:2} .l1{stroke:var(--s1);stroke-width:2} .l2{stroke:var(--s2);stroke-width:2} .l3{stroke:var(--s3);stroke-width:2} .l4{stroke:var(--s4);stroke-width:2}</style>
+<rect class="bg" width="760" height="416"/>
+<text class="h" x="16" y="24">SF100 warm median latency, ms (log scale)</text>
+<circle class="s0 ring" cx="21" cy="46" r="5"/>
+<text class="t" x="32" y="50">A</text>
+<circle class="s1 ring" cx="131" cy="46" r="5"/>
+<text class="t" x="142" y="50">B</text>
+<circle class="s2 ring" cx="241" cy="46" r="5"/>
+<text class="t" x="252" y="50">C</text>
+<circle class="s3 ring" cx="351" cy="46" r="5"/>
+<text class="t" x="362" y="50">C-zstd</text>
+<circle class="s4 ring" cx="461" cy="46" r="5"/>
+<text class="t" x="472" y="50">C′</text>
+<line class="g" x1="87.3" y1="62" x2="87.3" y2="376"/>
+<text class="m" x="87.3" y="394" text-anchor="middle">1</text>
+<line class="g" x1="159.6" y1="62" x2="159.6" y2="376"/>
+<text class="m" x="159.6" y="394" text-anchor="middle">2</text>
+<line class="g" x1="255.3" y1="62" x2="255.3" y2="376"/>
+<text class="m" x="255.3" y="394" text-anchor="middle">5</text>
+<line class="g" x1="327.6" y1="62" x2="327.6" y2="376"/>
+<text class="m" x="327.6" y="394" text-anchor="middle">10</text>
+<line class="g" x1="399.9" y1="62" x2="399.9" y2="376"/>
+<text class="m" x="399.9" y="394" text-anchor="middle">20</text>
+<line class="g" x1="495.6" y1="62" x2="495.6" y2="376"/>
+<text class="m" x="495.6" y="394" text-anchor="middle">50</text>
+<line class="g" x1="567.9" y1="62" x2="567.9" y2="376"/>
+<text class="m" x="567.9" y="394" text-anchor="middle">100</text>
+<line class="g" x1="640.3" y1="62" x2="640.3" y2="376"/>
+<text class="m" x="640.3" y="394" text-anchor="middle">200</text>
+<text class="t" x="16" y="91.0">Q1</text>
+<circle class="s0 ring" cx="567.8" cy="87.0" r="5"><title>Q1 · A · 100 ms (84–174)</title></circle>
+<circle class="s1 ring" cx="503.2" cy="87.0" r="5"><title>Q1 · B · 54 ms (32–73)</title></circle>
+<circle class="s2 ring" cx="87.3" cy="87.0" r="5"><title>Q1 · C · 1.0 ms (0.8–1.1)</title></circle>
+<circle class="s3 ring" cx="87.3" cy="87.0" r="5"><title>Q1 · C-zstd · 1.0 ms (0.8–1.8)</title></circle>
+<circle class="s4 ring" cx="148.6" cy="87.0" r="5"><title>Q1 · C′ · 1.8 ms (1.8–2.1)</title></circle>
+<text class="t" x="16" y="125.0">Q2</text>
+<circle class="s0 ring" cx="644.2" cy="121.0" r="5"><title>Q2 · A · 208 ms (182–278)</title></circle>
+<circle class="s1 ring" cx="653.1" cy="121.0" r="5"><title>Q2 · B · 226 ms (169–400)</title></circle>
+<circle class="s2 ring" cx="248.8" cy="121.0" r="5"><title>Q2 · C · 4.7 ms (3.7–5.2)</title></circle>
+<circle class="s3 ring" cx="253.2" cy="121.0" r="5"><title>Q2 · C-zstd · 4.9 ms (4.6–7.4)</title></circle>
+<circle class="s4 ring" cx="354.2" cy="121.0" r="5"><title>Q2 · C′ · 13 ms (13–16)</title></circle>
+<text class="t" x="16" y="159.0">Q3a</text>
+<circle class="s0 ring" cx="616.6" cy="155.0" r="5"><title>Q3a · A · 159 ms (106–174)</title></circle>
+<circle class="s1 ring" cx="583.3" cy="155.0" r="5"><title>Q3a · B · 116 ms (102–196)</title></circle>
+<circle class="s2 ring" cx="208.7" cy="155.0" r="5"><title>Q3a · C · 3.2 ms (2.6–4.3)</title></circle>
+<circle class="s3 ring" cx="201.9" cy="155.0" r="5"><title>Q3a · C-zstd · 3.0 ms (2.7–3.3)</title></circle>
+<circle class="s4 ring" cx="285.8" cy="155.0" r="5"><title>Q3a · C′ · 6.7 ms (6.3–12)</title></circle>
+<text class="t" x="16" y="193.0">Q3b</text>
+<circle class="s0 ring" cx="578.9" cy="189.0" r="5"><title>Q3b · A · 111 ms (96–143)</title></circle>
+<circle class="s1 ring" cx="498.7" cy="189.0" r="5"><title>Q3b · B · 52 ms (34–86)</title></circle>
+<circle class="s2 ring" cx="87.3" cy="189.0" r="5"><title>Q3b · C · 1.0 ms (0.9–1.1)</title></circle>
+<circle class="s3 ring" cx="87.3" cy="189.0" r="5"><title>Q3b · C-zstd · 1.0 ms (0.9–1.1)</title></circle>
+<circle class="s4 ring" cx="218.0" cy="189.0" r="5"><title>Q3b · C′ · 3.5 ms (3.3–5.1)</title></circle>
+<text class="t" x="16" y="227.0">Q4</text>
+<circle class="s0 ring" cx="618.5" cy="223.0" r="5"><title>Q4 · A · 162 ms (136–238)</title></circle>
+<circle class="s1 ring" cx="634.2" cy="223.0" r="5"><title>Q4 · B · 189 ms (132–219)</title></circle>
+<circle class="s2 ring" cx="272.5" cy="223.0" r="5"><title>Q4 · C · 5.9 ms (4.8–7.2)</title></circle>
+<circle class="s3 ring" cx="257.3" cy="223.0" r="5"><title>Q4 · C-zstd · 5.1 ms (4.7–5.4)</title></circle>
+<circle class="s4 ring" cx="360.5" cy="223.0" r="5"><title>Q4 · C′ · 14 ms (13–19)</title></circle>
+<text class="t" x="16" y="261.0">Q5</text>
+<circle class="s0 ring" cx="607.4" cy="257.0" r="5"><title>Q5 · A · 146 ms (122–229)</title></circle>
+<circle class="s1 ring" cx="598.7" cy="257.0" r="5"><title>Q5 · B · 134 ms (116–210)</title></circle>
+<circle class="s2 ring" cx="211.9" cy="257.0" r="5"><title>Q5 · C · 3.3 ms (3.0–4.2)</title></circle>
+<circle class="s3 ring" cx="201.9" cy="257.0" r="5"><title>Q5 · C-zstd · 3.0 ms (2.8–3.3)</title></circle>
+<circle class="s4 ring" cx="314.3" cy="257.0" r="5"><title>Q5 · C′ · 8.8 ms (7.8–12)</title></circle>
+<text class="t" x="16" y="295.0">Q6</text>
+<circle class="s0 ring" cx="680.7" cy="291.0" r="5"><title>Q6 · A · 295 ms (268–344)</title></circle>
+<circle class="s1 ring" cx="651.1" cy="291.0" r="5"><title>Q6 · B · 222 ms (189–279)</title></circle>
+<circle class="s2 ring" cx="444.3" cy="291.0" r="5"><title>Q6 · C · 31 ms (29–43)</title></circle>
+<circle class="s3 ring" cx="446.4" cy="291.0" r="5"><title>Q6 · C-zstd · 31 ms (29–32)</title></circle>
+<circle class="s4 ring" cx="468.6" cy="291.0" r="5"><title>Q6 · C′ · 39 ms (37–47)</title></circle>
+<text class="t" x="16" y="329.0">Q7</text>
+<circle class="s0 ring" cx="591.8" cy="325.0" r="5"><title>Q7 · A · 126 ms (111–211)</title></circle>
+<circle class="s1 ring" cx="584.7" cy="325.0" r="5"><title>Q7 · B · 118 ms (111–166)</title></circle>
+<circle class="s2 ring" cx="422.4" cy="325.0" r="5"><title>Q7 · C · 25 ms (25–26)</title></circle>
+<circle class="s3 ring" cx="429.7" cy="325.0" r="5"><title>Q7 · C-zstd · 27 ms (26–35)</title></circle>
+<circle class="s4 ring" cx="408.9" cy="325.0" r="5"><title>Q7 · C′ · 22 ms (21–25)</title></circle>
+<text class="t" x="16" y="363.0">Q8</text>
+<circle class="s0 ring" cx="597.9" cy="359.0" r="5"><title>Q8 · A · 133 ms (118–158)</title></circle>
+<circle class="s1 ring" cx="602.7" cy="359.0" r="5"><title>Q8 · B · 140 ms (124–168)</title></circle>
+<circle class="s2 ring" cx="223.8" cy="359.0" r="5"><title>Q8 · C · 3.7 ms (3.5–4.4)</title></circle>
+<circle class="s3 ring" cx="270.7" cy="359.0" r="5"><title>Q8 · C-zstd · 5.8 ms (5.2–5.9)</title></circle>
+<circle class="s4 ring" cx="335.6" cy="359.0" r="5"><title>Q8 · C′ · 11 ms (10–12)</title></circle>
+</svg>

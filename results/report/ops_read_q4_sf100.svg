@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img">
+<style>svg{--surface:#ffffff;--text:#191919;--muted:#666666;--grid:#e5e5e5;--s0:#257de0;--s1:#f47230;--s2:#00b894;--s3:#f2a600;--s4:#ee7fac}@media (prefers-color-scheme: dark){svg{--surface:#191919;--text:#efefef;--muted:#9c9c9c;--grid:#383838;--s0:#338ced;--s1:#e76624;--s2:#00a888;--s3:#d28e05;--s4:#e24d8b}}.bg{fill:var(--surface)} .t{fill:var(--text);font:13px sans-serif}.m{fill:var(--muted);font:12px sans-serif} .h{fill:var(--text);font:600 14px sans-serif}.g{stroke:var(--grid);stroke-width:1} .ring{stroke:var(--surface);stroke-width:2} .s0{fill:var(--s0)} .s1{fill:var(--s1)} .s2{fill:var(--s2)} .s3{fill:var(--s3)} .s4{fill:var(--s4)} .l0{stroke:var(--s0);stroke-width:2} .l1{stroke:var(--s1);stroke-width:2} .l2{stroke:var(--s2);stroke-width:2} .l3{stroke:var(--s3);stroke-width:2} .l4{stroke:var(--s4);stroke-width:2}</style>
+<rect class="bg" width="760" height="250"/>
+<text class="h" x="16" y="24">Q4 warm median latency after each operation, SF100</text>
+<circle class="s0 ring" cx="21" cy="46" r="5"/>
+<text class="t" x="32" y="50">Baseline</text>
+<circle class="s1 ring" cx="141" cy="46" r="5"/>
+<text class="t" x="152" y="50">After T1</text>
+<circle class="s2 ring" cx="261" cy="46" r="5"/>
+<text class="t" x="272" y="50">After T2</text>
+<circle class="s3 ring" cx="381" cy="46" r="5"/>
+<text class="t" x="392" y="50">After optimize</text>
+<line class="g" x1="196.3" y1="62" x2="196.3" y2="206"/>
+<text class="m" x="196.3" y="224" text-anchor="middle">5 ms</text>
+<line class="g" x1="284.5" y1="62" x2="284.5" y2="206"/>
+<text class="m" x="284.5" y="224" text-anchor="middle">10 ms</text>
+<line class="g" x1="372.7" y1="62" x2="372.7" y2="206"/>
+<text class="m" x="372.7" y="224" text-anchor="middle">20 ms</text>
+<line class="g" x1="489.3" y1="62" x2="489.3" y2="206"/>
+<text class="m" x="489.3" y="224" text-anchor="middle">50 ms</text>
+<line class="g" x1="577.5" y1="62" x2="577.5" y2="206"/>
+<text class="m" x="577.5" y="224" text-anchor="middle">100 ms</text>
+<line class="g" x1="665.7" y1="62" x2="665.7" y2="206"/>
+<text class="m" x="665.7" y="224" text-anchor="middle">200 ms</text>
+<text class="m" x="730" y="242" text-anchor="end">ms (log scale)</text>
+<text class="t" x="16" y="91.0">A</text>
+<circle class="s0 ring" cx="651.9" cy="87.0" r="5"><title>A · Baseline · 179 ms (179 ms to 179 ms)</title></circle>
+<circle class="s1 ring" cx="618.7" cy="87.0" r="5"><title>A · After T1 · 138 ms (138 ms to 138 ms)</title></circle>
+<circle class="s2 ring" cx="605.7" cy="87.0" r="5"><title>A · After T2 · 125 ms (125 ms to 125 ms)</title></circle>
+<text class="t" x="16" y="125.0">B</text>
+<circle class="s0 ring" cx="618.7" cy="121.0" r="5"><title>B · Baseline · 138 ms (138 ms to 138 ms)</title></circle>
+<circle class="s1 ring" cx="611.4" cy="121.0" r="5"><title>B · After T1 · 130 ms (130 ms to 130 ms)</title></circle>
+<circle class="s2 ring" cx="687.2" cy="121.0" r="5"><title>B · After T2 · 237 ms (237 ms to 237 ms)</title></circle>
+<text class="t" x="16" y="159.0">C</text>
+<circle class="s0 ring" cx="291.9" cy="155.0" r="5"><title>C · Baseline · 10.6 ms (10.6 ms to 10.6 ms)</title></circle>
+<circle class="s1 ring" cx="235.4" cy="155.0" r="5"><title>C · After T1 · 6.8 ms (6.8 ms to 6.8 ms)</title></circle>
+<circle class="s2 ring" cx="263.8" cy="155.0" r="5"><title>C · After T2 · 8.5 ms (8.5 ms to 8.5 ms)</title></circle>
+<circle class="s3 ring" cx="254.5" cy="155.0" r="5"><title>C · After optimize · 7.9 ms (7.9 ms to 7.9 ms)</title></circle>
+<text class="t" x="16" y="193.0">C′</text>
+<circle class="s0 ring" cx="365.5" cy="189.0" r="5"><title>C′ · Baseline · 18.9 ms (18.9 ms to 18.9 ms)</title></circle>
+<circle class="s1 ring" cx="508.8" cy="189.0" r="5"><title>C′ · After T1 · 58.3 ms (58.3 ms to 58.3 ms)</title></circle>
+<circle class="s2 ring" cx="531.2" cy="189.0" r="5"><title>C′ · After T2 · 69.5 ms (69.5 ms to 69.5 ms)</title></circle>
+</svg>

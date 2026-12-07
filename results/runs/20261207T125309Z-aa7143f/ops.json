@@ -1,0 +1,395 @@
+{
+  "run_id": "20261207T125309Z-aa7143f",
+  "config": {
+    "images": {
+      "SPARK_VERSION": "4.0.2",
+      "SPARK_BASE_IMAGE": "apache/spark:4.0.2-scala2.13-java17-ubuntu",
+      "ICEBERG_VERSION": "1.11.0",
+      "HADOOP_VERSION": "3.4.1",
+      "HADOOP_JRE_IMAGE": "eclipse-temurin:11-jre-jammy",
+      "CLICKHOUSE_IMAGE": "clickhouse/clickhouse-server:26.8",
+      "UV_VERSION": "0.11.32"
+    },
+    "limits": {
+      "NAMENODE_CPUS": "1",
+      "NAMENODE_MEM": "1g",
+      "DATANODE_CPUS": "1",
+      "DATANODE_MEM": "1536m",
+      "SPARK_MASTER_CPUS": "1",
+      "SPARK_MASTER_MEM": "2g",
+      "SPARK_WORKER_CPUS": "3",
+      "SPARK_WORKER_MEM": "4g",
+      "SPARK_WORKER_CORES": "3",
+      "SPARK_WORKER_MEMORY": "3g",
+      "CLICKHOUSE_CPUS": "4",
+      "CLICKHOUSE_MEM": "6g"
+    },
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04",
+    "git_dirty": false
+  },
+  "repeats": {
+    "count": 3,
+    "times": {
+      "T1/arm_a/sec": [
+        3.931,
+        3.414,
+        3.604
+      ],
+      "T1/arm_b/sec": [
+        0.088,
+        0.46,
+        0.459
+      ],
+      "T1/arm_c/sec": [
+        0.041,
+        0.008,
+        0.008
+      ],
+      "T2/arm_a/sec": [
+        3.217,
+        2.9,
+        2.446
+      ],
+      "T2/arm_b/sec": [
+        2.319,
+        0.742,
+        3.825
+      ],
+      "T2/arm_c/sec": [
+        0.261,
+        0.941,
+        0.063
+      ],
+      "T2/arm_c/optimize_sec": [
+        0.615,
+        0.683,
+        0.563
+      ],
+      "T3/arm_b/sec": [
+        0.113,
+        0.117,
+        0.042
+      ],
+      "T3/arm_c_prime/sec": [
+        0.004,
+        0.004,
+        0.003
+      ]
+    }
+  },
+  "setup": {
+    "sec": {
+      "arm_a": 4.558,
+      "arm_b": 8.503,
+      "arm_c": 1.756
+    },
+    "arm_b write.delete.mode": "merge-on-read",
+    "ops_tables": [
+      "hdfs://namenode:8020/landslide/ops/arm_a/sf=100",
+      "bench.landslide.ops_events_sf100",
+      "landslide.ops_events_sf100"
+    ]
+  },
+  "baseline": {
+    "observed": {
+      "arm_a": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.122,
+          "Q4": 0.1794,
+          "Q5": 0.1751
+        }
+      },
+      "arm_b": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.0277,
+          "Q4": 0.1382,
+          "Q5": 0.1093
+        }
+      },
+      "arm_c": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.0014,
+          "Q4": 0.0106,
+          "Q5": 0.0039
+        }
+      },
+      "arm_c_prime": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.0014,
+          "Q4": 0.0189,
+          "Q5": 0.0097
+        }
+      }
+    },
+    "footprint": {
+      "arm_a": {
+        "bytes": 26524408,
+        "files": 21
+      },
+      "arm_b": {
+        "bytes": 26588671,
+        "files": 30,
+        "data": {
+          "bytes": 26553866,
+          "files": 23
+        },
+        "metadata": {
+          "bytes": 34805,
+          "files": 7
+        },
+        "by_content": {
+          "data": {
+            "files": 23,
+            "bytes": 26553866
+          }
+        }
+      },
+      "arm_c": {
+        "bytes": 47532348,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      }
+    }
+  },
+  "T1": {
+    "arm_a": {
+      "sec": 3.604,
+      "method": "rewrite all files to a new folder",
+      "has_column": true,
+      "rows_ok": true,
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.0727,
+        "Q4": 0.1382,
+        "Q5": 0.1226
+      },
+      "footprint_added": {
+        "bytes": 26533598,
+        "files": 21
+      }
+    },
+    "arm_b": {
+      "sec": 0.459,
+      "method": "metadata only",
+      "has_column": true,
+      "rows_ok": true,
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.0308,
+        "Q4": 0.1305,
+        "Q5": 0.0976
+      },
+      "files_before": {
+        "data": {
+          "files": 23,
+          "bytes": 26553866
+        }
+      },
+      "files_after": {
+        "data": {
+          "files": 23,
+          "bytes": 26553866
+        }
+      }
+    },
+    "arm_c": {
+      "sec": 0.008,
+      "method": "metadata only",
+      "has_column": true,
+      "rows_ok": true,
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.0005,
+        "Q4": 0.0068,
+        "Q5": 0.003
+      },
+      "footprint_before": {
+        "bytes": 47532348,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      },
+      "footprint_after": {
+        "bytes": 47532348,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      }
+    },
+    "arm_c_prime": {
+      "sees_without_recreate": false,
+      "as_is": {
+        "ok": false
+      },
+      "sees_after_recreate": true,
+      "after_recreate": {
+        "ok": true
+      },
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.0015,
+        "Q4": 0.0583,
+        "Q5": 0.0224
+      }
+    }
+  },
+  "T2": {
+    "arm_a": {
+      "sec": 2.446,
+      "method": "rewrite the year folders that hold the country",
+      "years_rewritten": 11,
+      "rows_ok": true,
+      "rows": 1080400,
+      "country_rows": 0,
+      "latency_sec": {
+        "Q1": 0.0649,
+        "Q4": 0.1248,
+        "Q5": 0.1294
+      },
+      "footprint_before": {
+        "bytes": 26533598,
+        "files": 21
+      },
+      "footprint_after": {
+        "bytes": 25991981,
+        "files": 20
+      }
+    },
+    "arm_b": {
+      "sec": 3.825,
+      "method": "DELETE FROM, merge-on-read",
+      "rows_ok": true,
+      "rows": 1080400,
+      "country_rows": 0,
+      "latency_sec": {
+        "Q1": 0.2081,
+        "Q4": 0.2368,
+        "Q5": 0.179
+      },
+      "footprint_before": {
+        "bytes": 26594699,
+        "files": 31,
+        "data": {
+          "bytes": 26553866,
+          "files": 23
+        },
+        "metadata": {
+          "bytes": 40833,
+          "files": 8
+        },
+        "by_content": {
+          "data": {
+            "files": 23,
+            "bytes": 26553866
+          }
+        }
+      },
+      "footprint_after": {
+        "bytes": 26658569,
+        "files": 45,
+        "data": {
+          "bytes": 26596650,
+          "files": 34
+        },
+        "metadata": {
+          "bytes": 61919,
+          "files": 11
+        },
+        "by_content": {
+          "position_deletes": {
+            "files": 11,
+            "bytes": 42784
+          },
+          "data": {
+            "files": 23,
+            "bytes": 26553866
+          }
+        }
+      }
+    },
+    "arm_c": {
+      "sec": 0.063,
+      "optimize_sec": 0.563,
+      "method": "lightweight DELETE FROM, then OPTIMIZE FINAL",
+      "rows_ok": true,
+      "after_delete": {
+        "rows": 1080400,
+        "country_rows": 0,
+        "latency_sec": {
+          "Q1": 0.0023,
+          "Q4": 0.0085,
+          "Q5": 0.0061
+        }
+      },
+      "after_optimize": {
+        "rows": 1080400,
+        "country_rows": 0,
+        "latency_sec": {
+          "Q1": 0.0008,
+          "Q4": 0.0079,
+          "Q5": 0.0032
+        }
+      },
+      "footprint_before": {
+        "bytes": 47532348,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      },
+      "footprint_after": {
+        "bytes": 46502756,
+        "parts": 21,
+        "uncompressed_bytes": 752361700
+      }
+    },
+    "arm_c_prime": {
+      "sees_without_recreate": true,
+      "as_is": {
+        "ok": true
+      },
+      "rows": 1080400,
+      "country_rows": 0,
+      "latency_sec": {
+        "Q1": 0.0616,
+        "Q4": 0.0695,
+        "Q5": 0.0283
+      }
+    }
+  },
+  "T3": {
+    "arm_a": {
+      "supported": false,
+      "note": "a Parquet folder keeps no earlier version"
+    },
+    "arm_c": {
+      "supported": false,
+      "note": "MergeTree keeps no snapshots"
+    },
+    "arm_b": {
+      "supported": true,
+      "sec": 0.042,
+      "rows": 1103300,
+      "rows_ok": true
+    },
+    "arm_c_prime": {
+      "supported": true,
+      "sec": 0.003,
+      "rows": 1103300,
+      "rows_ok": true
+    },
+    "facts": {
+      "snapshot_id": 354907468574569830,
+      "rows_before_t2": 1103300
+    }
+  }
+}

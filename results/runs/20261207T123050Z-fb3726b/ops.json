@@ -1,0 +1,345 @@
+{
+  "run_id": "20261207T123050Z-fb3726b",
+  "config": {
+    "images": {
+      "SPARK_VERSION": "4.0.2",
+      "SPARK_BASE_IMAGE": "apache/spark:4.0.2-scala2.13-java17-ubuntu",
+      "ICEBERG_VERSION": "1.11.0",
+      "HADOOP_VERSION": "3.4.1",
+      "HADOOP_JRE_IMAGE": "eclipse-temurin:11-jre-jammy",
+      "CLICKHOUSE_IMAGE": "clickhouse/clickhouse-server:26.8",
+      "UV_VERSION": "0.11.32"
+    },
+    "limits": {
+      "NAMENODE_CPUS": "1",
+      "NAMENODE_MEM": "1g",
+      "DATANODE_CPUS": "1",
+      "DATANODE_MEM": "1536m",
+      "SPARK_MASTER_CPUS": "1",
+      "SPARK_MASTER_MEM": "2g",
+      "SPARK_WORKER_CPUS": "3",
+      "SPARK_WORKER_MEM": "4g",
+      "SPARK_WORKER_CORES": "3",
+      "SPARK_WORKER_MEMORY": "3g",
+      "CLICKHOUSE_CPUS": "4",
+      "CLICKHOUSE_MEM": "6g"
+    },
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04",
+    "git_dirty": false
+  },
+  "setup": {
+    "sec": {
+      "arm_a": 6.495,
+      "arm_b": 5.77,
+      "arm_c": 1.473
+    },
+    "arm_b write.delete.mode": "merge-on-read",
+    "ops_tables": [
+      "hdfs://namenode:8020/landslide/ops/arm_a/sf=100",
+      "bench.landslide.ops_events_sf100",
+      "landslide.ops_events_sf100"
+    ]
+  },
+  "baseline": {
+    "observed": {
+      "arm_a": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.276,
+          "Q4": 0.3187,
+          "Q5": 0.2891
+        }
+      },
+      "arm_b": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.093,
+          "Q4": 0.219,
+          "Q5": 0.2545
+        }
+      },
+      "arm_c": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.0019,
+          "Q4": 0.0076,
+          "Q5": 0.004
+        }
+      },
+      "arm_c_prime": {
+        "rows": 1103300,
+        "country_rows": 22900,
+        "latency_sec": {
+          "Q1": 0.0016,
+          "Q4": 0.0158,
+          "Q5": 0.0084
+        }
+      }
+    },
+    "footprint": {
+      "arm_a": {
+        "bytes": 26524408,
+        "files": 21
+      },
+      "arm_b": {
+        "bytes": 26593638,
+        "files": 30,
+        "data": {
+          "bytes": 26558832,
+          "files": 23
+        },
+        "metadata": {
+          "bytes": 34806,
+          "files": 7
+        },
+        "by_content": {
+          "data": {
+            "files": 23,
+            "bytes": 26558832
+          }
+        }
+      },
+      "arm_c": {
+        "bytes": 47563371,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      }
+    }
+  },
+  "T1": {
+    "arm_a": {
+      "sec": 4.242,
+      "method": "rewrite all files to a new folder",
+      "has_column": true,
+      "rows_ok": true,
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.1475,
+        "Q4": 0.1793,
+        "Q5": 0.2244
+      },
+      "footprint_added": {
+        "bytes": 26533598,
+        "files": 21
+      }
+    },
+    "arm_b": {
+      "sec": 0.04,
+      "method": "metadata only",
+      "has_column": true,
+      "rows_ok": true,
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.0743,
+        "Q4": 0.1458,
+        "Q5": 0.1634
+      },
+      "files_before": {
+        "data": {
+          "files": 23,
+          "bytes": 26558832
+        }
+      },
+      "files_after": {
+        "data": {
+          "files": 23,
+          "bytes": 26558832
+        }
+      }
+    },
+    "arm_c": {
+      "sec": 0.011,
+      "method": "metadata only",
+      "has_column": true,
+      "rows_ok": true,
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.0008,
+        "Q4": 0.0073,
+        "Q5": 0.003
+      },
+      "footprint_before": {
+        "bytes": 47563371,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      },
+      "footprint_after": {
+        "bytes": 47563371,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      }
+    },
+    "arm_c_prime": {
+      "sees_without_recreate": false,
+      "as_is": {
+        "ok": false
+      },
+      "sees_after_recreate": true,
+      "after_recreate": {
+        "ok": true
+      },
+      "rows": 1103300,
+      "country_rows": 22900,
+      "latency_sec": {
+        "Q1": 0.002,
+        "Q4": 0.0547,
+        "Q5": 0.0251
+      }
+    }
+  },
+  "T2": {
+    "arm_a": {
+      "sec": 2.886,
+      "method": "rewrite the year folders that hold the country",
+      "years_rewritten": 11,
+      "rows_ok": true,
+      "rows": 1080400,
+      "country_rows": 0,
+      "latency_sec": {
+        "Q1": 0.091,
+        "Q4": 0.1271,
+        "Q5": 0.171
+      },
+      "footprint_before": {
+        "bytes": 26533598,
+        "files": 21
+      },
+      "footprint_after": {
+        "bytes": 25991981,
+        "files": 20
+      }
+    },
+    "arm_b": {
+      "sec": 4.382,
+      "method": "DELETE FROM, merge-on-read",
+      "rows_ok": true,
+      "rows": 1080400,
+      "country_rows": 0,
+      "latency_sec": {
+        "Q1": 0.1586,
+        "Q4": 0.1995,
+        "Q5": 0.1602
+      },
+      "footprint_before": {
+        "bytes": 26599671,
+        "files": 31,
+        "data": {
+          "bytes": 26558832,
+          "files": 23
+        },
+        "metadata": {
+          "bytes": 40839,
+          "files": 8
+        },
+        "by_content": {
+          "data": {
+            "files": 23,
+            "bytes": 26558832
+          }
+        }
+      },
+      "footprint_after": {
+        "bytes": 26663476,
+        "files": 45,
+        "data": {
+          "bytes": 26601535,
+          "files": 34
+        },
+        "metadata": {
+          "bytes": 61941,
+          "files": 11
+        },
+        "by_content": {
+          "position_deletes": {
+            "files": 11,
+            "bytes": 42703
+          },
+          "data": {
+            "files": 23,
+            "bytes": 26558832
+          }
+        }
+      }
+    },
+    "arm_c": {
+      "sec": 0.881,
+      "optimize_sec": 0.475,
+      "method": "lightweight DELETE FROM, then OPTIMIZE FINAL",
+      "rows_ok": true,
+      "after_delete": {
+        "rows": 1080400,
+        "country_rows": 0,
+        "latency_sec": {
+          "Q1": 0.0028,
+          "Q4": 0.0074,
+          "Q5": 0.0034
+        }
+      },
+      "after_optimize": {
+        "rows": 1080400,
+        "country_rows": 0,
+        "latency_sec": {
+          "Q1": 0.0009,
+          "Q4": 0.0057,
+          "Q5": 0.0032
+        }
+      },
+      "footprint_before": {
+        "bytes": 47563371,
+        "parts": 21,
+        "uncompressed_bytes": 768423400
+      },
+      "footprint_after": {
+        "bytes": 46547299,
+        "parts": 21,
+        "uncompressed_bytes": 752361700
+      }
+    },
+    "arm_c_prime": {
+      "sees_without_recreate": true,
+      "as_is": {
+        "ok": true
+      },
+      "rows": 1080400,
+      "country_rows": 0,
+      "latency_sec": {
+        "Q1": 0.0562,
+        "Q4": 0.0716,
+        "Q5": 0.0244
+      }
+    }
+  },
+  "T3": {
+    "arm_a": {
+      "supported": false,
+      "note": "a Parquet folder keeps no earlier version"
+    },
+    "arm_c": {
+      "supported": false,
+      "note": "MergeTree keeps no snapshots"
+    },
+    "arm_b": {
+      "supported": true,
+      "sec": 0.069,
+      "rows": 1103300,
+      "rows_ok": true
+    },
+    "arm_c_prime": {
+      "supported": true,
+      "sec": 0.004,
+      "rows": 1103300,
+      "rows_ok": true
+    },
+    "facts": {
+      "snapshot_id": 1538528609066522624,
+      "rows_before_t2": 1103300
+    }
+  }
+}
