@@ -31,10 +31,11 @@ QUERIES     := $(shell sed -n 's/^-- \(Q[0-9a-z]*\):.*/\1/p' bench/queries.sql)
 SPARK_ARMS  := arm_a arm_b
 CH_ARMS     := arm_c arm_c_zstd arm_c_prime
 SAMPLE      := .venv/bin/python bench/sample_stats.py
+STARTUP     := .venv/bin/python bench/spark_startup.py
 
 .PHONY: init build up down nuke ps logs hdfs-init smoke fetch notebook test lint \
         submit land ingest scale verify smoke-iceberg load-a load-b load-c load-cz load-cp \
-        parity row-parity footprint p2 verify-queries bench-spark bench-ch
+        parity row-parity footprint p2 verify-queries bench-spark bench-ch spark-startup
 
 init:
 	@git rev-parse --git-dir >/dev/null 2>&1 || git init -q
@@ -145,6 +146,9 @@ bench-spark:
 	    BENCH_ENV="-e BENCH_SF=$$sf -e BENCH_MODE=warm" || exit 1; \
 	done; sleep 2
 	$(SAMPLE) summarize $(RUN_ID)
+
+spark-startup:
+	$(STARTUP)
 
 bench-ch:
 	@$(SAMPLE) sample $(RUN_ID) & trap "kill $$!" EXIT; \
