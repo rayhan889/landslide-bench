@@ -16,8 +16,14 @@ TABLES = {
 }
 
 
+OPS_TABLES = {
+    "ops_arm_c": "ops_events_sf{sf}",
+    "ops_arm_c_prime": "ops_events_sf{sf}_iceberg",
+}
+
+
 def table_name(arm: str, sf: int) -> str:
-    return TABLES[arm].format(sf=sf)
+    return {**TABLES, **OPS_TABLES}[arm].format(sf=sf)
 
 
 def table(arm: str, sf: int) -> str:

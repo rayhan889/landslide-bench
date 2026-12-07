@@ -22,8 +22,7 @@ def clickhouse(arm: str, sf: int) -> dict:
     }
 
 
-def arm_b(spark: SparkSession, sf: int) -> dict:
-    base = C.arm_b_path(sf)
+def iceberg(spark: SparkSession, base: str) -> dict:
     data = summarize(C.hdfs_files(spark, f"{base}/data"), ".parquet")
     metadata = summarize(C.hdfs_files(spark, f"{base}/metadata"))
     return {
@@ -32,6 +31,10 @@ def arm_b(spark: SparkSession, sf: int) -> dict:
         "data": data,
         "metadata": metadata,
     }
+
+
+def arm_b(spark: SparkSession, sf: int) -> dict:
+    return iceberg(spark, C.arm_b_path(sf))
 
 
 def measure(spark: SparkSession, sf: int) -> dict[str, dict]:

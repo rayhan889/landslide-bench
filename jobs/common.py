@@ -49,6 +49,18 @@ def arm_b_table(sf: int) -> str:
 def arm_b_path(sf: int) -> str:
     return f"{HDFS_ROOT}/warehouse/landslide/events_sf{sf}"
 
+def ops_arm_a_path(sf: int) -> str:
+    return f"{HDFS_ROOT}/ops/arm_a/sf={sf}"
+
+
+def ops_arm_b_table(sf: int) -> str:
+    return f"bench.landslide.ops_events_sf{sf}"
+
+
+def ops_arm_b_path(sf: int) -> str:
+    return f"{HDFS_ROOT}/warehouse/landslide/ops_events_sf{sf}"
+
+
 RAW_ROW_COUNT = None
 RAW_COLUMNS = [
     "source_name", "source_link", "event_id", "event_date", "event_time", "event_title",
@@ -220,6 +232,14 @@ def hdfs_files(spark: SparkSession, path: str) -> list[tuple[str, int]]:
 def hdfs_delete(spark: SparkSession, path: str) -> None:
     p = spark._jvm.org.apache.hadoop.fs.Path(path)
     p.getFileSystem(spark._jsc.hadoopConfiguration()).delete(p, True)
+
+
+def hdfs_rename(spark: SparkSession, src: str, dst: str) -> None:
+    source = spark._jvm.org.apache.hadoop.fs.Path(src)
+    target = spark._jvm.org.apache.hadoop.fs.Path(dst)
+    fs = source.getFileSystem(spark._jsc.hadoopConfiguration())
+    fs.mkdirs(target.getParent())
+    assert fs.rename(source, target), f"rename failed: {src} -> {dst}"
 
 
 def timed(fn: Callable[[], object]) -> float:

@@ -42,6 +42,8 @@ Copy `.env.example` to `.env` before the first `make up`.
 
 `bench/queries.sql` holds Q1–Q8 once, and both engines run the same text. `make verify-queries` runs every query on every arm and stores the agreed results as the `expected` block of `queries.json`. `make bench-spark` and `make bench-ch` then time each query once cold and 5 times warm. Every result is checked against `expected`, and a wrong result has its time dropped. Set `BENCH_SFS=1` for a quick dry run.
 
+`make spark-startup` times 5 fresh `spark-submit` runs of Q1. `make ops` runs the operations tests T1 to T3 on `ops_*` copies at SF100. `make report QUERIES_RUN=... PHASE2_RUN=... ROWPARITY_RUN=... OPS_RUN=...` turns the run folders into `results/report/phase3_results.md` and two SVG charts. The Phase 3 decisions are in `docs/decisions_phase3.md`.
+
 While a benchmark runs, `bench/sample_stats.py` runs on the host. It polls the Docker Engine API every 0.5 s and writes `resources.json`, with peak CPU and memory per query run.
 
 ## Tech stack

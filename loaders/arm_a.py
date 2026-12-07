@@ -1,4 +1,4 @@
-from pyspark.sql import SparkSession
+from pyspark.sql import DataFrame, SparkSession
 
 import common as C
 
@@ -7,16 +7,19 @@ def reset(spark: SparkSession, sf: int) -> None:
     C.hdfs_delete(spark, C.arm_a_path(sf))
 
 
-def load(spark: SparkSession, sf: int) -> None:
+def write(df: DataFrame, path: str) -> None:
     (
-        spark.read.parquet(C.canonical_path(sf))
-        .repartition("event_year")
+        df.repartition("event_year")
         .sortWithinPartitions(*C.ARM_SORT_KEYS)
         .write.mode("overwrite")
         .option("compression", "zstd")
         .partitionBy("event_year")
-        .parquet(C.arm_a_path(sf))
+        .parquet(path)
     )
+
+
+def load(spark: SparkSession, sf: int) -> None:
+    write(spark.read.parquet(C.canonical_path(sf)), C.arm_a_path(sf))
 
 
 def check(spark: SparkSession, sf: int, rows: int) -> None:

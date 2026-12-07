@@ -12,12 +12,12 @@ def columns() -> str:
     return ", ".join(f"{f.name} {f.dataType.simpleString()}" for f in C.CANONICAL_SCHEMA.fields)
 
 
-def reset(spark: SparkSession, sf: int) -> None:
-    spark.sql(f"DROP TABLE IF EXISTS {C.arm_b_table(sf)} PURGE")
+def reset(spark: SparkSession, sf: int, table: str | None = None) -> None:
+    spark.sql(f"DROP TABLE IF EXISTS {table or C.arm_b_table(sf)} PURGE")
 
 
-def load(spark: SparkSession, sf: int) -> None:
-    table = C.arm_b_table(sf)
+def load(spark: SparkSession, sf: int, table: str | None = None) -> None:
+    table = table or C.arm_b_table(sf)
     spark.sql("CREATE NAMESPACE IF NOT EXISTS bench.landslide")
     spark.sql(
         f"CREATE TABLE {table} ({columns()}) USING iceberg "

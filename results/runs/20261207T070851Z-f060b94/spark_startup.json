@@ -1,0 +1,69 @@
+{
+  "run_id": "20261207T070851Z-f060b94",
+  "config": {
+    "images": {},
+    "limits": {},
+    "input_file": "hdfs://namenode:8020/landslide/landing/glc/export=2016-03-07/glc.csv",
+    "input_sha256": null,
+    "git_dirty": true
+  },
+  "query": "Q1",
+  "arm": "arm_a",
+  "note": "submit to exit, one fresh spark-submit per run",
+  "sf1": {
+    "pass": true,
+    "median_sec": 7.736,
+    "min_sec": 7.575,
+    "max_sec": 9.315,
+    "runs": [
+      {
+        "sec": 9.315,
+        "pass": true
+      },
+      {
+        "sec": 8.977,
+        "pass": true
+      },
+      {
+        "sec": 7.575,
+        "pass": true
+      },
+      {
+        "sec": 7.736,
+        "pass": true
+      },
+      {
+        "sec": 7.579,
+        "pass": true
+      }
+    ]
+  },
+  "sf100": {
+    "pass": true,
+    "median_sec": 7.813,
+    "min_sec": 7.612,
+    "max_sec": 8.266,
+    "runs": [
+      {
+        "sec": 7.813,
+        "pass": true
+      },
+      {
+        "sec": 7.612,
+        "pass": true
+      },
+      {
+        "sec": 8.266,
+        "pass": true
+      },
+      {
+        "sec": 7.68,
+        "pass": true
+      },
+      {
+        "sec": 8.144,
+        "pass": true
+      }
+    ]
+  }
+}
