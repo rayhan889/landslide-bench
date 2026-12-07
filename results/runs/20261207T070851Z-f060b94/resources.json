@@ -1,0 +1,4867 @@
+{
+  "run_id": "20261207T070851Z-f060b94",
+  "interval_sec": 0.5,
+  "runs": {
+    "20261207T070851Z-f060b94-sf1-arm_a-Q1-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 103.6,
+        "peak_mem_bytes": 621363200,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 169.6,
+        "peak_mem_bytes": 499634176,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q1-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 101.0,
+        "peak_mem_bytes": 748261376,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 114.8,
+        "peak_mem_bytes": 1028886528,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q1-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 103.6,
+        "peak_mem_bytes": 794931200,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.3,
+        "peak_mem_bytes": 1304969216,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q1-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 98.0,
+        "peak_mem_bytes": 806498304,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 80.3,
+        "peak_mem_bytes": 1309773824,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q1-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 98.9,
+        "peak_mem_bytes": 842178560,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 74.3,
+        "peak_mem_bytes": 1317441536,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q1-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 95.4,
+        "peak_mem_bytes": 862085120,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 95.2,
+        "peak_mem_bytes": 1322786816,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q2-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.9,
+        "peak_mem_bytes": 633585664,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 229.4,
+        "peak_mem_bytes": 504340480,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q2-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 88.1,
+        "peak_mem_bytes": 748261376,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 114.8,
+        "peak_mem_bytes": 1028886528,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q2-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 90.1,
+        "peak_mem_bytes": 794931200,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.3,
+        "peak_mem_bytes": 1304969216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q2-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 100.3,
+        "peak_mem_bytes": 811544576,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 80.3,
+        "peak_mem_bytes": 1309773824,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q2-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 98.9,
+        "peak_mem_bytes": 842178560,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 74.3,
+        "peak_mem_bytes": 1317441536,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q2-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 95.4,
+        "peak_mem_bytes": 862085120,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 95.2,
+        "peak_mem_bytes": 1322786816,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3a-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 101.5,
+        "peak_mem_bytes": 645328896,
+        "windows": 7
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 198.3,
+        "peak_mem_bytes": 578326528,
+        "windows": 7
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3a-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 106.3,
+        "peak_mem_bytes": 755552256,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 114.8,
+        "peak_mem_bytes": 1125253120,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3a-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 90.1,
+        "peak_mem_bytes": 794931200,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.3,
+        "peak_mem_bytes": 1304969216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3a-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 100.3,
+        "peak_mem_bytes": 811544576,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 62.3,
+        "peak_mem_bytes": 1309585408,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3a-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 98.9,
+        "peak_mem_bytes": 842178560,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 74.3,
+        "peak_mem_bytes": 1317441536,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3a-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 95.4,
+        "peak_mem_bytes": 862085120,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 95.2,
+        "peak_mem_bytes": 1322786816,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3b-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 100.6,
+        "peak_mem_bytes": 625389568,
+        "windows": 6
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 168.5,
+        "peak_mem_bytes": 458182656,
+        "windows": 6
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3b-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 106.3,
+        "peak_mem_bytes": 755552256,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.4,
+        "peak_mem_bytes": 1125253120,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3b-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 93.6,
+        "peak_mem_bytes": 799834112,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.3,
+        "peak_mem_bytes": 1308491776,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3b-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 100.3,
+        "peak_mem_bytes": 811544576,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 62.3,
+        "peak_mem_bytes": 1309585408,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3b-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 98.9,
+        "peak_mem_bytes": 842178560,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 74.3,
+        "peak_mem_bytes": 1317441536,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q3b-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 104.2,
+        "peak_mem_bytes": 865054720,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 95.2,
+        "peak_mem_bytes": 1328164864,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q4-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.2,
+        "peak_mem_bytes": 620912640,
+        "windows": 7
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 204.7,
+        "peak_mem_bytes": 626774016,
+        "windows": 7
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q4-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 106.3,
+        "peak_mem_bytes": 755552256,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.4,
+        "peak_mem_bytes": 1125253120,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q4-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 93.6,
+        "peak_mem_bytes": 799834112,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 108.2,
+        "peak_mem_bytes": 1308491776,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q4-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 100.3,
+        "peak_mem_bytes": 816173056,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 105.1,
+        "peak_mem_bytes": 1310179328,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q4-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 98.9,
+        "peak_mem_bytes": 846995456,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 117.1,
+        "peak_mem_bytes": 1322291200,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q4-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 104.2,
+        "peak_mem_bytes": 865054720,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 86.7,
+        "peak_mem_bytes": 1328164864,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q5-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.6,
+        "peak_mem_bytes": 635916288,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 264.5,
+        "peak_mem_bytes": 586469376,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q5-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 106.3,
+        "peak_mem_bytes": 759914496,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 100.6,
+        "peak_mem_bytes": 1227481088,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q5-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 93.6,
+        "peak_mem_bytes": 799834112,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 108.2,
+        "peak_mem_bytes": 1308491776,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q5-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 92.4,
+        "peak_mem_bytes": 816173056,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 105.1,
+        "peak_mem_bytes": 1310179328,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q5-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 90.3,
+        "peak_mem_bytes": 846995456,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 117.1,
+        "peak_mem_bytes": 1322291200,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q5-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 104.2,
+        "peak_mem_bytes": 865054720,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 86.7,
+        "peak_mem_bytes": 1328164864,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q6-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 103.5,
+        "peak_mem_bytes": 625504256,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 265.2,
+        "peak_mem_bytes": 569393152,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q6-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.0,
+        "peak_mem_bytes": 764153856,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 100.6,
+        "peak_mem_bytes": 1238999040,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q6-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.0,
+        "peak_mem_bytes": 806498304,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 108.2,
+        "peak_mem_bytes": 1309773824,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q6-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 92.4,
+        "peak_mem_bytes": 816173056,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 105.1,
+        "peak_mem_bytes": 1310179328,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q6-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 90.3,
+        "peak_mem_bytes": 846995456,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 117.1,
+        "peak_mem_bytes": 1322291200,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q6-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 104.2,
+        "peak_mem_bytes": 871424000,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 86.7,
+        "peak_mem_bytes": 1328353280,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q7-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 103.1,
+        "peak_mem_bytes": 606830592,
+        "windows": 6
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 157.8,
+        "peak_mem_bytes": 480235520,
+        "windows": 6
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q7-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.0,
+        "peak_mem_bytes": 764153856,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 71.8,
+        "peak_mem_bytes": 1238999040,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q7-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.0,
+        "peak_mem_bytes": 806498304,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 80.3,
+        "peak_mem_bytes": 1309773824,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q7-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 94.0,
+        "peak_mem_bytes": 822022144,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 105.1,
+        "peak_mem_bytes": 1312878592,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q7-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 90.3,
+        "peak_mem_bytes": 846995456,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 117.1,
+        "peak_mem_bytes": 1322291200,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q7-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 84.1,
+        "peak_mem_bytes": 871424000,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 62.2,
+        "peak_mem_bytes": 1328353280,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q8-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.7,
+        "peak_mem_bytes": 595017728,
+        "windows": 7
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 156.9,
+        "peak_mem_bytes": 475095040,
+        "windows": 7
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q8-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.0,
+        "peak_mem_bytes": 764153856,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 71.8,
+        "peak_mem_bytes": 1238999040,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q8-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.0,
+        "peak_mem_bytes": 806498304,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 80.3,
+        "peak_mem_bytes": 1309773824,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q8-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 94.0,
+        "peak_mem_bytes": 822022144,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 71.0,
+        "peak_mem_bytes": 1312878592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q8-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 95.4,
+        "peak_mem_bytes": 862085120,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 117.1,
+        "peak_mem_bytes": 1322786816,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_a-Q8-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 84.1,
+        "peak_mem_bytes": 871424000,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 62.2,
+        "peak_mem_bytes": 1328353280,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q1-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.5,
+        "peak_mem_bytes": 611934208,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 177.4,
+        "peak_mem_bytes": 508870656,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q1-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 97.5,
+        "peak_mem_bytes": 729841664,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 129.6,
+        "peak_mem_bytes": 1460101120,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q1-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 91.0,
+        "peak_mem_bytes": 798724096,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 123.3,
+        "peak_mem_bytes": 1528770560,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q1-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 93.6,
+        "peak_mem_bytes": 812224512,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.9,
+        "peak_mem_bytes": 1531297792,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q1-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 73.0,
+        "peak_mem_bytes": 845434880,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 147.4,
+        "peak_mem_bytes": 1543909376,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q1-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 78.2,
+        "peak_mem_bytes": 857030656,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.8,
+        "peak_mem_bytes": 1545838592,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q2-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 103.0,
+        "peak_mem_bytes": 623517696,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 256.4,
+        "peak_mem_bytes": 630947840,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q2-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 97.5,
+        "peak_mem_bytes": 734199808,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 129.6,
+        "peak_mem_bytes": 1463070720,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q2-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 81.9,
+        "peak_mem_bytes": 798724096,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 123.3,
+        "peak_mem_bytes": 1528770560,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q2-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 93.6,
+        "peak_mem_bytes": 812224512,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.9,
+        "peak_mem_bytes": 1531297792,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q2-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 73.0,
+        "peak_mem_bytes": 845434880,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 147.4,
+        "peak_mem_bytes": 1543909376,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q2-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 78.2,
+        "peak_mem_bytes": 857030656,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 107.2,
+        "peak_mem_bytes": 1545838592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3a-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 103.6,
+        "peak_mem_bytes": 675094528,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 208.7,
+        "peak_mem_bytes": 549605376,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3a-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 92.4,
+        "peak_mem_bytes": 734199808,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 119.7,
+        "peak_mem_bytes": 1463070720,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3a-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 81.9,
+        "peak_mem_bytes": 798724096,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 123.3,
+        "peak_mem_bytes": 1528770560,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3a-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 102.8,
+        "peak_mem_bytes": 817184768,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.9,
+        "peak_mem_bytes": 1532252160,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3a-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 86.5,
+        "peak_mem_bytes": 849022976,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 147.4,
+        "peak_mem_bytes": 1544417280,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3a-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 78.2,
+        "peak_mem_bytes": 857030656,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 107.2,
+        "peak_mem_bytes": 1545838592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3b-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.5,
+        "peak_mem_bytes": 658673664,
+        "windows": 7
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 152.2,
+        "peak_mem_bytes": 491589632,
+        "windows": 7
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3b-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 94.6,
+        "peak_mem_bytes": 739287040,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 119.7,
+        "peak_mem_bytes": 1464647680,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3b-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 95.0,
+        "peak_mem_bytes": 804028416,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 123.3,
+        "peak_mem_bytes": 1529376768,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3b-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 102.8,
+        "peak_mem_bytes": 817184768,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 80.3,
+        "peak_mem_bytes": 1532252160,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3b-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 86.5,
+        "peak_mem_bytes": 849022976,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 75.9,
+        "peak_mem_bytes": 1544417280,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q3b-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 78.2,
+        "peak_mem_bytes": 857030656,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 107.2,
+        "peak_mem_bytes": 1545838592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q4-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 106.9,
+        "peak_mem_bytes": 666329088,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 281.9,
+        "peak_mem_bytes": 623497216,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q4-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 94.6,
+        "peak_mem_bytes": 739287040,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 109.4,
+        "peak_mem_bytes": 1464647680,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q4-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 95.0,
+        "peak_mem_bytes": 804028416,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 112.1,
+        "peak_mem_bytes": 1529376768,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q4-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 102.8,
+        "peak_mem_bytes": 817184768,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 80.3,
+        "peak_mem_bytes": 1532252160,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q4-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 86.5,
+        "peak_mem_bytes": 849022976,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 75.9,
+        "peak_mem_bytes": 1544417280,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q4-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 78.2,
+        "peak_mem_bytes": 867033088,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 112.8,
+        "peak_mem_bytes": 1545990144,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q5-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.0,
+        "peak_mem_bytes": 695156736,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 281.1,
+        "peak_mem_bytes": 565133312,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q5-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 94.6,
+        "peak_mem_bytes": 739287040,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 109.4,
+        "peak_mem_bytes": 1464647680,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q5-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 95.0,
+        "peak_mem_bytes": 804028416,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 112.1,
+        "peak_mem_bytes": 1529376768,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q5-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 102.8,
+        "peak_mem_bytes": 817184768,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 80.3,
+        "peak_mem_bytes": 1532252160,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q5-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 86.5,
+        "peak_mem_bytes": 849022976,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 75.9,
+        "peak_mem_bytes": 1544417280,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q5-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 63.5,
+        "peak_mem_bytes": 867033088,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 112.8,
+        "peak_mem_bytes": 1545990144,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q6-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.9,
+        "peak_mem_bytes": 619008000,
+        "windows": 10
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 273.1,
+        "peak_mem_bytes": 604114944,
+        "windows": 10
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q6-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 94.6,
+        "peak_mem_bytes": 742137856,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 127.7,
+        "peak_mem_bytes": 1466159104,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q6-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 95.0,
+        "peak_mem_bytes": 806432768,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 112.1,
+        "peak_mem_bytes": 1529376768,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q6-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 102.8,
+        "peak_mem_bytes": 819245056,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 137.5,
+        "peak_mem_bytes": 1537974272,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q6-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 86.5,
+        "peak_mem_bytes": 852008960,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.8,
+        "peak_mem_bytes": 1544609792,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q6-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 77.8,
+        "peak_mem_bytes": 868511744,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 112.8,
+        "peak_mem_bytes": 1547554816,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q7-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 109.9,
+        "peak_mem_bytes": 609878016,
+        "windows": 7
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 189.4,
+        "peak_mem_bytes": 506867712,
+        "windows": 7
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q7-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.3,
+        "peak_mem_bytes": 750718976,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 127.7,
+        "peak_mem_bytes": 1467301888,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q7-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 69.1,
+        "peak_mem_bytes": 806432768,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 103.9,
+        "peak_mem_bytes": 1529360384,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q7-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 57.8,
+        "peak_mem_bytes": 819245056,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 137.5,
+        "peak_mem_bytes": 1537974272,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q7-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 66.7,
+        "peak_mem_bytes": 852008960,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.8,
+        "peak_mem_bytes": 1544609792,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q7-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 77.8,
+        "peak_mem_bytes": 868511744,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 108.3,
+        "peak_mem_bytes": 1547554816,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q8-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 111.1,
+        "peak_mem_bytes": 612724736,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 258.5,
+        "peak_mem_bytes": 524898304,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q8-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.3,
+        "peak_mem_bytes": 750718976,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 89.5,
+        "peak_mem_bytes": 1467301888,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q8-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 93.6,
+        "peak_mem_bytes": 812224512,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.9,
+        "peak_mem_bytes": 1531297792,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q8-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 85.6,
+        "peak_mem_bytes": 827207680,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 137.5,
+        "peak_mem_bytes": 1539379200,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q8-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 66.7,
+        "peak_mem_bytes": 852008960,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 131.8,
+        "peak_mem_bytes": 1544609792,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_a-Q8-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 77.8,
+        "peak_mem_bytes": 868511744,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 108.3,
+        "peak_mem_bytes": 1547554816,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q1-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 102.0,
+        "peak_mem_bytes": 609644544,
+        "windows": 6
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 127.4,
+        "peak_mem_bytes": 393183232,
+        "windows": 6
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q1-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.0,
+        "peak_mem_bytes": 764153856,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 71.8,
+        "peak_mem_bytes": 1238999040,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q1-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 104.1,
+        "peak_mem_bytes": 782655488,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.6,
+        "peak_mem_bytes": 1296510976,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q1-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 94.0,
+        "peak_mem_bytes": 822022144,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 71.0,
+        "peak_mem_bytes": 1312878592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q1-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 105.2,
+        "peak_mem_bytes": 830943232,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 60.1,
+        "peak_mem_bytes": 1314934784,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q1-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 84.1,
+        "peak_mem_bytes": 876367872,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 81.3,
+        "peak_mem_bytes": 1328353280,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q2-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.4,
+        "peak_mem_bytes": 657649664,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 223.6,
+        "peak_mem_bytes": 584515584,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q2-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.0,
+        "peak_mem_bytes": 767545344,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 84.0,
+        "peak_mem_bytes": 1247588352,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q2-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 96.0,
+        "peak_mem_bytes": 782655488,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.6,
+        "peak_mem_bytes": 1296510976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q2-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 94.0,
+        "peak_mem_bytes": 822022144,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 71.0,
+        "peak_mem_bytes": 1312878592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q2-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 105.2,
+        "peak_mem_bytes": 834383872,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 83.7,
+        "peak_mem_bytes": 1315745792,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q2-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 81.4,
+        "peak_mem_bytes": 876367872,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 81.3,
+        "peak_mem_bytes": 1328254976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3a-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.9,
+        "peak_mem_bytes": 638156800,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 211.3,
+        "peak_mem_bytes": 494874624,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3a-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 99.1,
+        "peak_mem_bytes": 767545344,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 84.0,
+        "peak_mem_bytes": 1247588352,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3a-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 96.0,
+        "peak_mem_bytes": 782655488,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.6,
+        "peak_mem_bytes": 1296510976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3a-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 96.6,
+        "peak_mem_bytes": 825466880,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 100.9,
+        "peak_mem_bytes": 1314185216,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3a-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 83.6,
+        "peak_mem_bytes": 834383872,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 83.7,
+        "peak_mem_bytes": 1315745792,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3a-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 81.4,
+        "peak_mem_bytes": 876367872,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 81.3,
+        "peak_mem_bytes": 1328254976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3b-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 106.3,
+        "peak_mem_bytes": 623443968,
+        "windows": 6
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 122.7,
+        "peak_mem_bytes": 446574592,
+        "windows": 6
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3b-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 99.1,
+        "peak_mem_bytes": 767545344,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 84.0,
+        "peak_mem_bytes": 1247588352,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3b-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 96.0,
+        "peak_mem_bytes": 784601088,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.6,
+        "peak_mem_bytes": 1301680128,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3b-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 96.6,
+        "peak_mem_bytes": 825466880,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 100.9,
+        "peak_mem_bytes": 1314185216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3b-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 83.6,
+        "peak_mem_bytes": 834383872,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 83.7,
+        "peak_mem_bytes": 1315745792,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q3b-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 81.4,
+        "peak_mem_bytes": 876367872,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 81.3,
+        "peak_mem_bytes": 1328254976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q4-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 108.1,
+        "peak_mem_bytes": 678559744,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 247.7,
+        "peak_mem_bytes": 742555648,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q4-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 99.1,
+        "peak_mem_bytes": 776241152,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 141.2,
+        "peak_mem_bytes": 1287401472,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q4-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 88.6,
+        "peak_mem_bytes": 784601088,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.1,
+        "peak_mem_bytes": 1301680128,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q4-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 96.6,
+        "peak_mem_bytes": 825466880,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 100.9,
+        "peak_mem_bytes": 1314185216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q4-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 83.6,
+        "peak_mem_bytes": 834383872,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 83.7,
+        "peak_mem_bytes": 1315745792,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q4-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 81.4,
+        "peak_mem_bytes": 876367872,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 81.3,
+        "peak_mem_bytes": 1328254976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q5-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 103.1,
+        "peak_mem_bytes": 691568640,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 254.8,
+        "peak_mem_bytes": 655605760,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q5-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 94.5,
+        "peak_mem_bytes": 776241152,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 141.2,
+        "peak_mem_bytes": 1287401472,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q5-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 88.6,
+        "peak_mem_bytes": 784601088,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.1,
+        "peak_mem_bytes": 1301680128,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q5-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 96.6,
+        "peak_mem_bytes": 825466880,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 100.9,
+        "peak_mem_bytes": 1314185216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q5-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 95.8,
+        "peak_mem_bytes": 838533120,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 83.7,
+        "peak_mem_bytes": 1316839424,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q5-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 90.1,
+        "peak_mem_bytes": 879587328,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 81.3,
+        "peak_mem_bytes": 1329905664,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q6-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 102.6,
+        "peak_mem_bytes": 680542208,
+        "windows": 10
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 258.7,
+        "peak_mem_bytes": 618237952,
+        "windows": 10
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q6-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.1,
+        "peak_mem_bytes": 778436608,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 141.2,
+        "peak_mem_bytes": 1289572352,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q6-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 103.6,
+        "peak_mem_bytes": 791912448,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 91.1,
+        "peak_mem_bytes": 1303945216,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q6-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 105.2,
+        "peak_mem_bytes": 830943232,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 100.9,
+        "peak_mem_bytes": 1314934784,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q6-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 95.8,
+        "peak_mem_bytes": 838533120,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 70.9,
+        "peak_mem_bytes": 1316839424,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q6-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 90.1,
+        "peak_mem_bytes": 879587328,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 76.2,
+        "peak_mem_bytes": 1329905664,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q7-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 106.8,
+        "peak_mem_bytes": 616656896,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 198.0,
+        "peak_mem_bytes": 475611136,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q7-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.1,
+        "peak_mem_bytes": 778436608,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 58.5,
+        "peak_mem_bytes": 1289572352,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q7-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 103.6,
+        "peak_mem_bytes": 791912448,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 66.3,
+        "peak_mem_bytes": 1303945216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q7-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 105.2,
+        "peak_mem_bytes": 830943232,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 60.1,
+        "peak_mem_bytes": 1314934784,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q7-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 95.8,
+        "peak_mem_bytes": 838533120,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 70.9,
+        "peak_mem_bytes": 1316839424,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q7-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 90.1,
+        "peak_mem_bytes": 879587328,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 76.2,
+        "peak_mem_bytes": 1329905664,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q8-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 107.1,
+        "peak_mem_bytes": 626950144,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 223.2,
+        "peak_mem_bytes": 513622016,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q8-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 104.1,
+        "peak_mem_bytes": 778436608,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 58.5,
+        "peak_mem_bytes": 1289572352,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q8-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 103.6,
+        "peak_mem_bytes": 791912448,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 66.3,
+        "peak_mem_bytes": 1303945216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q8-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 105.2,
+        "peak_mem_bytes": 830943232,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 60.1,
+        "peak_mem_bytes": 1314934784,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q8-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 95.8,
+        "peak_mem_bytes": 838533120,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 70.9,
+        "peak_mem_bytes": 1316839424,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_b-Q8-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 90.1,
+        "peak_mem_bytes": 879587328,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 76.2,
+        "peak_mem_bytes": 1329905664,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q1-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 109.2,
+        "peak_mem_bytes": 622481408,
+        "windows": 6
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 139.2,
+        "peak_mem_bytes": 462016512,
+        "windows": 6
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q1-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.3,
+        "peak_mem_bytes": 750718976,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 89.5,
+        "peak_mem_bytes": 1467301888,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q1-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.5,
+        "peak_mem_bytes": 785915904,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 174.1,
+        "peak_mem_bytes": 1514233856,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q1-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 85.6,
+        "peak_mem_bytes": 827207680,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 94.8,
+        "peak_mem_bytes": 1539379200,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q1-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 88.7,
+        "peak_mem_bytes": 833511424,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 62.6,
+        "peak_mem_bytes": 1541255168,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q1-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 77.8,
+        "peak_mem_bytes": 868511744,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 108.3,
+        "peak_mem_bytes": 1547554816,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q2-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 102.6,
+        "peak_mem_bytes": 631103488,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 287.3,
+        "peak_mem_bytes": 538013696,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q2-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.3,
+        "peak_mem_bytes": 774672384,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.6,
+        "peak_mem_bytes": 1510125568,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q2-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.5,
+        "peak_mem_bytes": 785915904,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 124.2,
+        "peak_mem_bytes": 1513877504,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q2-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 85.6,
+        "peak_mem_bytes": 827207680,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 94.8,
+        "peak_mem_bytes": 1539379200,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q2-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 88.7,
+        "peak_mem_bytes": 836526080,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 128.8,
+        "peak_mem_bytes": 1542004736,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q2-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 92.1,
+        "peak_mem_bytes": 873709568,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 108.3,
+        "peak_mem_bytes": 1547706368,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3a-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 101.9,
+        "peak_mem_bytes": 644898816,
+        "windows": 10
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 202.3,
+        "peak_mem_bytes": 485163008,
+        "windows": 10
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3a-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 98.0,
+        "peak_mem_bytes": 774672384,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.6,
+        "peak_mem_bytes": 1510125568,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3a-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.5,
+        "peak_mem_bytes": 785915904,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 124.2,
+        "peak_mem_bytes": 1513877504,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3a-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 85.6,
+        "peak_mem_bytes": 827207680,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 94.8,
+        "peak_mem_bytes": 1539379200,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3a-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 80.1,
+        "peak_mem_bytes": 836526080,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 128.8,
+        "peak_mem_bytes": 1542004736,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3a-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 92.1,
+        "peak_mem_bytes": 873709568,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 103.5,
+        "peak_mem_bytes": 1547706368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3b-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 107.1,
+        "peak_mem_bytes": 678043648,
+        "windows": 6
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 103.1,
+        "peak_mem_bytes": 402968576,
+        "windows": 6
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3b-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 98.0,
+        "peak_mem_bytes": 774672384,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.6,
+        "peak_mem_bytes": 1510125568,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3b-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.5,
+        "peak_mem_bytes": 785915904,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 124.2,
+        "peak_mem_bytes": 1513877504,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3b-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 85.6,
+        "peak_mem_bytes": 827207680,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 94.8,
+        "peak_mem_bytes": 1539379200,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3b-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 80.1,
+        "peak_mem_bytes": 836526080,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 128.8,
+        "peak_mem_bytes": 1542004736,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q3b-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 92.1,
+        "peak_mem_bytes": 873709568,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 103.5,
+        "peak_mem_bytes": 1547706368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q4-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 107.2,
+        "peak_mem_bytes": 688271360,
+        "windows": 9
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 271.4,
+        "peak_mem_bytes": 707510272,
+        "windows": 9
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q4-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 98.0,
+        "peak_mem_bytes": 778260480,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 116.6,
+        "peak_mem_bytes": 1511100416,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q4-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 98.5,
+        "peak_mem_bytes": 789696512,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 145.8,
+        "peak_mem_bytes": 1515163648,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q4-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 85.6,
+        "peak_mem_bytes": 830066688,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 143.5,
+        "peak_mem_bytes": 1540616192,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q4-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 80.1,
+        "peak_mem_bytes": 836526080,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 128.8,
+        "peak_mem_bytes": 1542004736,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q4-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 92.1,
+        "peak_mem_bytes": 873709568,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 103.5,
+        "peak_mem_bytes": 1547706368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q5-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 108.1,
+        "peak_mem_bytes": 691290112,
+        "windows": 10
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 244.0,
+        "peak_mem_bytes": 649379840,
+        "windows": 10
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q5-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 88.2,
+        "peak_mem_bytes": 778260480,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 113.1,
+        "peak_mem_bytes": 1511100416,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q5-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 79.2,
+        "peak_mem_bytes": 789696512,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 145.8,
+        "peak_mem_bytes": 1515163648,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q5-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 79.8,
+        "peak_mem_bytes": 830066688,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 143.5,
+        "peak_mem_bytes": 1540616192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q5-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 80.1,
+        "peak_mem_bytes": 839385088,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 128.8,
+        "peak_mem_bytes": 1543061504,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q5-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 92.1,
+        "peak_mem_bytes": 873709568,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 103.5,
+        "peak_mem_bytes": 1547706368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q6-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 103.3,
+        "peak_mem_bytes": 685957120,
+        "windows": 10
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 239.2,
+        "peak_mem_bytes": 624640000,
+        "windows": 10
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q6-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 88.2,
+        "peak_mem_bytes": 779837440,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 174.1,
+        "peak_mem_bytes": 1514233856,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q6-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 91.0,
+        "peak_mem_bytes": 792809472,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 145.8,
+        "peak_mem_bytes": 1527918592,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q6-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 79.8,
+        "peak_mem_bytes": 830066688,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 143.5,
+        "peak_mem_bytes": 1540616192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q6-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 73.0,
+        "peak_mem_bytes": 839385088,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 114.2,
+        "peak_mem_bytes": 1543061504,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q6-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 92.1,
+        "peak_mem_bytes": 875479040,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 109.3,
+        "peak_mem_bytes": 1548251136,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q7-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.7,
+        "peak_mem_bytes": 671612928,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 199.9,
+        "peak_mem_bytes": 495816704,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q7-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 77.1,
+        "peak_mem_bytes": 779837440,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 174.1,
+        "peak_mem_bytes": 1514233856,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q7-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 91.0,
+        "peak_mem_bytes": 792809472,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 83.6,
+        "peak_mem_bytes": 1527918592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q7-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 88.7,
+        "peak_mem_bytes": 833511424,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 143.5,
+        "peak_mem_bytes": 1541255168,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q7-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 73.0,
+        "peak_mem_bytes": 839385088,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 114.2,
+        "peak_mem_bytes": 1543061504,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q7-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 77.0,
+        "peak_mem_bytes": 875479040,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 109.3,
+        "peak_mem_bytes": 1548251136,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q8-cold0": {
+      "spark-master": {
+        "peak_cpu_pct": 105.2,
+        "peak_mem_bytes": 671260672,
+        "windows": 8
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 227.0,
+        "peak_mem_bytes": 533585920,
+        "windows": 8
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q8-warm0": {
+      "spark-master": {
+        "peak_cpu_pct": 77.1,
+        "peak_mem_bytes": 779837440,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 174.1,
+        "peak_mem_bytes": 1514233856,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q8-warm1": {
+      "spark-master": {
+        "peak_cpu_pct": 91.0,
+        "peak_mem_bytes": 792809472,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 83.6,
+        "peak_mem_bytes": 1527918592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q8-warm2": {
+      "spark-master": {
+        "peak_cpu_pct": 88.7,
+        "peak_mem_bytes": 833511424,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 62.6,
+        "peak_mem_bytes": 1541255168,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q8-warm3": {
+      "spark-master": {
+        "peak_cpu_pct": 73.0,
+        "peak_mem_bytes": 845434880,
+        "windows": 2
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 147.4,
+        "peak_mem_bytes": 1543909376,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_b-Q8-warm4": {
+      "spark-master": {
+        "peak_cpu_pct": 77.0,
+        "peak_mem_bytes": 875479040,
+        "windows": 1
+      },
+      "spark-worker": {
+        "peak_cpu_pct": 109.3,
+        "peak_mem_bytes": 1548251136,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q1-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 84.4,
+        "peak_mem_bytes": 470274048,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q1-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q1-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q1-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q1-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q1-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q2-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 44.2,
+        "peak_mem_bytes": 505110528,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q2-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q2-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q2-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q2-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q2-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3a-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 28.1,
+        "peak_mem_bytes": 463085568,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3a-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3a-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3a-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3a-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3a-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3b-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 69.7,
+        "peak_mem_bytes": 470986752,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3b-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3b-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3b-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3b-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q3b-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q4-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 115.1,
+        "peak_mem_bytes": 622272512,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q4-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q4-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q4-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q4-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q4-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q5-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 51.5,
+        "peak_mem_bytes": 497123328,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q5-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q5-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q5-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q5-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q5-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q6-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 80.4,
+        "peak_mem_bytes": 517521408,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q6-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q6-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q6-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q6-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q6-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q7-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 28.8,
+        "peak_mem_bytes": 729145344,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q7-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q7-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q7-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q7-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q7-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q8-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 37.5,
+        "peak_mem_bytes": 495595520,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q8-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q8-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q8-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q8-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c-Q8-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q1-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 126.2,
+        "peak_mem_bytes": 701661184,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q1-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q1-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q1-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q1-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q1-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q2-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 99.5,
+        "peak_mem_bytes": 837693440,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q2-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q2-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q2-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q2-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q2-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3a-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 77.7,
+        "peak_mem_bytes": 528490496,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3a-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3a-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3a-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3a-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3a-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3b-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 76.6,
+        "peak_mem_bytes": 552431616,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3b-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3b-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3b-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3b-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q3b-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q4-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 50.3,
+        "peak_mem_bytes": 728690688,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q4-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q4-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q4-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q4-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q4-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q5-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 32.1,
+        "peak_mem_bytes": 527421440,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q5-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q5-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q5-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q5-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q5-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q6-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 92.9,
+        "peak_mem_bytes": 716632064,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q6-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q6-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q6-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q6-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q6-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q7-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 110.6,
+        "peak_mem_bytes": 885301248,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q7-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q7-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q7-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q7-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q7-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q8-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 32.9,
+        "peak_mem_bytes": 535707648,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q8-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q8-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q8-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q8-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c-Q8-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q1-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 36.3,
+        "peak_mem_bytes": 515854336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q1-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q1-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q1-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q1-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q1-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q2-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 61.9,
+        "peak_mem_bytes": 637349888,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q2-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q2-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q2-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q2-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q2-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3a-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 42.5,
+        "peak_mem_bytes": 478654464,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3a-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3a-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3a-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3a-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3a-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3b-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 41.6,
+        "peak_mem_bytes": 507764736,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3b-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3b-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3b-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3b-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q3b-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q4-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 91.3,
+        "peak_mem_bytes": 595197952,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q4-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q4-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q4-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q4-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q4-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q5-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 61.6,
+        "peak_mem_bytes": 521932800,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q5-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q5-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q5-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q5-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q5-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q6-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 68.4,
+        "peak_mem_bytes": 547602432,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q6-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q6-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q6-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q6-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q6-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q7-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 83.7,
+        "peak_mem_bytes": 615043072,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q7-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q7-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q7-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q7-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q7-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q8-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 41.1,
+        "peak_mem_bytes": 526114816,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q8-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q8-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q8-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q8-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_zstd-Q8-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q1-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 32.1,
+        "peak_mem_bytes": 564105216,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q1-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q1-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q1-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q1-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q1-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q2-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 29.4,
+        "peak_mem_bytes": 655503360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q2-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q2-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q2-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q2-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q2-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3a-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.9,
+        "peak_mem_bytes": 575967232,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3a-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3a-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3a-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3a-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3a-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3b-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 73.3,
+        "peak_mem_bytes": 572166144,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3b-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3b-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3b-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3b-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q3b-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q4-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 64.2,
+        "peak_mem_bytes": 902885376,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q4-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q4-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q4-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q4-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q4-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q5-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 68.8,
+        "peak_mem_bytes": 614379520,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q5-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q5-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q5-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q5-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q5-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q6-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 67.6,
+        "peak_mem_bytes": 793591808,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q6-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q6-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q6-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q6-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q6-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q7-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 47.0,
+        "peak_mem_bytes": 698732544,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q7-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q7-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q7-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q7-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q7-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q8-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 25.7,
+        "peak_mem_bytes": 566222848,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q8-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q8-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q8-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q8-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_zstd-Q8-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q1-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 96.7,
+        "peak_mem_bytes": 573095936,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q1-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q1-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q1-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q1-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q1-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q2-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.0,
+        "peak_mem_bytes": 686592000,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q2-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q2-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q2-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q2-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q2-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3a-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 82.0,
+        "peak_mem_bytes": 550797312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3a-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3a-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3a-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3a-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3a-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3b-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 29.1,
+        "peak_mem_bytes": 509038592,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3b-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3b-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3b-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3b-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q3b-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q4-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 38.5,
+        "peak_mem_bytes": 629948416,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q4-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q4-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q4-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q4-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q4-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q5-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 113.1,
+        "peak_mem_bytes": 536285184,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q5-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q5-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q5-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q5-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q5-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q6-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 45.1,
+        "peak_mem_bytes": 502820864,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q6-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q6-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q6-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q6-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q6-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q7-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 52.9,
+        "peak_mem_bytes": 840581120,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q7-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q7-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q7-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q7-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q7-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q8-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 28.0,
+        "peak_mem_bytes": 548323328,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q8-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q8-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 639373312,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q8-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 100.8,
+        "peak_mem_bytes": 704954368,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q8-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf1-arm_c_prime-Q8-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 94.2,
+        "peak_mem_bytes": 704954368,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q1-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 59.6,
+        "peak_mem_bytes": 608378880,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q1-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q1-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q1-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q1-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q1-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q2-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 59.3,
+        "peak_mem_bytes": 841433088,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q2-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q2-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1281032192,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q2-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q2-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q2-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3a-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 39.0,
+        "peak_mem_bytes": 615583744,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3a-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3a-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3a-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3a-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3a-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3b-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 77.7,
+        "peak_mem_bytes": 578596864,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3b-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3b-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3b-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3b-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q3b-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q4-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 99.4,
+        "peak_mem_bytes": 809029632,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q4-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q4-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q4-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q4-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q4-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q5-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 108.2,
+        "peak_mem_bytes": 631144448,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q5-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q5-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q5-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q5-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q5-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q6-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 96.1,
+        "peak_mem_bytes": 826224640,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q6-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q6-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q6-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q6-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q6-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 2
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q7-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 51.9,
+        "peak_mem_bytes": 753168384,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q7-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q7-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q7-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q7-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q7-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q8-cold0": {
+      "clickhouse": {
+        "peak_cpu_pct": 26.6,
+        "peak_mem_bytes": 630108160,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q8-warm0": {
+      "clickhouse": {
+        "peak_cpu_pct": 184.0,
+        "peak_mem_bytes": 1281032192,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q8-warm1": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q8-warm2": {
+      "clickhouse": {
+        "peak_cpu_pct": 200.4,
+        "peak_mem_bytes": 1259134976,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q8-warm3": {
+      "clickhouse": {
+        "peak_cpu_pct": 176.4,
+        "peak_mem_bytes": 1282318336,
+        "windows": 1
+      }
+    },
+    "20261207T070851Z-f060b94-sf100-arm_c_prime-Q8-warm4": {
+      "clickhouse": {
+        "peak_cpu_pct": 90.6,
+        "peak_mem_bytes": 1276047360,
+        "windows": 1
+      }
+    }
+  },
+  "missing": []
+}
