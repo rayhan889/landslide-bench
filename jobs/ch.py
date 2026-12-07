@@ -8,6 +8,20 @@ from urllib.parse import urlencode
 
 URL = "http://clickhouse:8123/"
 TIMEOUT_SEC = 3600
+DATABASE = "landslide"
+TABLES = {
+    "arm_c": "events_sf{sf}",
+    "arm_c_zstd": "events_zstd_sf{sf}",
+    "arm_c_prime": "events_sf{sf}_iceberg",
+}
+
+
+def table_name(arm: str, sf: int) -> str:
+    return TABLES[arm].format(sf=sf)
+
+
+def table(arm: str, sf: int) -> str:
+    return f"{DATABASE}.{table_name(arm, sf)}"
 
 
 def query(sql: str, **settings) -> str:
@@ -40,6 +54,10 @@ def statements(sql_file: Path, **values) -> list[str]:
     return [s.strip() for s in text.split(";") if s.strip()]
 
 
-def canonical_rows(sf: int) -> int:
+def canonical_source(sf: int) -> str:
     path = f"hdfs://namenode:8020/landslide/canonical/sf={sf}/*.parquet"
-    return int(scalar(f"SELECT count() FROM hdfs('{path}', 'Parquet')"))
+    return f"hdfs('{path}', 'Parquet')"
+
+
+def canonical_rows(sf: int) -> int:
+    return int(scalar(f"SELECT count() FROM {canonical_source(sf)}"))

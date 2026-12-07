@@ -9,11 +9,11 @@ def summarize(files: list[tuple[str, int]], suffix: str = "") -> dict:
     return {"bytes": sum(kept), "files": len(kept)}
 
 
-def arm_c(sf: int) -> dict:
+def clickhouse(arm: str, sf: int) -> dict:
     row = ch.rows(
         "SELECT sum(bytes_on_disk) AS bytes, count() AS files, "
         "sum(data_uncompressed_bytes) AS uncompressed_bytes FROM system.parts "
-        f"WHERE database = 'landslide' AND table = 'events_sf{sf}' AND active"
+        f"WHERE database = '{ch.DATABASE}' AND table = '{ch.table_name(arm, sf)}' AND active"
     )[0]
     return {
         "bytes": row["bytes"],
@@ -40,7 +40,8 @@ def measure(spark: SparkSession, sf: int) -> dict[str, dict]:
         "canonical": canonical,
         "arm_a": summarize(C.hdfs_files(spark, C.arm_a_path(sf)), ".parquet"),
         "arm_b": arm_b(spark, sf),
-        "arm_c": arm_c(sf),
+        "arm_c": clickhouse("arm_c", sf),
+        "arm_c_zstd": clickhouse("arm_c_zstd", sf),
         "arm_c_prime": {"bytes": 0, "files": 0},
     }
 

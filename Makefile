@@ -12,6 +12,11 @@ RUN_ID := $(shell date -u +%Y%m%dT%H%M%SZ)-$(GIT_COMMIT)
 endif
 export RUN_ID
 
+ifndef GIT_DIRTY
+GIT_DIRTY := $(shell test -z "$$(git status --porcelain -- . ':(exclude)results' 2>/dev/null)" && echo false || echo true)
+endif
+export GIT_DIRTY
+
 -include .env
 CONFIG_VARS := SPARK_BASE_IMAGE ICEBERG_VERSION HADOOP_VERSION HADOOP_JRE_IMAGE \
                CLICKHOUSE_IMAGE UV_VERSION NAMENODE_CPUS NAMENODE_MEM DATANODE_CPUS \
@@ -22,8 +27,8 @@ INPUT_SHA256 := $(shell awk '$$2=="$(RAW_CSV)"{print $$1}' data/raw/SHA256SUMS 2
 CONFIG_ENV := $(foreach v,$(CONFIG_VARS),-e $(v)=$($(v))) -e INPUT_SHA256=$(INPUT_SHA256)
 
 .PHONY: init build up down nuke ps logs hdfs-init smoke fetch notebook test lint \
-        submit land ingest scale verify smoke-iceberg load-a load-b load-c load-cp parity \
-        footprint phase2
+        submit land ingest scale verify smoke-iceberg load-a load-b load-c load-cz load-cp \
+        parity row-parity footprint p2
 
 init:
 	@git rev-parse --git-dir >/dev/null 2>&1 || git init -q
@@ -73,9 +78,9 @@ lint:
 	uv run ruff check .
 
 submit:
-	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e RUN_ID=$(RUN_ID) $(CONFIG_ENV) \
-	  -e CLICKHOUSE_USER=$(CLICKHOUSE_USER) -e CLICKHOUSE_PASSWORD=$(CLICKHOUSE_PASSWORD) \
-	  spark-master /opt/spark/bin/spark-submit /workspace/$(JOB_DIR)/$(JOB).py
+	$(DC) exec -e GIT_COMMIT=$(GIT_COMMIT) -e GIT_DIRTY=$(GIT_DIRTY) -e RUN_ID=$(RUN_ID) $(CONFIG_ENV) \
+		-e CLICKHOUSE_USER=$(CLICKHOUSE_USER) -e CLICKHOUSE_PASSWORD=$(CLICKHOUSE_PASSWORD) \
+		spark-master /opt/spark/bin/spark-submit /workspace/$(JOB_DIR)/$(JOB).py
 
 land:
 	$(DC) exec -T namenode bash -c '\
@@ -106,11 +111,17 @@ load-b:
 load-c:
 	$(MAKE) submit JOB_DIR=loaders JOB=arm_c
 
+load-cz:
+	$(MAKE) submit JOB_DIR=loaders JOB=arm_c_zstd
+
 load-cp:
 	$(MAKE) submit JOB_DIR=loaders JOB=arm_c_prime
 
 parity:
 	$(MAKE) submit JOB_DIR=parity JOB=check_parity
+
+row-parity:
+	$(MAKE) submit JOB_DIR=parity JOB=row_parity
 
 footprint:
 	$(MAKE) submit JOB_DIR=loaders JOB=footprint
@@ -120,6 +131,7 @@ p2:
 	$(MAKE) load-a
 	$(MAKE) load-b
 	$(MAKE) load-c
+	$(MAKE) load-cz
 	$(MAKE) load-cp
 	$(MAKE) footprint
 	$(MAKE) parity

@@ -30,7 +30,7 @@ def read_raw(spark: SparkSession) -> DataFrame:
 
 
 def normalize(raw: DataFrame) -> DataFrame:
-    s = lambda name: C.clean_str(F.col(name))  # noqa: E731
+    s = lambda name: C.clean_str(F.col(name))
     return raw.select(
         s("event_id").try_cast("bigint").alias("event_id"),
         C.parse_ts(s("event_date"), C.DATE_PATTERNS).alias("event_ts"),

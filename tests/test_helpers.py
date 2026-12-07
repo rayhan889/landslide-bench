@@ -1,5 +1,7 @@
+import ch
 import common as C
 from check_parity import diff, normalize
+from row_parity import cast_source, fingerprint_sql
 from scale_up import file_count
 from verify import max_share_gap, top_n
 
@@ -31,3 +33,22 @@ def test_normalize_keeps_text_and_casts_numbers():
 
 def test_diff_reports_only_differences():
     assert diff({"a": 1, "b": 2}, {"a": 1, "b": 3}) == {"b": {"got": 2, "want": 3}}
+
+
+def test_clickhouse_table_names():
+    assert ch.table("arm_c", 100) == "landslide.events_sf100"
+    assert ch.table("arm_c_zstd", 1) == "landslide.events_zstd_sf1"
+    assert ch.table_name("arm_c_prime", 1) == "events_sf1_iceberg"
+
+
+def test_fingerprint_sql_hashes_every_column():
+    assert fingerprint_sql("t", ["a", "b"]) == (
+        "SELECT count() AS rows, sum(cityHash64(a, b)) AS hash FROM t"
+    )
+
+
+def test_cast_source_uses_arm_types():
+    got = cast_source("src", [("a", "DateTime('UTC')"), ("b", "Nullable(Int32)")])
+    assert got == (
+        "(SELECT CAST(a AS DateTime('UTC')) AS a, CAST(b AS Nullable(Int32)) AS b FROM src)"
+    )

@@ -178,6 +178,7 @@ def run_config() -> dict:
         "limits": env_subset(LIMIT_VARS),
         "input_file": LANDING_CSV,
         "input_sha256": os.environ.get("INPUT_SHA256") or None,
+        "git_dirty": {"true": True, "false": False}.get(os.environ.get("GIT_DIRTY")), # type: ignore
     }
 
 

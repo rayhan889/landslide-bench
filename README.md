@@ -8,7 +8,7 @@ Compares storage options for the NASA Global Landslide Catalog. Phase 1 turns th
 
 ```
 compose.yaml    Starts all services on one machine
-Makefile        Short commands: up, down, smoke, ingest, scale, verify, phase2
+Makefile        Short commands: up, down, smoke, ingest, scale, verify, p2
 .env.example    Template for .env: image versions and CPU and memory limits
 pyproject.toml  Python packages, locked in uv.lock
 conf/           Hadoop, Spark and ClickHouse settings
@@ -27,14 +27,15 @@ Copy `.env.example` to `.env` before the first `make up`.
 
 ## Phase 2 arms
 
-| Arm | Storage | Loaded by |
-| --- | --- | --- |
-| A | HDFS + Parquet, partitioned by `event_year` | `make load-a` |
-| B | Iceberg + Parquet | `make load-b` |
-| C | ClickHouse MergeTree | `make load-c` |
-| C′ | ClickHouse reading arm B's Iceberg files | `make load-cp` |
+| Arm | Storage                                     | Loaded by      |
+| --- | ------------------------------------------- | -------------- |
+| A   | HDFS + Parquet, partitioned by `event_year` | `make load-a`  |
+| B   | Iceberg + Parquet                           | `make load-b`  |
+| C   | ClickHouse MergeTree                        | `make load-c`  |
+| C-zstd | ClickHouse MergeTree, ZSTD(3) on every column | `make load-cz` |
+| C′  | ClickHouse reading arm B's Iceberg files    | `make load-cp` |
 
-`make footprint` measures storage size, `make parity` compares every arm with the Phase 1 golden files, and `make phase2` runs everything in order.
+`make footprint` measures storage size, `make parity` compares every arm with the Phase 1 golden files, and `make p2` runs everything in order. `make row-parity` compares every arm with the canonical files row by row.
 
 ## Tech stack
 

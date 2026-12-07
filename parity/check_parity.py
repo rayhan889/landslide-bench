@@ -52,15 +52,16 @@ def main() -> None:
         return [row.asDict() for row in spark.sql(sql).collect()]
 
     failed = []
+    total = 0
     for sf in C.FACTORS:
         golden = load_golden(sf)
         spark.read.parquet(C.arm_a_path(sf)).createOrReplaceTempView(f"arm_a_sf{sf}")
         arms = [
             ("arm_a", run_spark, SPARK_SQL, f"arm_a_sf{sf}"),
             ("arm_b", run_spark, SPARK_SQL, C.arm_b_table(sf)),
-            ("arm_c", ch.rows, CLICKHOUSE_SQL, f"landslide.events_sf{sf}"),
-            ("arm_c_prime", ch.rows, CLICKHOUSE_SQL, f"landslide.events_sf{sf}_iceberg"),
+            *[(arm, ch.rows, CLICKHOUSE_SQL, ch.table(arm, sf)) for arm in ch.TABLES],
         ]
+        total += len(arms)
         for arm, run, sql_file, table in arms:
             result = check(run, sql_file, table, golden)
             C.record(run_id, "parity.json", arm, sf, result)
@@ -70,7 +71,7 @@ def main() -> None:
     spark.stop()
     if failed:
         raise SystemExit(f"parity failed: {failed}")
-    print("OK: parity 8 of 8")
+    print(f"OK: parity {total} of {total}")
 
 
 if __name__ == "__main__":
